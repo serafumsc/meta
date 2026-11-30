@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "name": "Ornithe",
+  "uid": "net.ornithemc.osl",
+  "version": "0.19.0",
+  "releaseTime": "2026-04-07T18:07:15+00:00",
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "+tweakers": [
+    "net.fabricmc.loader.impl.launch.knot.KnotClient"
+  ],
+  "libraries": [
+    {
+      "name": "net.fabricmc:fabric-loader:0.19.0",
+      "url": "https://fabricmc.net"
+    },
+    {
+      "name": "org.ow2.asm:asm:9.7",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-analysis:9.7",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-commons:9.7",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-tree:9.7",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-util:9.7",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "net.fabricmc:sponge-mixin:0.15.3+mixin.0.8.7",
+      "url": "https://fabricmc.net"
+    }
+  ]
+}
