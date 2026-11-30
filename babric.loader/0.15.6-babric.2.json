@@ -1,19 +1,5 @@
 {
   "formatVersion": 1,
-  "name": "Babric",
-  "uid": "babric.loader",
-  "version": "0.15.6-babric.2",
-  "releaseTime": "2024-01-01T00:00:00+00:00",
-  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-  "requires": [
-    {
-      "uid": "net.minecraft",
-      "equals": "b1.7.3"
-    }
-  ],
-  "+tweakers": [
-    "net.fabricmc.loader.impl.launch.knot.KnotClient"
-  ],
   "libraries": [
     {
       "name": "babric:fabric-loader:0.15.6-babric.2",
@@ -55,5 +41,18 @@
       "name": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
       "url": "https://maven.fabricmc.net/"
     }
-  ]
+  ],
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "name": "Babric",
+  "order": 10,
+  "releaseTime": "2026-10-19T19:02:12+00:00",
+  "requires": [
+    {
+      "uid": "net.minecraft",
+      "equals": "b1.7.3"
+    }
+  ],
+  "type": "release",
+  "uid": "babric.loader",
+  "version": "0.15.6-babric.2"
 }

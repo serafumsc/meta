@@ -5,7 +5,7 @@
   "versions": [
     {
       "version": "0.15.6-babric.2",
-      "releaseTime": "2024-01-01T00:00:00+00:00",
+      "releaseTime": "2026-10-19T19:02:12+00:00",
       "requires": [
         {
           "uid": "net.minecraft",
@@ -14,7 +14,7 @@
       ],
       "recommended": true,
       "type": "release",
-      "sha256": "7ad079264f1ab2bbeca4e735d7fb9fff2144d0fef31dd726e01bba68154fcf2c"
+      "sha256": "b5d0f5b9e04c201e2d67938cb86218d46fdae9b11b04456c0940f4d96ec67596"
     }
   ]
 }
