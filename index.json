@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "packages": [
+    {
+      "name": "Ely.by Authlib",
+      "sha256": "91f3c5dc45c47693bd3979e349922d0c30795d8a382012b7e01f67ff00c03b90",
+      "uid": "by.ely.authlib"
+    },
+    {
+      "name": "Java Runtimes",
+      "sha256": "b0d4310d4067545023a5554d07b78ccf4085e87e5af57968ab3b6ac442d9d0f7",
+      "uid": "com.azul.java"
+    },
+    {
+      "name": "Java Runtimes",
+      "sha256": "60cc888e2984feb5c2bf1ecb13159f88917901e7f4781d5f339fad64b54bcc58",
+      "uid": "com.ibm.java"
+    },
+    {
+      "name": "LiteLoader",
+      "sha256": "21ed39d05d19449287bb3dbc19fd395d4fa12aefb3f0fe1846e008f28e6e4d95",
+      "uid": "com.mumfrey.liteloader"
+    },
+    {
+      "name": "authlib-injector",
+      "sha256": "36aa4d9d760252bf58d5109388983c92f602713d32d000c3fa29c741c07c3e2c",
+      "uid": "moe.yushi.authlibinjector"
+    },
+    {
+      "name": "Java Runtimes",
+      "sha256": "6fe53f556551910dd7be5e8c4cc75788cdcc823de79981b1d9f572913e243ac0",
+      "uid": "net.adoptium.java"
+    },
+    {
+      "name": "Fabric Loader",
+      "sha256": "b89bcdfee262e17b554d1e16b4776e1b06ef5a9131e8003bb0cf24a1f535fdad",
+      "uid": "net.fabricmc.fabric-loader"
+    },
+    {
+      "name": "Intermediary Mappings",
+      "sha256": "f929d3265bda9c316ed339e25a2937e3ecc9df6365cff99470afb1ebe9a8bedd",
+      "uid": "net.fabricmc.intermediary"
+    },
+    {
+      "name": "Minecraft",
+      "sha256": "fd0d636316e79206a3fc6c6554dc6163048c2da64dfc0300a636ab71e14f9504",
+      "uid": "net.minecraft"
+    },
+    {
+      "name": "Java Runtimes",
+      "sha256": "57044819c0e1ef9185c5fcf12c00d4ece88789c70e8065d79a5ca3d2f495960a",
+      "uid": "net.minecraft.java"
+    },
+    {
+      "name": "Forge",
+      "sha256": "e15ecfd617ae4f9add1735ee09a32fb6079c1b99de7bd64313f1b6e86af1b54e",
+      "uid": "net.minecraftforge"
+    },
+    {
+      "name": "NeoForge",
+      "sha256": "e12ef92dd95966a7aebbfbfdbe0f6ce3017915be18ec8796c45a51bb708c7de9",
+      "uid": "net.neoforged"
+    },
+    {
+      "name": "LWJGL 2",
+      "sha256": "1db39119f730ea13c769ad386a0d312e1e2e648242e934c10d3722d76066de39",
+      "uid": "org.lwjgl"
+    },
+    {
+      "name": "LWJGL 3",
+      "sha256": "a786d7ea85ade1025956f07af97bf07f891d2db4fb0995e144675015c251252f",
+      "uid": "org.lwjgl3"
+    },
+    {
+      "name": "Quilt Loader",
+      "sha256": "22c8698cdf5f5eb4e886603bc9c06c82d445eea90dfa25f8e14d66935a832a87",
+      "uid": "org.quiltmc.quilt-loader"
+    },
+    {
+      "name": "Babric",
+      "uid": "babric.loader",
+      "sha256": ""
+    }
+  ]
+}
