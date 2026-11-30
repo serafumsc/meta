@@ -1,0 +1,42 @@
+{
+  "formatVersion": 1,
+  "name": "Legacy Fabric",
+  "uid": "net.legacyfabric.fabric-loader",
+  "version": "0.18.2",
+  "releaseTime": "2024-01-01T00:00:00+00:00",
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "libraries": [
+    {
+      "name": "net.fabricmc:fabric-loader:0.18.2",
+      "url": "https://fabricmc.net"
+    },
+    {
+      "name": "net.legacyfabric:intermediary:${mc_version}",
+      "url": "https://legacyfabric.net"
+    },
+    {
+      "name": "org.ow2.asm:asm:9.6",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-analysis:9.6",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-commons:9.6",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-tree:9.6",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-util:9.6",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "net.fabricmc:sponge-mixin:0.12.5+mixin.0.8.5",
+      "url": "https://fabricmc.net"
+    }
+  ]
+}

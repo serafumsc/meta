@@ -1,0 +1,51 @@
+{
+  "formatVersion": 1,
+  "name": "Babric",
+  "uid": "babric.loader",
+  "version": "0.14.12-babric.1",
+  "releaseTime": "2023-05-01T00:00:00+00:00",
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "requires": [
+    {
+      "uid": "net.minecraft",
+      "equals": "b1.7.3"
+    }
+  ],
+  "+tweakers": [
+    "net.fabricmc.loader.impl.launch.knot.KnotClient"
+  ],
+  "libraries": [
+    {
+      "name": "babric:fabric-loader:0.14.12-babric.1",
+      "url": "https://glass-launcher.net"
+    },
+    {
+      "name": "babric:intermediary:b1.7.3",
+      "url": "https://glass-launcher.net"
+    },
+    {
+      "name": "org.ow2.asm:asm:9.4",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-analysis:9.4",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-commons:9.4",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-tree:9.4",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-util:9.4",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "net.fabricmc:sponge-mixin:0.11.4+mixin.0.8.5",
+      "url": "https://fabricmc.net"
+    }
+  ]
+}
