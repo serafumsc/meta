@@ -15,23 +15,23 @@
     },
     {
       "name": "org.ow2.asm:asm:9.7",
-      "url": "https://maven.org"
+      "url": "https://fabricmc.net"
     },
     {
       "name": "org.ow2.asm:asm-analysis:9.7",
-      "url": "https://maven.org"
+      "url": "https://fabricmc.net"
     },
     {
       "name": "org.ow2.asm:asm-commons:9.7",
-      "url": "https://maven.org"
+      "url": "https://fabricmc.net"
     },
     {
       "name": "org.ow2.asm:asm-tree:9.7",
-      "url": "https://maven.org"
+      "url": "https://fabricmc.net"
     },
     {
       "name": "org.ow2.asm:asm-util:9.7",
-      "url": "https://maven.org"
+      "url": "https://fabricmc.net"
     },
     {
       "name": "net.fabricmc:sponge-mixin:0.15.3+mixin.0.8.7",
