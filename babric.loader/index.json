@@ -4,8 +4,8 @@
   "uid": "babric.loader",
   "versions": [
     {
-      "version": "0.14.12-babric.1",
-      "releaseTime": "2023-05-01T00:00:00+00:00",
+      "version": "0.15.6-babric.2",
+      "releaseTime": "2024-01-01T00:00:00+00:00",
       "requires": [
         {
           "uid": "net.minecraft",
@@ -14,7 +14,7 @@
       ],
       "recommended": true,
       "type": "release",
-      "sha256": "366c23f3710690184e9c01124440c2de7e1f00094c45fb199dc5b372b978d427"
+      "sha256": "7ad079264f1ab2bbeca4e735d7fb9fff2144d0fef31dd726e01bba68154fcf2c"
     }
   ]
 }
