@@ -17,35 +17,67 @@
   "libraries": [
     {
       "name": "babric:fabric-loader:0.14.12-babric.1",
-      "url": "https://maven.glass-launcher.net/babric/"
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.glass-launcher.net/babric/babric/fabric-loader/0.14.12-babric.1/fabric-loader-0.14.12-babric.1.jar"
+        }
+      }
     },
     {
       "name": "babric:intermediary:b1.7.3",
-      "url": "https://maven.glass-launcher.net/babric/"
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.glass-launcher.net/babric/babric/intermediary/b1.7.3/intermediary-b1.7.3.jar"
+        }
+      }
     },
     {
       "name": "org.ow2.asm:asm:9.4",
-      "url": "https://fabricmc.net"
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.4/asm-9.4.jar"
+        }
+      }
     },
     {
       "name": "org.ow2.asm:asm-analysis:9.4",
-      "url": "https://fabricmc.net"
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.4/asm-analysis-9.4.jar"
+        }
+      }
     },
     {
       "name": "org.ow2.asm:asm-commons:9.4",
-      "url": "https://fabricmc.net"
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.4/asm-commons-9.4.jar"
+        }
+      }
     },
     {
       "name": "org.ow2.asm:asm-tree:9.4",
-      "url": "https://fabricmc.net"
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.4/asm-tree-9.4.jar"
+        }
+      }
     },
     {
       "name": "org.ow2.asm:asm-util:9.4",
-      "url": "https://fabricmc.net"
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.4/asm-util-9.4.jar"
+        }
+      }
     },
     {
       "name": "net.fabricmc:sponge-mixin:0.11.4+mixin.0.8.5",
-      "url": "https://fabricmc.net"
+      "downloads": {
+        "artifact": {
+          "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.11.4+mixin.0.8.5/sponge-mixin-0.11.4+mixin.0.8.5.jar"
+        }
+      }
     }
   ]
 }
