@@ -13,7 +13,8 @@
         }
       ],
       "recommended": true,
-      "type": "release"
+      "type": "release",
+      "sha256": "366c23f3710690184e9c01124440c2de7e1f00094c45fb199dc5b372b978d427"
     }
   ]
 }
