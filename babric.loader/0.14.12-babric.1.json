@@ -17,11 +17,11 @@
   "libraries": [
     {
       "name": "babric:fabric-loader:0.14.12-babric.1",
-      "url": "https://glass-launcher.net"
+      "url": "https://glass-launcher.netbabric/"
     },
     {
       "name": "babric:intermediary:b1.7.3",
-      "url": "https://glass-launcher.net"
+      "url": "https://glass-launcher.netbabric/"
     },
     {
       "name": "org.ow2.asm:asm:9.4",
