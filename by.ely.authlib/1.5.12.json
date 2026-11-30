@@ -1,0 +1,19 @@
+{
+    "formatVersion": 1,
+    "libraries": [
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "a0d72f6b2ba5837b0a3ea75c291c8f662eff3119",
+                    "size": 65986,
+                    "url": "https://files.pineconemc.ru/maven/by/ely/authlib/1.5.12-ely.5/authlib-1.5.12-ely.5.jar"
+                }
+            },
+            "name": "by.ely:authlib:1.5.12-ely.5"
+        }
+    ],
+    "name": "Ely.by Authlib",
+    "releaseTime": "2026-11-24T15:40:17+00:00",
+    "uid": "by.ely.authlib",
+    "version": "1.5.12"
+}
