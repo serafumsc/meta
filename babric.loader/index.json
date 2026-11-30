@@ -6,15 +6,9 @@
     {
       "version": "0.15.6-babric.2",
       "releaseTime": "2026-10-19T19:02:12+00:00",
-      "requires": [
-        {
-          "uid": "net.minecraft",
-          "equals": "b1.7.3"
-        }
-      ],
       "recommended": true,
       "type": "release",
-      "sha256": "b5d0f5b9e04c201e2d67938cb86218d46fdae9b11b04456c0940f4d96ec67596"
+      "sha256": "a48d7d0fdaaf06ad1b36466a88789817fe8f9f5b99a723f8ea05837db6126e91"
     }
   ]
 }

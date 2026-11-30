@@ -46,12 +46,6 @@
   "name": "Babric",
   "order": 10,
   "releaseTime": "2026-10-19T19:02:12+00:00",
-  "requires": [
-    {
-      "uid": "net.minecraft",
-      "equals": "b1.7.3"
-    }
-  ],
   "type": "release",
   "uid": "babric.loader",
   "version": "0.15.6-babric.2"
