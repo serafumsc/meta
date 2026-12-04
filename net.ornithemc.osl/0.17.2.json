@@ -11,10 +11,6 @@
       "url": "https://maven.fabricmc.net/"
     },
     {
-      "name": "net.ornithemc:calamus-intermediary:b1.7.3+build.4",
-      "url": "https://serafumsc.github.io/meta/maven/"
-    },
-    {
       "name": "org.ow2.asm:asm:9.6",
       "url": "https://repo1.maven.org/maven2/"
     },
