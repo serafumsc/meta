@@ -79,17 +79,17 @@
     {
       "name": "Babric",
       "uid": "babric.loader",
-      "sha256": "e8bd971b6021e4ff13138a0d25aa205d9b1d1c99fe2ac34a5ae8df08e27f58c1"
+      "sha256": "bb2ca796ff4a82cd50d55e048199950953befc3a0eed2566b5bb2ae008f6f469"
     },
     {
       "name": "Ornithe",
       "uid": "net.ornithemc.osl",
-      "sha256": "ab6e8d1b8a69e77a276d5413f4b981721e0840de6b59e35bf889de1477c1d2e1"
+      "sha256": "706ed5cb7ddeeb427bcef6903540cfd414493a0cdd45d0221cf9cf426ee7dc8d"
     },
     {
       "name": "Legacy Fabric",
       "uid": "net.legacyfabric.fabric-loader",
-      "sha256": "d588488569bf9c12d2a2c625f3250d586a6116a739126d6b38105e789d449bc0"
+      "sha256": "947f6bb566d6df9397806f48f0f714e68ebea33cc5995a2b5cb4d248cbe7ca10"
     }
   ]
 }

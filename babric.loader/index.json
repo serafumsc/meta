@@ -7,7 +7,8 @@
       "version": "0.15.6-babric.2",
       "type": "release",
       "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "b1f8e96bbf6657c1a8238963f3f45066726c9e3e858bf9f93c0abfe7a4f7b585"
+      "sha256": "b1f8e96bbf6657c1a8238963f3f45066726c9e3e858bf9f93c0abfe7a4f7b585",
+      "recommended": true
     }
   ]
 }
