@@ -6,7 +6,8 @@
     {
       "version": "0.15.11",
       "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00"
+      "releaseTime": "2024-06-01T00:00:00+00:00",
+      "sha256": "33af9874d79477a88f75b8c5cdb1d1361a9f57ded15e27cadf6a4cfcb6331178"
     }
   ]
 }
