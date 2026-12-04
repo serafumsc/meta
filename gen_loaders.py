@@ -4,7 +4,7 @@ import os
 MY_MAVEN = "https://" + "serafumsc.github.io/meta/maven/"
 FABRIC_MAVEN = "https://" + "maven.fabricmc.net/"
 CENTRAL_MAVEN = "https://" + "repo1.maven.org/maven2/"
-ORNITHE_MAVEN = "https://" + "maven.ornithemc.net/releases/"
+ORNITHE_MAVEN = MY_MAVEN
 
 COMMON_LIBS = [
     {"name": "org.ow2.asm:asm:9.6", "url": CENTRAL_MAVEN},
