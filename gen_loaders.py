@@ -1,10 +1,11 @@
-import json
-import os
+import json, os, urllib.request
+
+def fetch(u):
+    return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=15).read().decode('utf-8'))
 
 MY_MAVEN = "https://" + "serafumsc.github.io/meta/maven/"
 FABRIC_MAVEN = "https://" + "maven.fabricmc.net/"
 CENTRAL_MAVEN = "https://" + "repo1.maven.org/maven2/"
-ORNITHE_MAVEN = MY_MAVEN
 
 COMMON_LIBS = [
     {"name": "org.ow2.asm:asm:9.6", "url": CENTRAL_MAVEN},
@@ -18,58 +19,40 @@ COMMON_LIBS = [
     {"name": "net.fabricmc:access-widener:2.1.0", "url": FABRIC_MAVEN}
 ]
 
-# 1. BABRIC
-os.makedirs("babric.loader", exist_ok=True)
-v_babric = "0.15.6-babric.2"
-pkg_babric = {
-    "formatVersion": 1,
-    "name": "Babric Loader",
-    "uid": "babric.loader",
-    "version": v_babric,
-    "releaseTime": "2024-06-01T00:00:00+00:00",
-    "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-    "libraries": [
-        {"name": f"babric:fabric-loader:{v_babric}", "url": MY_MAVEN},
-        {"name": "babric:intermediary-master:b1.7.3+build.2", "url": MY_MAVEN}
-    ] + COMMON_LIBS
-}
-json.dump(pkg_babric, open(f"babric.loader/{v_babric}.json", "w"), indent=2)
-json.dump({"formatVersion": 1, "name": "Babric", "uid": "babric.loader", "versions": [{"version": v_babric, "type": "release", "releaseTime": "2024-06-01T00:00:00+00:00"}]}, open("babric.loader/index.json", "w"), indent=2)
-print("OK: Babric")
+# Загружаем полный список версий с официального мета-сервера Fabric (он работает стабильно)
+all_loaders = fetch("https://" + "meta.fabricmc.net/v2/versions/loader")
 
-# 2. ORNITHE
+# 1. ORNITHE (все версии Fabric Loader + Calamus из твоего maven)
 os.makedirs("net.ornithemc.osl", exist_ok=True)
-v_orn = "0.15.11"
-pkg_orn = {
-    "formatVersion": 1,
-    "name": "Ornithe",
-    "uid": "net.ornithemc.osl",
-    "version": v_orn,
-    "releaseTime": "2024-06-01T00:00:00+00:00",
-    "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-    "libraries": [
-        {"name": f"net.fabricmc:fabric-loader:{v_orn}", "url": FABRIC_MAVEN},
-        {"name": "net.ornithemc:calamus-intermediary:b1.7.3+build.4", "url": ORNITHE_MAVEN}
-    ] + COMMON_LIBS
-}
-json.dump(pkg_orn, open(f"net.ornithemc.osl/{v_orn}.json", "w"), indent=2)
-json.dump({"formatVersion": 1, "name": "Ornithe", "uid": "net.ornithemc.osl", "versions": [{"version": v_orn, "type": "release", "releaseTime": "2024-06-01T00:00:00+00:00"}]}, open("net.ornithemc.osl/index.json", "w"), indent=2)
-print("OK: Ornithe")
+orn_vers = []
+for item in all_loaders[:25]:
+    v = item["version"]
+    orn_vers.append({"version": v, "type": "release", "releaseTime": "2024-06-01T00:00:00+00:00"})
+    pkg = {
+        "formatVersion": 1, "name": "Ornithe", "uid": "net.ornithemc.osl", "version": v,
+        "releaseTime": "2024-06-01T00:00:00+00:00",
+        "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+        "libraries": [
+            {"name": f"net.fabricmc:fabric-loader:{v}", "url": FABRIC_MAVEN},
+            {"name": "net.ornithemc:calamus-intermediary:b1.7.3+build.4", "url": MY_MAVEN}
+        ] + COMMON_LIBS
+    }
+    json.dump(pkg, open(f"net.ornithemc.osl/{v}.json", "w"), indent=2)
+json.dump({"formatVersion": 1, "name": "Ornithe", "uid": "net.ornithemc.osl", "versions": orn_vers}, open("net.ornithemc.osl/index.json", "w"), indent=2)
 
-# 3. LEGACY FABRIC
+# 2. LEGACY FABRIC (все 25 последних версий)
 os.makedirs("net.legacyfabric.fabric-loader", exist_ok=True)
-v_lf = "0.15.11"
-pkg_lf = {
-    "formatVersion": 1,
-    "name": "Legacy Fabric",
-    "uid": "net.legacyfabric.fabric-loader",
-    "version": v_lf,
-    "releaseTime": "2024-06-01T00:00:00+00:00",
-    "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-    "libraries": [
-        {"name": f"net.fabricmc:fabric-loader:{v_lf}", "url": FABRIC_MAVEN}
-    ] + COMMON_LIBS
-}
-json.dump(pkg_lf, open(f"net.legacyfabric.fabric-loader/{v_lf}.json", "w"), indent=2)
-json.dump({"formatVersion": 1, "name": "Legacy Fabric", "uid": "net.legacyfabric.fabric-loader", "versions": [{"version": v_lf, "type": "release", "releaseTime": "2024-06-01T00:00:00+00:00"}]}, open("net.legacyfabric.fabric-loader/index.json", "w"), indent=2)
-print("OK: Legacy Fabric")
+lf_vers = []
+for item in all_loaders[:25]:
+    v = item["version"]
+    lf_vers.append({"version": v, "type": "release", "releaseTime": "2024-06-01T00:00:00+00:00"})
+    pkg = {
+        "formatVersion": 1, "name": "Legacy Fabric", "uid": "net.legacyfabric.fabric-loader", "version": v,
+        "releaseTime": "2024-06-01T00:00:00+00:00",
+        "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+        "libraries": [{"name": f"net.fabricmc:fabric-loader:{v}", "url": FABRIC_MAVEN}] + COMMON_LIBS
+    }
+    json.dump(pkg, open(f"net.legacyfabric.fabric-loader/{v}.json", "w"), indent=2)
+json.dump({"formatVersion": 1, "name": "Legacy Fabric", "uid": "net.legacyfabric.fabric-loader", "versions": lf_vers}, open("net.legacyfabric.fabric-loader/index.json", "w"), indent=2)
+
+print("OK: 25 versions generated for Ornithe & Legacy Fabric")

@@ -84,12 +84,12 @@
     {
       "name": "Ornithe",
       "uid": "net.ornithemc.osl",
-      "sha256": "bb02ebf953a3e9430c872fcc934059ab3db4de57a04cce2b1b239ec7605df02c"
+      "sha256": "82ffa701192b29baf737f92eeeca59507c26a660f457e4228e29521025aba541"
     },
     {
       "name": "Legacy Fabric",
       "uid": "net.legacyfabric.fabric-loader",
-      "sha256": "88905a356bd3acada96bb8e84801bf3156d20905d21541547deb3f273dcb300c"
+      "sha256": "d588488569bf9c12d2a2c625f3250d586a6116a739126d6b38105e789d449bc0"
     }
   ]
 }

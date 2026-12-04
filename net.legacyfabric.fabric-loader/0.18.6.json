@@ -3,39 +3,48 @@
   "name": "Legacy Fabric",
   "uid": "net.legacyfabric.fabric-loader",
   "version": "0.18.6",
-  "releaseTime": "2026-04-01T15:40:48+00:00",
+  "releaseTime": "2024-06-01T00:00:00+00:00",
   "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-  "+tweakers": [
-    "net.fabricmc.loader.impl.launch.knot.KnotClient"
-  ],
   "libraries": [
     {
       "name": "net.fabricmc:fabric-loader:0.18.6",
-      "url": "https://fabricmc.net"
+      "url": "https://maven.fabricmc.net/"
     },
     {
-      "name": "org.ow2.asm:asm:9.7",
-      "url": "https://fabricmc.net"
+      "name": "org.ow2.asm:asm:9.6",
+      "url": "https://repo1.maven.org/maven2/"
     },
     {
-      "name": "org.ow2.asm:asm-analysis:9.7",
-      "url": "https://fabricmc.net"
+      "name": "org.ow2.asm:asm-analysis:9.6",
+      "url": "https://repo1.maven.org/maven2/"
     },
     {
-      "name": "org.ow2.asm:asm-commons:9.7",
-      "url": "https://fabricmc.net"
+      "name": "org.ow2.asm:asm-commons:9.6",
+      "url": "https://repo1.maven.org/maven2/"
     },
     {
-      "name": "org.ow2.asm:asm-tree:9.7",
-      "url": "https://fabricmc.net"
+      "name": "org.ow2.asm:asm-tree:9.6",
+      "url": "https://repo1.maven.org/maven2/"
     },
     {
-      "name": "org.ow2.asm:asm-util:9.7",
-      "url": "https://fabricmc.net"
+      "name": "org.ow2.asm:asm-util:9.6",
+      "url": "https://repo1.maven.org/maven2/"
     },
     {
-      "name": "net.fabricmc:sponge-mixin:0.15.3+mixin.0.8.7",
-      "url": "https://fabricmc.net"
+      "name": "net.fabricmc:sponge-mixin:0.13.3+mixin.0.8.5",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "net.fabricmc:tiny-mappings-parser:0.3.0+build.17",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "net.fabricmc:tiny-remapper:0.8.2",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "net.fabricmc:access-widener:2.1.0",
+      "url": "https://maven.fabricmc.net/"
     }
   ]
 }
