@@ -1,52 +1,54 @@
 {
   "formatVersion": 1,
+  "name": "Babric Loader",
+  "uid": "babric.loader",
+  "version": "0.15.6-babric.2",
+  "releaseTime": "2024-06-01T00:00:00+00:00",
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
   "libraries": [
     {
       "name": "babric:fabric-loader:0.15.6-babric.2",
-      "downloads": {
-        "artifact": {
-          "url": "https://maven.glass-launcher.net/babric/babric/fabric-loader/0.15.6-babric.2/fabric-loader-0.15.6-babric.2.jar"
-        }
-      }
+      "url": "https://serafumsc.github.io/meta/maven/"
     },
     {
-      "name": "babric:intermediary:b1.7.3",
-      "downloads": {
-        "artifact": {
-          "url": "https://maven.glass-launcher.net/babric/babric/intermediary/b1.7.3/intermediary-b1.7.3.jar"
-        }
-      }
+      "name": "babric:intermediary-master:b1.7.3+build.2",
+      "url": "https://serafumsc.github.io/meta/maven/"
     },
     {
-      "name": "org.ow2.asm:asm:9.10.1",
+      "name": "org.ow2.asm:asm:9.6",
+      "url": "https://repo1.maven.org/maven2/"
+    },
+    {
+      "name": "org.ow2.asm:asm-analysis:9.6",
+      "url": "https://repo1.maven.org/maven2/"
+    },
+    {
+      "name": "org.ow2.asm:asm-commons:9.6",
+      "url": "https://repo1.maven.org/maven2/"
+    },
+    {
+      "name": "org.ow2.asm:asm-tree:9.6",
+      "url": "https://repo1.maven.org/maven2/"
+    },
+    {
+      "name": "org.ow2.asm:asm-util:9.6",
+      "url": "https://repo1.maven.org/maven2/"
+    },
+    {
+      "name": "net.fabricmc:sponge-mixin:0.13.3+mixin.0.8.5",
       "url": "https://maven.fabricmc.net/"
     },
     {
-      "name": "org.ow2.asm:asm-analysis:9.10.1",
+      "name": "net.fabricmc:tiny-mappings-parser:0.3.0+build.17",
       "url": "https://maven.fabricmc.net/"
     },
     {
-      "name": "org.ow2.asm:asm-commons:9.10.1",
+      "name": "net.fabricmc:tiny-remapper:0.8.2",
       "url": "https://maven.fabricmc.net/"
     },
     {
-      "name": "org.ow2.asm:asm-tree:9.10.1",
-      "url": "https://maven.fabricmc.net/"
-    },
-    {
-      "name": "org.ow2.asm:asm-util:9.10.1",
-      "url": "https://maven.fabricmc.net/"
-    },
-    {
-      "name": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+      "name": "net.fabricmc:access-widener:2.1.0",
       "url": "https://maven.fabricmc.net/"
     }
-  ],
-  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-  "name": "Babric",
-  "order": 10,
-  "releaseTime": "2026-10-19T19:02:12+00:00",
-  "type": "release",
-  "uid": "babric.loader",
-  "version": "0.15.6-babric.2"
+  ]
 }

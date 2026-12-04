@@ -5,10 +5,8 @@
   "versions": [
     {
       "version": "0.15.6-babric.2",
-      "releaseTime": "2026-10-19T19:02:12+00:00",
-      "recommended": true,
       "type": "release",
-      "sha256": "a48d7d0fdaaf06ad1b36466a88789817fe8f9f5b99a723f8ea05837db6126e91"
+      "releaseTime": "2024-06-01T00:00:00+00:00"
     }
   ]
 }
