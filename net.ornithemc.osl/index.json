@@ -4,179 +4,39 @@
   "uid": "net.ornithemc.osl",
   "versions": [
     {
-      "version": "0.20.1",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "8f4201aca8ee83c5f0623c2afd071091d47788e03de3ca5940d6aa201a9b146d",
-      "recommended": false
-    },
-    {
-      "version": "0.20.0",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "3ba536a8331b1a85fec9724aee52ea1653fa3efd44b29a2ee991b03b937d7717",
-      "recommended": false
-    },
-    {
-      "version": "0.19.5",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "9c8e6697c94c5052bf3b219fdd22a2245489af9a8106c9225adece0bbcdb0076",
-      "recommended": false
-    },
-    {
-      "version": "0.19.4",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "e6c1dbfad89cd9c9ee704e063cf5611cee47f216c09ba534d1693cda234e0938",
-      "recommended": false
-    },
-    {
-      "version": "0.19.3",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "02a21cb46af56d500693fac36dd20624a338f7390b8e7bdbcd624473884734a2",
-      "recommended": false
-    },
-    {
-      "version": "0.19.2",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "2c018a58882ccc26e22785b8a8e18b07f71abc38291548b24afe1d00ec316178",
-      "recommended": false
-    },
-    {
-      "version": "0.19.1",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "f92f8d63bd84226edc55f7818f166862214091d2488d23d4bacb66b9ff461aa5",
-      "recommended": false
-    },
-    {
-      "version": "0.19.0",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "3323e8ac7e3ed53a251ef80da6a9a47fc6612436a05a7bad47d576d3e760ccfd",
-      "recommended": false
-    },
-    {
-      "version": "0.18.6",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "f50462448b7e3bdbe6e0665557fd11d19b32a4bd95939491898ef66762e87fa3",
-      "recommended": false
-    },
-    {
-      "version": "0.18.5",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "077336cc1ca08094ad805b4801b01f249d705278a7f57d4d7a3823efcd264e7d",
-      "recommended": false
-    },
-    {
-      "version": "0.18.4",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "530ff4ef9245765403a2007e2981668c5ed57f1a1853947d85c1fbaf3d20f0c7",
-      "recommended": false
-    },
-    {
-      "version": "0.18.3",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "aa47f92a49c440522b188431142a4a031fe399ff17307686c45f05f739c247a4",
-      "recommended": false
-    },
-    {
-      "version": "0.18.2",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "3e5d3609e90f5c52f0386ed4de615dd471a56448408237c30ec41c1e89a53c83",
-      "recommended": false
-    },
-    {
-      "version": "0.18.1",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "43628efa349c73a3d7657e17156cdd8e49bcb090e6b2bf7fefa9f1c55ccc62ec",
-      "recommended": false
-    },
-    {
-      "version": "0.18.0",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "cccab7afe500cf918270237757e126174253c4867fefbc81752c783af68039f1",
-      "recommended": false
-    },
-    {
-      "version": "0.17.3",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "e38cf568c0bf3b786a778ebfca26792a5b5d66b67f87ab99e49de3db60b3ee08",
-      "recommended": false
-    },
-    {
-      "version": "0.17.2",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "5f342a5e083474a5b52700fff21dd9b0ac78b1c0a8e2ab3e710a67cee10fb6ef",
-      "recommended": false
-    },
-    {
-      "version": "0.17.1",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "3746f2044dc78d77cfd5a4659b2e66bed46f3afd172d3b9d77e7cd97696a296c",
-      "recommended": false
-    },
-    {
-      "version": "0.17.0",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "08b0439e373c97794e20a4ef2e4c3fc485222ef7d461510827968403ea20ecd4",
-      "recommended": false
-    },
-    {
-      "version": "0.16.14",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "c5e53b0d0eb109ceb1a0aa07a12573a29a7854f66bc8fff5cff2ae87107d7a27",
-      "recommended": false
-    },
-    {
-      "version": "0.16.13",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "a3d00d53b448ff55c5fa2dcbddc5897e70da5de09c70c6a44c8a3ab3e06a7e52",
-      "recommended": false
-    },
-    {
-      "version": "0.16.12",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "7c9b0b0ca29ad3dcaca5e95b942ff095873cf85d1cc8adc02a182b96cedbc7a3",
-      "recommended": false
-    },
-    {
-      "version": "0.16.11",
-      "type": "release",
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "b7d7a2b83f63737c835e7a6ec2c72766cb4e58d450e3c5dbe7e3dc190d2464ea",
-      "recommended": false
-    },
-    {
       "version": "0.16.10",
       "type": "release",
+      "recommended": false,
       "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "0aaa61e2586cd1dc52432d04fdad95b7e81d7377bbf8c8fd1d951293cbaf9d75",
-      "recommended": false
+      "sha256": "0aaa61e2586cd1dc52432d04fdad95b7e81d7377bbf8c8fd1d951293cbaf9d75"
     },
     {
-      "version": "0.16.9",
+      "version": "0.16.5",
       "type": "release",
+      "recommended": false,
       "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "03deee2ed85619ebb8a04c5ea64dbc9590a0fabd88009cb029ed1164b47f2ee1",
-      "recommended": false
+      "sha256": "ca18901adf17618734a5f6bf57e64c6a6fe92a859144c637c7330e4d69562ee4"
+    },
+    {
+      "version": "0.16.0",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2024-06-01T00:00:00+00:00",
+      "sha256": "e6bb3fba76c6f18190e802318757c17592704097adcde30be3fcfe97ca9fd944"
+    },
+    {
+      "version": "0.15.11",
+      "type": "release",
+      "recommended": true,
+      "releaseTime": "2024-06-01T00:00:00+00:00",
+      "sha256": "a547f0520c14a28f97f7d32ed93d068e6502c7170e2bec2890f0ee33aaba359e"
+    },
+    {
+      "version": "0.15.10",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2024-06-01T00:00:00+00:00",
+      "sha256": "3fe5ca4e6f054df105705dde9540b902c0a11d12a9a6ae738d6f8a03e39c25dc"
     }
   ]
 }
