@@ -414,6 +414,223 @@
       "description": "Mushroom Valley trident course.",
       "url": "https://google.com",
       "image_url": "https://github.iomushroom_valley.png"
+    },
+    {
+      "title": "Clutches Tierlist World V5",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.21 - 1.21.5+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching",
+        "TierList"
+      ],
+      "description": "Latest official Clutching TierList training world V5.",
+      "url": "https://github.comClutches_Tierlist_World_V5.zip",
+      "image_url": "https://github.ioclutch_v5.png"
+    },
+    {
+      "title": "Clutches List World V4.1",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Clutching TierList world V4.1.",
+      "url": "https://github.comClutches_List_World_V4.1.zip",
+      "image_url": "https://github.ioclutch_v4.png"
+    },
+    {
+      "title": "Clutches List World V4",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Clutching TierList world V4 (+15 clutches).",
+      "url": "https://github.comClutches_List_World_V4.zip",
+      "image_url": "https://github.ioclutch_v4.png"
+    },
+    {
+      "title": "Clutches List World V3",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Clutching TierList world V3 (+50 clutches in T2).",
+      "url": "https://github.comClutches_List_World_V3.zip",
+      "image_url": "https://github.ioclutch_v3.png"
+    },
+    {
+      "title": "Clutches List World V2",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.19+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Clutching TierList world V2.",
+      "url": "https://github.comClutches_List_World_V2.zip",
+      "image_url": "https://github.ioclutch_v2.png"
+    },
+    {
+      "title": "Clutches List World V1",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.19+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Original T0-T4 Clutching TierList world.",
+      "url": "https://github.comClutches_List_World_V1.zip",
+      "image_url": "https://github.ioclutch_v1.png"
+    },
+    {
+      "title": "ItsOasis Gauntlet (Clutching)",
+      "author": "ItsOasis",
+      "verified_by": "Clutching TierList",
+      "mc_version": "1.21+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching",
+        "Auto-Items"
+      ],
+      "description": "Auto-items clutching gauntlet variant.",
+      "url": "https://github.comItsOasis_Gauntlet.zip",
+      "image_url": "https://github.iounnerfed_oasis.png"
+    },
+    {
+      "title": "Unverified Clutches",
+      "author": "Clutching TierList",
+      "verified_by": "Unverified",
+      "mc_version": "1.21+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching",
+        "HT1"
+      ],
+      "description": "70 different unverified HT1 clutches.",
+      "url": "https://github.comUnverified_Clutches.zip",
+      "image_url": "https://github.ioclutch_v5.png"
+    },
+    {
+      "title": "Turnk Practice World",
+      "author": "Turnk",
+      "verified_by": "Turnk",
+      "mc_version": "1.19+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching",
+        "Practice"
+      ],
+      "description": "Clutching practice world by Turnk.",
+      "url": "https://github.comTurnks_Practice_World.zip",
+      "image_url": "https://github.iomastered.png"
+    },
+    {
+      "title": "craft_practice",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.19+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching",
+        "Crafting"
+      ],
+      "description": "Boat, ladder, hay bale and bucket craft clutch practice with timer.",
+      "url": "https://github.comcraft_practice.zip",
+      "image_url": "https://github.ioclutch_v5.png"
+    },
+    {
+      "title": "Fruitbridging List World v1.5",
+      "author": "abyssal",
+      "verified_by": "Fruitbridging TierList",
+      "mc_version": "1.21.0 - 1.21.1",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging",
+        "Fruitbridging"
+      ],
+      "description": "Official Fruitbridging TierList map v1.5.",
+      "url": "https://github.comFruitbridging_List_World_v1.5.zip",
+      "image_url": "https://github.iofb15.png"
+    },
+    {
+      "title": "Fruitbridging List Map 1.4",
+      "author": "Fruitbridging TierList",
+      "verified_by": "Official",
+      "mc_version": "1.21+",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging",
+        "Fruitbridging"
+      ],
+      "description": "Fruitbridging map 1.4 with revamped lobby.",
+      "url": "https://github.comFruitbridging_Map_1.4.zip",
+      "image_url": "https://github.iofb14.png"
+    },
+    {
+      "title": "Fruitbridging List World v1.3",
+      "author": "Fruitbridging TierList",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging"
+      ],
+      "description": "Fruitbridging TierList world v1.3.",
+      "url": "https://github.comFruitbridging_List_World_v1.3.zip",
+      "image_url": "https://github.iofb13.png"
+    },
+    {
+      "title": "Fruitbridging List World v1.2",
+      "author": "armyssal",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging"
+      ],
+      "description": "Fruitbridging TierList world v1.2.",
+      "url": "https://github.comFruitbridging_List_World_v1.2.zip",
+      "image_url": "https://github.iofb12.png"
+    },
+    {
+      "title": "Fruitbridging List World v1.1",
+      "author": "Turnk",
+      "verified_by": "Turnk",
+      "mc_version": "1.20+",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging"
+      ],
+      "description": "First Fruitbridging TierList world v1.1.",
+      "url": "https://github.comFruitbridging_List_World_v1.1.zip",
+      "image_url": "https://github.iofb11.png"
+    },
+    {
+      "title": "TheobaldTheBird Practice Map",
+      "author": "TheobaldTheBird",
+      "verified_by": "TheobaldTheBird",
+      "mc_version": "1.21.11",
+      "category": "Theo Flock",
+      "tags": [
+        "PvP",
+        "Movement",
+        "Practice"
+      ],
+      "description": "Official PvP & movement practice map (requires Fabric API & HeroBot; incompatible with Carpet).",
+      "url": "https://github.comTheobaldTheBird_Practice_Map.zip",
+      "image_url": "https://github.iotheo.png"
     }
   ]
 }

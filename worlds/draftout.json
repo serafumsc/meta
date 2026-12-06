@@ -1,12 +1,76 @@
 {
   "worlds": [
     {
-      "title": "Draftout Official Map Pack",
-      "author": "Draftout",
-      "mc_version": "1.21+",
-      "category": "Draftout",
-      "description": "Official competitive map from Draftout.",
-      "url": "https://serafumsc.github.io/meta/worlds/files/Draftout_Official.zip"
+      "title": "Early Game Practice Map",
+      "author": "Fowlest",
+      "mc_version": "1.16.1",
+      "category": "Draftout Practice",
+      "tags": [
+        "Draftout"
+      ],
+      "description": "Draftout early game splits & routing practice map from learndraftout.com.",
+      "url": "https://github.comDraftout_Early_Game.zip",
+      "page_url": "https://learndraftout.com"
+    },
+    {
+      "title": "Draftout Lab",
+      "author": "Ryguy2k4",
+      "mc_version": "1.16.1",
+      "category": "Draftout Practice",
+      "tags": [
+        "Draftout"
+      ],
+      "description": "All-in-one Draftout practice laboratory from learndraftout.com.",
+      "url": "https://github.comDraftout_Lab.zip",
+      "page_url": "https://learndraftout.com"
+    },
+    {
+      "title": "Village Practice Map",
+      "author": "sammyb",
+      "mc_version": "1.16.1",
+      "category": "Draftout Practice",
+      "tags": [
+        "Draftout"
+      ],
+      "description": "Village looting, hay bales & iron golem routing practice map.",
+      "url": "https://github.comDraftout_Village.zip",
+      "page_url": "https://learndraftout.com"
+    },
+    {
+      "title": "Search Craft Practice Map",
+      "author": "sammyb",
+      "mc_version": "1.16.1",
+      "category": "Draftout Practice",
+      "tags": [
+        "Draftout"
+      ],
+      "description": "Fast recipe-book search crafting practice map for Draftout.",
+      "url": "https://github.comDraftout_Search_Craft.zip",
+      "page_url": "https://learndraftout.com"
+    },
+    {
+      "title": "Llama's Bastion Practice Map",
+      "author": "sammyb (Unofficial Port)",
+      "mc_version": "1.16.1",
+      "category": "Draftout Practice",
+      "tags": [
+        "Draftout"
+      ],
+      "description": "Unofficial port of Llama's Bastion practice map for Draftout.",
+      "url": "https://github.comDraftout_Llamas_Bastion.zip",
+      "page_url": "https://learndraftout.com"
+    },
+    {
+      "title": "Movement Practice Map",
+      "author": "sammyb",
+      "mc_version": "1.16.1",
+      "category": "Draftout Practice",
+      "tags": [
+        "Draftout"
+      ],
+      "description": "Draftout movement & parkour routing practice map.",
+      "url": "https://github.comDraftout_Movement.zip",
+      "page_url": "https://learndraftout.com"
     }
   ]
 }

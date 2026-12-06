@@ -1,12 +1,112 @@
 {
   "worlds": [
     {
-      "title": "MCSR Practice Map (End / Bastion / Fortress)",
-      "author": "MCSR Community",
+      "title": "MCSR Practice Map",
+      "author": "Dibedy and others",
       "mc_version": "1.16.1",
-      "category": "Speedrunning",
-      "description": "Standard speedrunning practice map.",
-      "url": "https://serafumsc.github.io/meta/worlds/files/MCSR_Practice.zip"
+      "category": "MCSR Practice",
+      "tags": [
+        "MCSR Practice"
+      ],
+      "description": "All-in-one MCSR practice map from minecraftspeedrunning.com.",
+      "url": "https://github.comMCSR_Practice_Map.zip",
+      "page_url": "https://minecraftspeedrunning.com"
+    },
+    {
+      "title": "One Cycle",
+      "author": "Ryguy2k4",
+      "mc_version": "1.16.1",
+      "category": "End",
+      "tags": [
+        "End"
+      ],
+      "description": "End dragon one-cycle bed practice map.",
+      "url": "https://github.comOne_Cycle.zip",
+      "page_url": "https://minecraftspeedrunning.com"
+    },
+    {
+      "title": "Portals",
+      "author": "Semperzz and ItzToxic",
+      "mc_version": "1.16.1",
+      "category": "Nether",
+      "tags": [
+        "Nether"
+      ],
+      "description": "Blind travel & portal building practice map.",
+      "url": "https://github.comPortals.zip",
+      "page_url": "https://minecraftspeedrunning.com"
+    },
+    {
+      "title": "Bastions",
+      "author": "Llama",
+      "mc_version": "1.16.1",
+      "category": "Bastion",
+      "tags": [
+        "Bastion"
+      ],
+      "description": "All 4 bastion types routing and piglin trade practice.",
+      "url": "https://github.comBastions.zip",
+      "page_url": "https://minecraftspeedrunning.com"
+    },
+    {
+      "title": "Fortress",
+      "author": "Semperzz",
+      "mc_version": "1.16.1",
+      "category": "Fortress",
+      "tags": [
+        "Fortress"
+      ],
+      "description": "Blaze spawner & fortress navigation practice.",
+      "url": "https://github.comFortress.zip",
+      "page_url": "https://minecraftspeedrunning.com"
+    },
+    {
+      "title": "Zero Cycle / Endfights",
+      "author": "Mescht",
+      "mc_version": "1.16.1",
+      "category": "End",
+      "tags": [
+        "End"
+      ],
+      "description": "Zero-cycle and end fight practice map.",
+      "url": "https://github.comZero_Cycle_Endfights.zip",
+      "page_url": "https://minecraftspeedrunning.com"
+    },
+    {
+      "title": "Overworld",
+      "author": "7rowl",
+      "mc_version": "1.16.1",
+      "category": "Overworld",
+      "tags": [
+        "Overworld"
+      ],
+      "description": "Buried treasure, village, and ocean ravine routing practice.",
+      "url": "https://github.comOverworld_Practice.zip",
+      "page_url": "https://minecraftspeedrunning.com"
+    },
+    {
+      "title": "Crafting",
+      "author": "Semperzz",
+      "mc_version": "1.16.1",
+      "category": "Crafting",
+      "tags": [
+        "Crafting"
+      ],
+      "description": "Fast inventory & crafting table speedrun practice.",
+      "url": "https://github.comCrafting_Practice.zip",
+      "page_url": "https://minecraftspeedrunning.com"
+    },
+    {
+      "title": "Vine Seed SSG",
+      "author": "r0hkx",
+      "mc_version": "1.16.1",
+      "category": "SSG",
+      "tags": [
+        "SSG"
+      ],
+      "description": "Set Seed Glitchless vine seed practice map.",
+      "url": "https://github.comVine_Seed_SSG.zip",
+      "page_url": "https://minecraftspeedrunning.com"
     }
   ]
 }
