@@ -10,7 +10,8 @@
       ],
       "description": "Draftout early game splits & routing practice map from learndraftout.com.",
       "url": "https://github.comDraftout_Early_Game.zip",
-      "page_url": "https://learndraftout.com"
+      "page_url": "https://learndraftout.com",
+      "image_url": "https://minecraft.wiki/images/Crafting_Table_JE4_BE3_mini.png"
     },
     {
       "title": "Draftout Lab",
@@ -22,7 +23,8 @@
       ],
       "description": "All-in-one Draftout practice laboratory from learndraftout.com.",
       "url": "https://github.comDraftout_Lab.zip",
-      "page_url": "https://learndraftout.com"
+      "page_url": "https://learndraftout.com",
+      "image_url": "https://minecraft.wiki/images/Crafting_Table_JE4_BE3_mini.png"
     },
     {
       "title": "Village Practice Map",
@@ -34,7 +36,8 @@
       ],
       "description": "Village looting, hay bales & iron golem routing practice map.",
       "url": "https://github.comDraftout_Village.zip",
-      "page_url": "https://learndraftout.com"
+      "page_url": "https://learndraftout.com",
+      "image_url": "https://minecraft.wiki/images/Crafting_Table_JE4_BE3_mini.png"
     },
     {
       "title": "Search Craft Practice Map",
@@ -46,7 +49,8 @@
       ],
       "description": "Fast recipe-book search crafting practice map for Draftout.",
       "url": "https://github.comDraftout_Search_Craft.zip",
-      "page_url": "https://learndraftout.com"
+      "page_url": "https://learndraftout.com",
+      "image_url": "https://minecraft.wiki/images/Crafting_Table_JE4_BE3_mini.png"
     },
     {
       "title": "Llama's Bastion Practice Map",
@@ -58,7 +62,8 @@
       ],
       "description": "Unofficial port of Llama's Bastion practice map for Draftout.",
       "url": "https://github.comDraftout_Llamas_Bastion.zip",
-      "page_url": "https://learndraftout.com"
+      "page_url": "https://learndraftout.com",
+      "image_url": "https://minecraft.wiki/images/Crafting_Table_JE4_BE3_mini.png"
     },
     {
       "title": "Movement Practice Map",
@@ -70,7 +75,8 @@
       ],
       "description": "Draftout movement & parkour routing practice map.",
       "url": "https://github.comDraftout_Movement.zip",
-      "page_url": "https://learndraftout.com"
+      "page_url": "https://learndraftout.com",
+      "image_url": "https://minecraft.wiki/images/Crafting_Table_JE4_BE3_mini.png"
     }
   ]
 }

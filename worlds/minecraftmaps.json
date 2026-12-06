@@ -11,7 +11,8 @@
       ],
       "description": "The legendary original Dropper map from MinecraftMaps.com.",
       "url": "",
-      "page_url": "https://minecraftmaps.com"
+      "page_url": "https://minecraftmaps.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "Diversity 3",
@@ -25,7 +26,8 @@
       ],
       "description": "Multi-genre Complete the Monument map featuring Parkour, Puzzle, Trivia, and Dropper.",
       "url": "",
-      "page_url": "https://minecraftmaps.com"
+      "page_url": "https://minecraftmaps.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "Herobrine's Mansion",
@@ -39,7 +41,8 @@
       ],
       "description": "Classic Hypixel adventure map with custom boss fights and redstone mechanics.",
       "url": "",
-      "page_url": "https://minecraftmaps.com"
+      "page_url": "https://minecraftmaps.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "Parkour Spiral",
@@ -52,7 +55,8 @@
       ],
       "description": "Iconic vertical spiral parkour tower with multiple biomes and checkpoints.",
       "url": "",
-      "page_url": "https://minecraftmaps.com"
+      "page_url": "https://minecraftmaps.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "Captive Minecraft I",
@@ -65,7 +69,8 @@
       ],
       "description": "Survive inside a tiny world border that expands with every advancement you unlock.",
       "url": "",
-      "page_url": "https://minecraftmaps.com"
+      "page_url": "https://minecraftmaps.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "SkyBlock 2.1",
@@ -78,7 +83,8 @@
       ],
       "description": "The original floating island survival challenge from MinecraftMaps.com.",
       "url": "",
-      "page_url": "https://minecraftmaps.com"
+      "page_url": "https://minecraftmaps.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     }
   ]
 }

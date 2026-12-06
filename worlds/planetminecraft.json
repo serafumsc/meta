@@ -12,7 +12,8 @@
       ],
       "description": "Massive custom survival adventure map with custom lore, bosses, and structures.",
       "url": "",
-      "page_url": "https://planetminecraft.com"
+      "page_url": "https://planetminecraft.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "Greenfield",
@@ -26,7 +27,8 @@
       ],
       "description": "One of the largest and most detailed modern cities ever built in Minecraft.",
       "url": "",
-      "page_url": "https://planetminecraft.com"
+      "page_url": "https://planetminecraft.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "Broville v11",
@@ -39,7 +41,8 @@
       ],
       "description": "Classic sprawling city map packed with secrets, interiors, and quests.",
       "url": "",
-      "page_url": "https://planetminecraft.com"
+      "page_url": "https://planetminecraft.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "Kingdom of Galekin",
@@ -53,7 +56,8 @@
       ],
       "description": "Detailed medieval fantasy kingdom with dozens of towns, castles, and harbors.",
       "url": "",
-      "page_url": "https://planetminecraft.com"
+      "page_url": "https://planetminecraft.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "Tarasq \u2014 The Moving City",
@@ -66,7 +70,8 @@
       ],
       "description": "A colossal steampunk city built upon the back of a giant mechanical turtle.",
       "url": "",
-      "page_url": "https://planetminecraft.com"
+      "page_url": "https://planetminecraft.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     },
     {
       "title": "Cyberpunk Project",
@@ -80,7 +85,8 @@
       ],
       "description": "Neon-lit futuristic cyberpunk metropolis by ElysiumFire.",
       "url": "",
-      "page_url": "https://planetminecraft.com"
+      "page_url": "https://planetminecraft.com",
+      "image_url": "https://minecraft.wiki/images/Grass_Block_JE3_BE2_mini.png"
     }
   ]
 }
