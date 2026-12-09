@@ -3,7 +3,7 @@
     {
       "title": "Early Game Practice Map",
       "author": "Fowlest",
-      "mc_version": "1.16.1",
+      "mc_version": "1.21.11, 26.2, 26.3, 26.1.2, 1.21.8, 1.16.1",
       "category": "Draftout Practice",
       "tags": [
         "Draftout"
@@ -14,15 +14,27 @@
       "image_url": "https://minecraft.wiki",
       "versions": [
         {
+          "label": "1.21.11",
+          "url": "https://github.comDraftout_Early_Game.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://github.comDraftout_Early_Game.zip"
+        },
+        {
+          "label": "26.3",
+          "url": "https://github.comDraftout_Early_Game.zip"
+        },
+        {
+          "label": "26.1.2",
+          "url": "https://github.comDraftout_Early_Game.zip"
+        },
+        {
+          "label": "1.21.8",
+          "url": "https://github.comDraftout_Early_Game.zip"
+        },
+        {
           "label": "1.16.1",
-          "url": "https://github.comDraftout_Early_Game.zip"
-        },
-        {
-          "label": "1.21.4",
-          "url": "https://github.comDraftout_Early_Game.zip"
-        },
-        {
-          "label": "1.20.4",
           "url": "https://github.comDraftout_Early_Game.zip"
         }
       ]
@@ -30,7 +42,7 @@
     {
       "title": "Draftout Lab",
       "author": "Ryguy2k4",
-      "mc_version": "1.16.1",
+      "mc_version": "1.21.11, 26.2, 26.3, 26.1.2, 1.21.8, 1.16.1",
       "category": "Draftout Practice",
       "tags": [
         "Draftout"
@@ -41,15 +53,27 @@
       "image_url": "https://minecraft.wiki",
       "versions": [
         {
+          "label": "1.21.11",
+          "url": "https://github.comDraftout_Lab.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://github.comDraftout_Lab.zip"
+        },
+        {
+          "label": "26.3",
+          "url": "https://github.comDraftout_Lab.zip"
+        },
+        {
+          "label": "26.1.2",
+          "url": "https://github.comDraftout_Lab.zip"
+        },
+        {
+          "label": "1.21.8",
+          "url": "https://github.comDraftout_Lab.zip"
+        },
+        {
           "label": "1.16.1",
-          "url": "https://github.comDraftout_Lab.zip"
-        },
-        {
-          "label": "1.21.4",
-          "url": "https://github.comDraftout_Lab.zip"
-        },
-        {
-          "label": "1.20.4",
           "url": "https://github.comDraftout_Lab.zip"
         }
       ]
@@ -57,7 +81,7 @@
     {
       "title": "Village Practice Map",
       "author": "sammyb",
-      "mc_version": "1.16.1",
+      "mc_version": "1.21.11, 26.2, 26.3, 26.1.2, 1.21.8, 1.16.1",
       "category": "Draftout Practice",
       "tags": [
         "Draftout"
@@ -68,15 +92,27 @@
       "image_url": "https://minecraft.wiki",
       "versions": [
         {
+          "label": "1.21.11",
+          "url": "https://github.comDraftout_Village.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://github.comDraftout_Village.zip"
+        },
+        {
+          "label": "26.3",
+          "url": "https://github.comDraftout_Village.zip"
+        },
+        {
+          "label": "26.1.2",
+          "url": "https://github.comDraftout_Village.zip"
+        },
+        {
+          "label": "1.21.8",
+          "url": "https://github.comDraftout_Village.zip"
+        },
+        {
           "label": "1.16.1",
-          "url": "https://github.comDraftout_Village.zip"
-        },
-        {
-          "label": "1.21.4",
-          "url": "https://github.comDraftout_Village.zip"
-        },
-        {
-          "label": "1.20.4",
           "url": "https://github.comDraftout_Village.zip"
         }
       ]
@@ -84,7 +120,7 @@
     {
       "title": "Search Craft Practice Map",
       "author": "sammyb",
-      "mc_version": "1.16.1",
+      "mc_version": "1.21.11, 26.2, 26.3, 26.1.2, 1.21.8, 1.16.1",
       "category": "Draftout Practice",
       "tags": [
         "Draftout"
@@ -95,15 +131,27 @@
       "image_url": "https://minecraft.wiki",
       "versions": [
         {
+          "label": "1.21.11",
+          "url": "https://github.comDraftout_Search_Craft.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://github.comDraftout_Search_Craft.zip"
+        },
+        {
+          "label": "26.3",
+          "url": "https://github.comDraftout_Search_Craft.zip"
+        },
+        {
+          "label": "26.1.2",
+          "url": "https://github.comDraftout_Search_Craft.zip"
+        },
+        {
+          "label": "1.21.8",
+          "url": "https://github.comDraftout_Search_Craft.zip"
+        },
+        {
           "label": "1.16.1",
-          "url": "https://github.comDraftout_Search_Craft.zip"
-        },
-        {
-          "label": "1.21.4",
-          "url": "https://github.comDraftout_Search_Craft.zip"
-        },
-        {
-          "label": "1.20.4",
           "url": "https://github.comDraftout_Search_Craft.zip"
         }
       ]
@@ -111,7 +159,7 @@
     {
       "title": "Llama's Bastion Practice Map",
       "author": "sammyb (Unofficial Port)",
-      "mc_version": "1.16.1",
+      "mc_version": "1.21.11, 26.2, 26.3, 26.1.2, 1.21.8, 1.16.1",
       "category": "Draftout Practice",
       "tags": [
         "Draftout"
@@ -122,15 +170,27 @@
       "image_url": "https://minecraft.wiki",
       "versions": [
         {
+          "label": "1.21.11",
+          "url": "https://github.comDraftout_Llamas_Bastion.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://github.comDraftout_Llamas_Bastion.zip"
+        },
+        {
+          "label": "26.3",
+          "url": "https://github.comDraftout_Llamas_Bastion.zip"
+        },
+        {
+          "label": "26.1.2",
+          "url": "https://github.comDraftout_Llamas_Bastion.zip"
+        },
+        {
+          "label": "1.21.8",
+          "url": "https://github.comDraftout_Llamas_Bastion.zip"
+        },
+        {
           "label": "1.16.1",
-          "url": "https://github.comDraftout_Llamas_Bastion.zip"
-        },
-        {
-          "label": "1.21.4",
-          "url": "https://github.comDraftout_Llamas_Bastion.zip"
-        },
-        {
-          "label": "1.20.4",
           "url": "https://github.comDraftout_Llamas_Bastion.zip"
         }
       ]
@@ -138,7 +198,7 @@
     {
       "title": "Movement Practice Map",
       "author": "sammyb",
-      "mc_version": "1.16.1",
+      "mc_version": "1.21.11, 26.2, 26.3, 26.1.2, 1.21.8, 1.16.1",
       "category": "Draftout Practice",
       "tags": [
         "Draftout"
@@ -149,15 +209,27 @@
       "image_url": "https://minecraft.wiki",
       "versions": [
         {
+          "label": "1.21.11",
+          "url": "https://github.comDraftout_Movement.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://github.comDraftout_Movement.zip"
+        },
+        {
+          "label": "26.3",
+          "url": "https://github.comDraftout_Movement.zip"
+        },
+        {
+          "label": "26.1.2",
+          "url": "https://github.comDraftout_Movement.zip"
+        },
+        {
+          "label": "1.21.8",
+          "url": "https://github.comDraftout_Movement.zip"
+        },
+        {
           "label": "1.16.1",
-          "url": "https://github.comDraftout_Movement.zip"
-        },
-        {
-          "label": "1.21.4",
-          "url": "https://github.comDraftout_Movement.zip"
-        },
-        {
-          "label": "1.20.4",
           "url": "https://github.comDraftout_Movement.zip"
         }
       ]
