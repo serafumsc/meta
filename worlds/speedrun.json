@@ -1,173 +1,97 @@
 {
   "worlds": [
     {
-      "title": "MCSR Practice Map",
-      "author": "Dibedy and others",
+      "title": "MCSR Practice Map (All-in-One)",
+      "author": "Dibedy & MCSR",
       "mc_version": "1.16.1",
       "category": "MCSR Practice",
       "tags": [
-        "MCSR Practice"
+        "MCSR Practice",
+        "1.16.1"
       ],
       "description": "All-in-one MCSR practice map from minecraftspeedrunning.com.",
-      "url": "https://github.comMCSR_Practice_Map.zip",
-      "page_url": "https://minecraftspeedrunning.com",
-      "image_url": "https://minecraft.wiki",
+      "page_url": "https://github.com",
+      "url": "https://github.com",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://github.comMCSR_Practice_Map.zip"
+          "url": "https://github.com"
         }
       ]
     },
     {
-      "title": "One Cycle",
-      "author": "Ryguy2k4",
-      "mc_version": "1.16.1",
-      "category": "End",
-      "tags": [
-        "End"
-      ],
-      "description": "End dragon one-cycle bed practice map.",
-      "url": "https://github.comOne_Cycle.zip",
-      "page_url": "https://minecraftspeedrunning.com",
-      "image_url": "https://minecraft.wiki",
-      "versions": [
-        {
-          "label": "1.16.1",
-          "url": "https://github.comOne_Cycle.zip"
-        }
-      ]
-    },
-    {
-      "title": "Portals",
-      "author": "Semperzz and ItzToxic",
-      "mc_version": "1.16.1",
-      "category": "Nether",
-      "tags": [
-        "Nether"
-      ],
-      "description": "Blind travel & portal building practice map.",
-      "url": "https://github.comPortals.zip",
-      "page_url": "https://minecraftspeedrunning.com",
-      "image_url": "https://minecraft.wiki",
-      "versions": [
-        {
-          "label": "1.16.1",
-          "url": "https://github.comPortals.zip"
-        }
-      ]
-    },
-    {
-      "title": "Bastions",
+      "title": "Bastion Practice Map (All 4 Types)",
       "author": "Llama",
       "mc_version": "1.16.1",
       "category": "Bastion",
       "tags": [
-        "Bastion"
+        "Bastion",
+        "1.16.1"
       ],
       "description": "All 4 bastion types routing and piglin trade practice.",
-      "url": "https://github.comBastions.zip",
-      "page_url": "https://minecraftspeedrunning.com",
-      "image_url": "https://minecraft.wiki",
+      "page_url": "https://github.com",
+      "url": "https://github.com",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://github.comBastions.zip"
+          "url": "https://github.com"
         }
       ]
     },
     {
-      "title": "Fortress",
-      "author": "Semperzz",
-      "mc_version": "1.16.1",
-      "category": "Fortress",
-      "tags": [
-        "Fortress"
-      ],
-      "description": "Blaze spawner & fortress navigation practice.",
-      "url": "https://github.comFortress.zip",
-      "page_url": "https://minecraftspeedrunning.com",
-      "image_url": "https://minecraft.wiki",
-      "versions": [
-        {
-          "label": "1.16.1",
-          "url": "https://github.comFortress.zip"
-        }
-      ]
-    },
-    {
-      "title": "Zero Cycle / Endfights",
+      "title": "Zero Cycle / Endfights Practice",
       "author": "Mescht",
       "mc_version": "1.16.1",
       "category": "End",
       "tags": [
-        "End"
+        "End",
+        "1.16.1"
       ],
-      "description": "Zero-cycle and end fight practice map.",
-      "url": "https://github.comZero_Cycle_Endfights.zip",
-      "page_url": "https://minecraftspeedrunning.com",
-      "image_url": "https://minecraft.wiki",
+      "description": "Zero cycle, one cycle, and end fight practice map.",
+      "page_url": "https://github.com",
+      "url": "https://github.com",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://github.comZero_Cycle_Endfights.zip"
+          "url": "https://github.com"
         }
       ]
     },
     {
-      "title": "Overworld",
+      "title": "Portal & Blind Travel Practice",
+      "author": "Semperzz & ItsTavir",
+      "mc_version": "1.16.1",
+      "category": "Portals",
+      "tags": [
+        "Portals",
+        "1.16.1"
+      ],
+      "description": "Blind travel & portal building practice map.",
+      "page_url": "https://github.com",
+      "url": "https://github.com",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://github.com"
+        }
+      ]
+    },
+    {
+      "title": "Overworld Buried Treasure & Village",
       "author": "7rowl",
       "mc_version": "1.16.1",
       "category": "Overworld",
       "tags": [
-        "Overworld"
+        "Overworld",
+        "1.16.1"
       ],
       "description": "Buried treasure, village, and ocean ravine routing practice.",
-      "url": "https://github.comOverworld_Practice.zip",
-      "page_url": "https://minecraftspeedrunning.com",
-      "image_url": "https://minecraft.wiki",
+      "page_url": "https://github.com",
+      "url": "https://github.com",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://github.comOverworld_Practice.zip"
-        }
-      ]
-    },
-    {
-      "title": "Crafting",
-      "author": "Semperzz",
-      "mc_version": "1.16.1",
-      "category": "Crafting",
-      "tags": [
-        "Crafting"
-      ],
-      "description": "Fast inventory & crafting table speedrun practice.",
-      "url": "https://github.comCrafting_Practice.zip",
-      "page_url": "https://minecraftspeedrunning.com",
-      "image_url": "https://minecraft.wiki",
-      "versions": [
-        {
-          "label": "1.16.1",
-          "url": "https://github.comCrafting_Practice.zip"
-        }
-      ]
-    },
-    {
-      "title": "Vine Seed SSG",
-      "author": "r0hkx",
-      "mc_version": "1.16.1",
-      "category": "SSG",
-      "tags": [
-        "SSG"
-      ],
-      "description": "Set Seed Glitchless vine seed practice map.",
-      "url": "https://github.comVine_Seed_SSG.zip",
-      "page_url": "https://minecraftspeedrunning.com",
-      "image_url": "https://minecraft.wiki",
-      "versions": [
-        {
-          "label": "1.16.1",
-          "url": "https://github.comVine_Seed_SSG.zip"
+          "url": "https://github.com"
         }
       ]
     }
