@@ -1,29 +1,1656 @@
 {
   "worlds": [
     {
-      "title": "TheobaldTheBird Practice Map",
-      "author": "TheobaldTheBird",
-      "verified_by": "Theobald",
-      "mc_version": "1.21.11, 1.21.4, 1.20.4",
-      "category": "Theobald TierList",
+      "title": "Clutches Tierlist World V5",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.21 - 1.21.5+",
+      "category": "Clutching TierList",
       "tags": [
-        "Theobald TierList"
+        "Clutching",
+        "TierList"
       ],
-      "description": "Official PvP & movement practice map by TheobaldTheBird.",
-      "page_url": "https://mctiers.com",
-      "url": "https://githubusercontent.com/discord_1.zip",
+      "description": "Latest official Clutching TierList training world V5.",
+      "url": "https://githubusercontent.com/discord_full_1.zip",
+      "image_url": "https://minecraft.wiki",
       "versions": [
         {
-          "label": "1.21.11",
-          "url": "https://githubusercontent.com/discord_1.zip"
+          "label": "1.21 - 1.21.5+",
+          "url": "https://githubusercontent.com/discord_full_1.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://githubusercontent.com/discord_1.zip"
+          "url": "https://githubusercontent.com/discord_full_1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://githubusercontent.com/discord_1.zip"
+          "url": "https://githubusercontent.com/discord_full_1.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_1.zip"
+        }
+      ]
+    },
+    {
+      "title": "ItsOasis Gauntlet",
+      "author": "Clutching TierList",
+      "mc_version": "1.21+",
+      "category": "Clutching TierList",
+      "description": "Clutching gauntlet map from Clutching TierList Discord.",
+      "url": "https://githubusercontent.com/discord_full_2.zip",
+      "versions": [
+        {
+          "label": "1.21+",
+          "url": "https://githubusercontent.com/discord_full_2.zip"
+        }
+      ]
+    },
+    {
+      "title": "Unverified Clutches",
+      "author": "Clutching TierList",
+      "verified_by": "Unverified",
+      "mc_version": "1.21+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching",
+        "HT1"
+      ],
+      "description": "70 different unverified HT1 clutches.",
+      "url": "https://githubusercontent.com/discord_full_3.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21+",
+          "url": "https://githubusercontent.com/discord_full_3.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_3.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_3.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_3.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_3.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitberries Parkour Gauntlet Rush",
+      "author": "Fruitberries",
+      "verified_by": "Fruitberries",
+      "mc_version": "26.2",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Movement"
+      ],
+      "description": "Fruitberries parkour gauntlet rush (4 Maps combined).",
+      "url": "https://githubusercontent.com/discord_full_4.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_4.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_4.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_4.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_4.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitberries Parkour Gauntlet 2",
+      "author": "fruitberries",
+      "verified_by": "fruitberries",
+      "mc_version": "1.21.10",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Movement"
+      ],
+      "description": "Updated + QOL Version of fruitberries' original world (Unmodified Map 1.16.1).",
+      "url": "https://githubusercontent.com/discord_full_5.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.10",
+          "url": "https://githubusercontent.com/discord_full_5.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_5.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_5.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_5.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_5.zip"
+        }
+      ]
+    },
+    {
+      "title": "HARDER ItsOasis Gauntlet",
+      "author": "@Turnk",
+      "verified_by": "@Turnk",
+      "mc_version": "1.20.1",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Added slight QOL adjustments, should be fully future proof. Doing it on 1.20.1 is aura sooo.",
+      "url": "https://githubusercontent.com/discord_full_6.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20.1",
+          "url": "https://githubusercontent.com/discord_full_6.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_6.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_6.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_6.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_6.zip"
+        }
+      ]
+    },
+    {
+      "title": "EVEN Harder ItsOasis Gauntlet",
+      "author": "@Turnk",
+      "verified_by": "@Turnk",
+      "mc_version": "1.21",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Added slight QOL adjustments, should be fully future proof to update to a newer version.",
+      "url": "https://githubusercontent.com/discord_full_7.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21",
+          "url": "https://githubusercontent.com/discord_full_7.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_7.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_7.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_7.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_7.zip"
+        }
+      ]
+    },
+    {
+      "title": "holidays!",
+      "author": "@abyssal, @Ozil, @noz",
+      "verified_by": "AbyssalMC",
+      "mc_version": "26.1",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Trident",
+        "Mace",
+        "Spear"
+      ],
+      "description": "Easy map for new players, run /function holiday:deathless to beat it without checkpoints. WR time: 0:47:65 (AbyssalMC).",
+      "url": "https://githubusercontent.com/discord_full_8.zip",
+      "image_url": "https://minecraft.wiki",
+      "video_url": "https://youtube.com",
+      "versions": [
+        {
+          "label": "26.1",
+          "url": "https://githubusercontent.com/discord_full_8.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_8.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_8.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_8.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_8.zip"
+        }
+      ]
+    },
+    {
+      "title": "Tartarus",
+      "author": "@ilverfgish",
+      "verified_by": "Unverified",
+      "mc_version": "1.21.8",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Mace",
+        "Movement"
+      ],
+      "description": "Note: Cheesing the Creaking section with use of f5 will result in the run being invalid.",
+      "url": "https://githubusercontent.com/discord_full_9.zip",
+      "image_url": "https://minecraft.wiki",
+      "video_url": "https://youtu.be",
+      "versions": [
+        {
+          "label": "1.21.8",
+          "url": "https://githubusercontent.com/discord_full_9.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_9.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_9.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_9.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_9.zip"
+        }
+      ]
+    },
+    {
+      "title": "Triple Trials",
+      "author": "@Ozil, @noz, @pro6603",
+      "verified_by": "@Ozil, @noz, @pro6603",
+      "mc_version": "26.2",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Mace"
+      ],
+      "description": "3 Player gauntlet.",
+      "url": "https://githubusercontent.com/discord_full_10.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_10.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_10.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_10.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_10.zip"
+        }
+      ]
+    },
+    {
+      "title": "Mace Parkour",
+      "author": "Turnk",
+      "verified_by": "Turnk",
+      "mc_version": "1.20.6",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Bridging",
+        "Mace"
+      ],
+      "description": "Mace Parkour gauntlet by Turnk.",
+      "url": "https://githubusercontent.com/discord_full_11.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20.6",
+          "url": "https://githubusercontent.com/discord_full_11.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_11.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_11.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_11.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_11.zip"
+        }
+      ]
+    },
+    {
+      "title": "Spleefy",
+      "author": "@Ozil",
+      "verified_by": "@Ozil",
+      "mc_version": "1.21.8",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Mace"
+      ],
+      "description": "Spleefy mace gauntlet.",
+      "url": "https://githubusercontent.com/discord_full_12.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.8",
+          "url": "https://githubusercontent.com/discord_full_12.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_12.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_12.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_12.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_12.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitbridging List World v1.5",
+      "author": "abyssal",
+      "verified_by": "Fruitbridging TierList",
+      "mc_version": "1.21.0 - 1.21.1",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging",
+        "Fruitbridging"
+      ],
+      "description": "Official Fruitbridging TierList map v1.5.",
+      "url": "https://githubusercontent.com/discord_full_13.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.0 - 1.21.1",
+          "url": "https://githubusercontent.com/discord_full_13.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_13.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_13.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_13.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_13.zip"
+        }
+      ]
+    },
+    {
+      "title": "TheobaldTheBird Practice Map",
+      "author": "TheobaldTheBird",
+      "verified_by": "TheobaldTheBird",
+      "mc_version": "1.21.11",
+      "category": "Theo Flock",
+      "tags": [
+        "PvP",
+        "Movement",
+        "Practice"
+      ],
+      "description": "Official PvP & movement practice map (requires Fabric API & HeroBot; incompatible with Carpet).",
+      "url": "https://githubusercontent.com/discord_full_14.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.11",
+          "url": "https://githubusercontent.com/discord_full_14.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_14.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_14.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_14.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_14.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitberries Parkour Gauntlet 1",
+      "author": "fruitberries",
+      "verified_by": "fruitberries",
+      "mc_version": "1.21.10",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Movement"
+      ],
+      "description": "Updated + QOL Version of fruitberries' original world (Unmodified Map 1.8.9).",
+      "url": "https://githubusercontent.com/discord_full_15.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.10",
+          "url": "https://githubusercontent.com/discord_full_15.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_15.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_15.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_15.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_15.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitberries Parkour Gauntlet 3 (Y=BUILD HEIGHT)",
+      "author": "Gauntlet TierList",
+      "mc_version": "1.16+",
+      "category": "Gauntlet TierList",
+      "description": "Build height parkour gauntlet challenge.",
+      "url": "https://githubusercontent.com/discord_full_16.zip",
+      "versions": [
+        {
+          "label": "1.16+",
+          "url": "https://githubusercontent.com/discord_full_16.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitberries Parkour Gauntlet 4",
+      "author": "fruitberries",
+      "verified_by": "fruitberries",
+      "mc_version": "1.21.10",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Recreation",
+        "Movement"
+      ],
+      "description": "Minecraft Parkour Gauntlet 4. Slight QoL features added. Recreation By: @Mitzi and @pgpepgpgpg.",
+      "url": "https://githubusercontent.com/discord_full_17.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.10",
+          "url": "https://githubusercontent.com/discord_full_17.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_17.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_17.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_17.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_17.zip"
+        }
+      ]
+    },
+    {
+      "title": "Unnerfed ItsOasis Gauntlet",
+      "author": "ItsOasis",
+      "verified_by": "@Ozil",
+      "mc_version": "1.21.0",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Recreation"
+      ],
+      "description": "Recreation By: @Ozil. If you want to change any commands run: /execute in overworld run tp @p -40 94 172",
+      "url": "https://githubusercontent.com/discord_full_18.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.0",
+          "url": "https://githubusercontent.com/discord_full_18.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_18.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_18.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_18.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_18.zip"
+        }
+      ]
+    },
+    {
+      "title": "Nya Nya",
+      "author": "@Ozil & @noz",
+      "verified_by": "Unverified (no pauses)",
+      "mc_version": "26.2",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Spear",
+        "Movement",
+        "Mace"
+      ],
+      "description": "Nya Nya gauntlet.",
+      "url": "https://githubusercontent.com/discord_full_19.zip",
+      "image_url": "https://minecraft.wiki",
+      "video_url": "https://youtu.be",
+      "versions": [
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_19.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_19.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_19.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_19.zip"
+        }
+      ]
+    },
+    {
+      "title": "Turnk) Mastered Gauntlet",
+      "author": "Gauntlet TierList",
+      "mc_version": "1.21+",
+      "category": "Gauntlet TierList",
+      "description": "Mastered gauntlet course by Turnk.",
+      "url": "https://githubusercontent.com/discord_full_20.zip",
+      "versions": [
+        {
+          "label": "1.21+",
+          "url": "https://githubusercontent.com/discord_full_20.zip"
+        }
+      ]
+    },
+    {
+      "title": "TriedYapper Parkour Gauntlet",
+      "author": "@TriedYapper",
+      "verified_by": "@TriedYapper",
+      "mc_version": "1.21(.1)",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Bridging",
+        "Movement"
+      ],
+      "description": "Map made on 1.21, newer versions should work. Fixed Map by: @pgpgpgpgpg.",
+      "url": "https://githubusercontent.com/discord_full_21.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21(.1)",
+          "url": "https://githubusercontent.com/discord_full_21.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_21.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_21.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_21.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_21.zip"
+        }
+      ]
+    },
+    {
+      "title": "Rail Run",
+      "author": "@noz",
+      "verified_by": "@Ozil",
+      "mc_version": "1.21.11",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Mace"
+      ],
+      "description": "Rail Run gauntlet by @noz.",
+      "url": "https://githubusercontent.com/discord_full_22.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.11",
+          "url": "https://githubusercontent.com/discord_full_22.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_22.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_22.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_22.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_22.zip"
+        }
+      ]
+    },
+    {
+      "title": "The most ANXIOUS Parkour Gauntlet",
+      "author": "Kenadian",
+      "verified_by": "Kenadian",
+      "mc_version": "1.21.10",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Movement",
+        "Recreation"
+      ],
+      "description": "ANXIOUS Parkour Gauntlet. Be careful breaking crystals in creative. Recreation By: @pepepepepepg.",
+      "url": "https://githubusercontent.com/discord_full_23.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.10",
+          "url": "https://githubusercontent.com/discord_full_23.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_23.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_23.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_23.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_23.zip"
+        }
+      ]
+    },
+    {
+      "title": "Duo Parkour Gauntlet",
+      "author": "Corealis & Kenadian",
+      "verified_by": "Kenadian & Corealis",
+      "mc_version": "1.21.10",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Bridging",
+        "Recreation",
+        "Movement"
+      ],
+      "description": "Your side doesn't affect completion just as long as you both complete the gauntlet entering the boat at the end.",
+      "url": "https://githubusercontent.com/discord_full_24.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.10",
+          "url": "https://githubusercontent.com/discord_full_24.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_24.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_24.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_24.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_24.zip"
+        }
+      ]
+    },
+    {
+      "title": "PigGod Gauntlets",
+      "author": "@pgpgpgpgpg",
+      "verified_by": "@pgpgpgpgpg",
+      "mc_version": "1.21.0",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Movement",
+        "Clutching",
+        "Trident"
+      ],
+      "description": "Includes PigGod Trident, Hex tower Gauntlet, MCCI Parkour Gauntlet, 1x1 Trident. Downgrade to 1.20.4 or earlier for PigGod Trident.",
+      "url": "https://githubusercontent.com/discord_full_25.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.0",
+          "url": "https://githubusercontent.com/discord_full_25.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_25.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_25.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_25.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_25.zip"
+        }
+      ]
+    },
+    {
+      "title": "Baablu Parkour Gauntlet 1",
+      "author": "Baablu",
+      "verified_by": "@Mitzi",
+      "mc_version": "1.18.2",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Recreation",
+        "Movement"
+      ],
+      "description": "Baablu's Manhunt Gauntlet. Downgrade to 1.18.1 or 1.18 for ghost scaffolding.",
+      "url": "https://githubusercontent.com/discord_full_26.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.18.2",
+          "url": "https://githubusercontent.com/discord_full_26.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_26.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_26.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_26.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_26.zip"
+        }
+      ]
+    },
+    {
+      "title": "Baablu Parkour Gauntlet 2 (MLG CACTUS)",
+      "author": "Gauntlet TierList",
+      "mc_version": "1.21+",
+      "category": "Gauntlet TierList",
+      "description": "Second Baablu gauntlet featuring MLG Cactus.",
+      "url": "https://githubusercontent.com/discord_full_27.zip",
+      "versions": [
+        {
+          "label": "1.21+",
+          "url": "https://githubusercontent.com/discord_full_27.zip"
+        }
+      ]
+    },
+    {
+      "title": "Gonk_e Mace Gauntlet",
+      "author": "Gonk_e",
+      "verified_by": "Gonk_e",
+      "mc_version": "1.21(.1)",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Mace"
+      ],
+      "description": "Gonk_e Mace Gauntlet.",
+      "url": "https://githubusercontent.com/discord_full_28.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21(.1)",
+          "url": "https://githubusercontent.com/discord_full_28.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_28.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_28.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_28.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_28.zip"
+        }
+      ]
+    },
+    {
+      "title": "Prison break 1 & 2",
+      "author": "@abyssal",
+      "verified_by": "@abyssal",
+      "mc_version": "1.21.10",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Recreation",
+        "Movement",
+        "Clutching",
+        "Bridging"
+      ],
+      "description": "Both Goosey gauntlets in one map (spawn at -25 1 12). First: Parkour, Clutching, Bridging. Second: Parkour, Bridging, Block Placements.",
+      "url": "https://githubusercontent.com/discord_full_29.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.10",
+          "url": "https://githubusercontent.com/discord_full_29.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_29.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_29.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_29.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_29.zip"
+        }
+      ]
+    },
+    {
+      "title": "Abyssal Spleef Trident",
+      "author": "@abyssal",
+      "verified_by": "@abyssal",
+      "mc_version": "1.21.10",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Trident",
+        "Recreation"
+      ],
+      "description": "Verified pre 1.21.2 so don't hold space on slime blocks. Recreation By: @pgpgpgpgpg.",
+      "url": "https://githubusercontent.com/discord_full_30.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.10",
+          "url": "https://githubusercontent.com/discord_full_30.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_30.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_30.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_30.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_30.zip"
+        }
+      ]
+    },
+    {
+      "title": "Abyssal Trident Course",
+      "author": "@abyssal",
+      "verified_by": "@abyssal",
+      "mc_version": "1.20.4",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Bridging",
+        "Trident"
+      ],
+      "description": "Abyssal Trident Course.",
+      "url": "https://githubusercontent.com/discord_full_31.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_31.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_31.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_31.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_31.zip"
+        }
+      ]
+    },
+    {
+      "title": "Trident Trickshots",
+      "author": "@abyssal",
+      "verified_by": "@abyssal",
+      "mc_version": "1.20.4",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Trident"
+      ],
+      "description": "Trident Trickshots gauntlet.",
+      "url": "https://githubusercontent.com/discord_full_32.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_32.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_32.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_32.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_32.zip"
+        }
+      ]
+    },
+    {
+      "title": "Candy Land",
+      "author": "@TriedYapper & @Ozil",
+      "verified_by": "@Turnk",
+      "mc_version": "1.21.8",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Mace",
+        "Movement"
+      ],
+      "description": "Candy Land gauntlet.",
+      "url": "https://githubusercontent.com/discord_full_33.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.8",
+          "url": "https://githubusercontent.com/discord_full_33.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_33.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_33.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_33.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_33.zip"
+        }
+      ]
+    },
+    {
+      "title": "Mushroom Valley",
+      "author": "Turnk",
+      "verified_by": "Turnk",
+      "mc_version": "1.20.4",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Trident"
+      ],
+      "description": "Mushroom Valley trident course.",
+      "url": "https://githubusercontent.com/discord_full_34.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_34.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_34.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_34.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_34.zip"
+        }
+      ]
+    },
+    {
+      "title": "Clutches List World V4.1",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Clutching TierList world V4.1.",
+      "url": "https://githubusercontent.com/discord_full_35.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20+",
+          "url": "https://githubusercontent.com/discord_full_35.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_35.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_35.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_35.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_35.zip"
+        }
+      ]
+    },
+    {
+      "title": "Clutches List World V4",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Clutching TierList world V4 (+15 clutches).",
+      "url": "https://githubusercontent.com/discord_full_36.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20+",
+          "url": "https://githubusercontent.com/discord_full_36.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_36.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_36.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_36.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_36.zip"
+        }
+      ]
+    },
+    {
+      "title": "Clutches List World V3",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Clutching TierList world V3 (+50 clutches in T2).",
+      "url": "https://githubusercontent.com/discord_full_37.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20+",
+          "url": "https://githubusercontent.com/discord_full_37.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_37.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_37.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_37.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_37.zip"
+        }
+      ]
+    },
+    {
+      "title": "Clutches List World V2",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.19+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Clutching TierList world V2.",
+      "url": "https://githubusercontent.com/discord_full_38.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.19+",
+          "url": "https://githubusercontent.com/discord_full_38.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_38.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_38.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_38.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_38.zip"
+        }
+      ]
+    },
+    {
+      "title": "Clutches List World V1",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.19+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching"
+      ],
+      "description": "Original T0-T4 Clutching TierList world.",
+      "url": "https://githubusercontent.com/discord_full_39.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.19+",
+          "url": "https://githubusercontent.com/discord_full_39.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_39.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_39.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_39.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_39.zip"
+        }
+      ]
+    },
+    {
+      "title": "ItsOasis Gauntlet (Clutching)",
+      "author": "ItsOasis",
+      "verified_by": "Clutching TierList",
+      "mc_version": "1.21+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching",
+        "Auto-Items"
+      ],
+      "description": "Auto-items clutching gauntlet variant.",
+      "url": "https://githubusercontent.com/discord_full_40.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21+",
+          "url": "https://githubusercontent.com/discord_full_40.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_40.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_40.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_40.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_40.zip"
+        }
+      ]
+    },
+    {
+      "title": "Turnk Practice World",
+      "author": "Turnk",
+      "verified_by": "Turnk",
+      "mc_version": "1.19+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching",
+        "Practice"
+      ],
+      "description": "Clutching practice world by Turnk.",
+      "url": "https://githubusercontent.com/discord_full_41.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.19+",
+          "url": "https://githubusercontent.com/discord_full_41.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_41.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_41.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_41.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_41.zip"
+        }
+      ]
+    },
+    {
+      "title": "craft_practice",
+      "author": "Clutching TierList",
+      "verified_by": "Official",
+      "mc_version": "1.19+",
+      "category": "Clutching TierList",
+      "tags": [
+        "Clutching",
+        "Crafting"
+      ],
+      "description": "Boat, ladder, hay bale and bucket craft clutch practice with timer.",
+      "url": "https://githubusercontent.com/discord_full_42.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.19+",
+          "url": "https://githubusercontent.com/discord_full_42.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_42.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_42.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_42.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_42.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitbridging List Map 1.4",
+      "author": "Fruitbridging TierList",
+      "verified_by": "Official",
+      "mc_version": "1.21+",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging",
+        "Fruitbridging"
+      ],
+      "description": "Fruitbridging map 1.4 with revamped lobby.",
+      "url": "https://githubusercontent.com/discord_full_43.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21+",
+          "url": "https://githubusercontent.com/discord_full_43.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_43.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_43.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_43.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_43.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitbridging List World v1.3",
+      "author": "Fruitbridging TierList",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging"
+      ],
+      "description": "Fruitbridging TierList world v1.3.",
+      "url": "https://githubusercontent.com/discord_full_44.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20+",
+          "url": "https://githubusercontent.com/discord_full_44.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_44.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_44.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_44.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_44.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitbridging List World v1.2",
+      "author": "armyssal",
+      "verified_by": "Official",
+      "mc_version": "1.20+",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging"
+      ],
+      "description": "Fruitbridging TierList world v1.2.",
+      "url": "https://githubusercontent.com/discord_full_45.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20+",
+          "url": "https://githubusercontent.com/discord_full_45.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_45.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_45.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_45.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_45.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitbridging List World v1.1",
+      "author": "Turnk",
+      "verified_by": "Turnk",
+      "mc_version": "1.20+",
+      "category": "Fruitbridging TierList",
+      "tags": [
+        "Bridging"
+      ],
+      "description": "First Fruitbridging TierList world v1.1.",
+      "url": "https://githubusercontent.com/discord_full_46.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.20+",
+          "url": "https://githubusercontent.com/discord_full_46.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_46.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_46.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_46.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_46.zip"
+        }
+      ]
+    },
+    {
+      "title": "Turnk Mastered Gauntlet",
+      "author": "@Turnk",
+      "verified_by": "@Turnk",
+      "mc_version": "1.21",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Recreation",
+        "Movement"
+      ],
+      "description": "I Mastered Minecraft. Recreation By: @pepepepepepg. Don't hold space on slime blocks if upgrading.",
+      "url": "https://githubusercontent.com/discord_full_47.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21",
+          "url": "https://githubusercontent.com/discord_full_47.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_47.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_47.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_47.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_47.zip"
+        }
+      ]
+    },
+    {
+      "title": "Baablu Parkour Gauntlet 2",
+      "author": "Baablu",
+      "verified_by": "Baablu",
+      "mc_version": "1.21",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Clutching",
+        "Movement"
+      ],
+      "description": "Clutch Gauntlet 2 Baablu (MLG CACTUS?). Updated + QOL Version of Baablu's original world (Unmodified Map 1.17.1).",
+      "url": "https://githubusercontent.com/discord_full_48.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21",
+          "url": "https://githubusercontent.com/discord_full_48.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_48.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_48.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_48.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_48.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fruitberries Parkour Gauntlet 3",
+      "author": "fruitberries",
+      "verified_by": "fruitberries",
+      "mc_version": "1.21.10",
+      "category": "Gauntlet TierList",
+      "tags": [
+        "Movement",
+        "Recreation"
+      ],
+      "description": "GOING UP (Y=5 -> Y=BUILD HEIGHT) - Minecraft Parkour Gauntlet. Recreation by @Mitzi.",
+      "url": "https://githubusercontent.com/discord_full_49.zip",
+      "image_url": "https://minecraft.wiki",
+      "versions": [
+        {
+          "label": "1.21.10",
+          "url": "https://githubusercontent.com/discord_full_49.zip"
+        },
+        {
+          "label": "26.2",
+          "url": "https://githubusercontent.com/discord_full_49.zip"
+        },
+        {
+          "label": "1.21.4",
+          "url": "https://githubusercontent.com/discord_full_49.zip"
+        },
+        {
+          "label": "1.20.4",
+          "url": "https://githubusercontent.com/discord_full_49.zip"
+        },
+        {
+          "label": "1.8.9",
+          "url": "https://githubusercontent.com/discord_full_49.zip"
         }
       ]
     },
@@ -37,20 +1664,20 @@
         "Fruitbridging TierList"
       ],
       "description": "Official Fruitbridging TierList map v1.5 with revamped lobby.",
-      "page_url": "https://mctiers.com",
-      "url": "https://githubusercontent.com/discord_2.zip",
+      "page_url": "https://discord.gg",
+      "url": "https://githubusercontent.com/discord_full_50.zip",
       "versions": [
         {
           "label": "1.21.8",
-          "url": "https://githubusercontent.com/discord_2.zip"
+          "url": "https://githubusercontent.com/discord_full_50.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://githubusercontent.com/discord_2.zip"
+          "url": "https://githubusercontent.com/discord_full_50.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://githubusercontent.com/discord_2.zip"
+          "url": "https://githubusercontent.com/discord_full_50.zip"
         }
       ]
     },
@@ -64,20 +1691,20 @@
         "Clutching TierList"
       ],
       "description": "Boat, ladder, hay bale, and bucket clutch practice map.",
-      "page_url": "https://mctiers.com",
-      "url": "https://githubusercontent.com/discord_3.zip",
+      "page_url": "https://discord.gg",
+      "url": "https://githubusercontent.com/discord_full_51.zip",
       "versions": [
         {
           "label": "1.21.4",
-          "url": "https://githubusercontent.com/discord_3.zip"
+          "url": "https://githubusercontent.com/discord_full_51.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://githubusercontent.com/discord_3.zip"
+          "url": "https://githubusercontent.com/discord_full_51.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://githubusercontent.com/discord_3.zip"
+          "url": "https://githubusercontent.com/discord_full_51.zip"
         }
       ]
     },
@@ -91,20 +1718,20 @@
         "Gauntlets TierList"
       ],
       "description": "Multi-stage movement & obstacle gauntlets for Discord TierList.",
-      "page_url": "https://mctiers.com",
-      "url": "https://githubusercontent.com/discord_4.zip",
+      "page_url": "https://discord.gg",
+      "url": "https://githubusercontent.com/discord_full_52.zip",
       "versions": [
         {
           "label": "1.21.4",
-          "url": "https://githubusercontent.com/discord_4.zip"
+          "url": "https://githubusercontent.com/discord_full_52.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://githubusercontent.com/discord_4.zip"
+          "url": "https://githubusercontent.com/discord_full_52.zip"
         },
         {
           "label": "1.16.1",
-          "url": "https://githubusercontent.com/discord_4.zip"
+          "url": "https://githubusercontent.com/discord_full_52.zip"
         }
       ]
     },
@@ -119,19 +1746,19 @@
       ],
       "description": "Mace slam, wind charge jump, and elytra-mace practice arena.",
       "page_url": "https://mctiers.com",
-      "url": "https://githubusercontent.com/discord_5.zip",
+      "url": "https://githubusercontent.com/discord_full_53.zip",
       "versions": [
         {
           "label": "1.21.11",
-          "url": "https://githubusercontent.com/discord_5.zip"
+          "url": "https://githubusercontent.com/discord_full_53.zip"
         },
         {
           "label": "1.21.8",
-          "url": "https://githubusercontent.com/discord_5.zip"
+          "url": "https://githubusercontent.com/discord_full_53.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://githubusercontent.com/discord_5.zip"
+          "url": "https://githubusercontent.com/discord_full_53.zip"
         }
       ]
     },
@@ -146,15 +1773,15 @@
       ],
       "description": "Respawn anchor, hit-crystal, and totem refill training map.",
       "page_url": "https://mctiers.com",
-      "url": "https://githubusercontent.com/discord_6.zip",
+      "url": "https://githubusercontent.com/discord_full_54.zip",
       "versions": [
         {
           "label": "1.21.4",
-          "url": "https://githubusercontent.com/discord_6.zip"
+          "url": "https://githubusercontent.com/discord_full_54.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://githubusercontent.com/discord_6.zip"
+          "url": "https://githubusercontent.com/discord_full_54.zip"
         }
       ]
     },
@@ -168,20 +1795,20 @@
         "Parkour TierList"
       ],
       "description": "Progressive jump training hub (4-block, neos, headhitters, jam).",
-      "page_url": "https://mctiers.com",
-      "url": "https://githubusercontent.com/discord_7.zip",
+      "page_url": "https://mcpk.wiki",
+      "url": "https://githubusercontent.com/discord_full_55.zip",
       "versions": [
         {
           "label": "1.8.9",
-          "url": "https://githubusercontent.com/discord_7.zip"
+          "url": "https://githubusercontent.com/discord_full_55.zip"
         },
         {
           "label": "1.12.2",
-          "url": "https://githubusercontent.com/discord_7.zip"
+          "url": "https://githubusercontent.com/discord_full_55.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://githubusercontent.com/discord_7.zip"
+          "url": "https://githubusercontent.com/discord_full_55.zip"
         }
       ]
     },
@@ -195,16 +1822,16 @@
         "Bridging TierList"
       ],
       "description": "Bridging practice island with CPS & block-per-second meter.",
-      "page_url": "https://mctiers.com",
-      "url": "https://githubusercontent.com/discord_8.zip",
+      "page_url": "https://discord.gg",
+      "url": "https://githubusercontent.com/discord_full_56.zip",
       "versions": [
         {
           "label": "1.8.9",
-          "url": "https://githubusercontent.com/discord_8.zip"
+          "url": "https://githubusercontent.com/discord_full_56.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://githubusercontent.com/discord_8.zip"
+          "url": "https://githubusercontent.com/discord_full_56.zip"
         }
       ]
     }
