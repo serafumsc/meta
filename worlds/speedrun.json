@@ -9,13 +9,13 @@
         "MCSR Practice",
         "1.16.1"
       ],
-      "description": "All-in-one MCSR practice map from minecraftspeedrunning.com.",
-      "page_url": "https://github.com",
-      "url": "https://github.com",
+      "description": "All-in-one MCSR practice map (Bastions, Fortresses, Zero Cycle, Overworld, End, Portals).",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_1.zip",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://github.com"
+          "url": "https://githubusercontent.com/speedrun_1.zip"
         }
       ]
     },
@@ -28,13 +28,13 @@
         "Bastion",
         "1.16.1"
       ],
-      "description": "All 4 bastion types routing and piglin trade practice.",
-      "page_url": "https://github.com",
-      "url": "https://github.com",
+      "description": "Housing, Stables, Treasure, and Bridge bastion routing & piglin trade practice.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_2.zip",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://github.com"
+          "url": "https://githubusercontent.com/speedrun_2.zip"
         }
       ]
     },
@@ -47,13 +47,13 @@
         "End",
         "1.16.1"
       ],
-      "description": "Zero cycle, one cycle, and end fight practice map.",
-      "page_url": "https://github.com",
-      "url": "https://github.com",
+      "description": "Zero cycle, one cycle, and end fight bed/bow practice map.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_3.zip",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://github.com"
+          "url": "https://githubusercontent.com/speedrun_3.zip"
         }
       ]
     },
@@ -66,13 +66,13 @@
         "Portals",
         "1.16.1"
       ],
-      "description": "Blind travel & portal building practice map.",
-      "page_url": "https://github.com",
-      "url": "https://github.com",
+      "description": "Blind travel, ocean magma ravine, and lava pool portal building practice.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_4.zip",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://github.com"
+          "url": "https://githubusercontent.com/speedrun_4.zip"
         }
       ]
     },
@@ -85,13 +85,203 @@
         "Overworld",
         "1.16.1"
       ],
-      "description": "Buried treasure, village, and ocean ravine routing practice.",
-      "page_url": "https://github.com",
-      "url": "https://github.com",
+      "description": "Mapless buried treasure, village looting, and shipwreck routing practice.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_5.zip",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://github.com"
+          "url": "https://githubusercontent.com/speedrun_5.zip"
+        }
+      ]
+    },
+    {
+      "title": "Stronghold Navigation & Eye Spy",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "Stronghold",
+      "tags": [
+        "Stronghold",
+        "1.16.1"
+      ],
+      "description": "Starter staircase navigation, portal room finding, and silverfish spawner practice.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_6.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_6.zip"
+        }
+      ]
+    },
+    {
+      "title": "Nether Fortress & Blaze Routing",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "Fortress",
+      "tags": [
+        "Fortress",
+        "1.16.1"
+      ],
+      "description": "Blaze spawner positioning, rod drop pacing, and wither skeleton dodging.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_7.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_7.zip"
+        }
+      ]
+    },
+    {
+      "title": "Fast Crafting & Search Craft Trainer",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "Crafting",
+      "tags": [
+        "Crafting",
+        "1.16.1"
+      ],
+      "description": "Recipe book search-crafting splits for beds, buckets, eyes, and boats.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_8.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_8.zip"
+        }
+      ]
+    },
+    {
+      "title": "Boat Eye & Precision Angle Trainer",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "Overworld",
+      "tags": [
+        "Overworld",
+        "1.16.1"
+      ],
+      "description": "Boat eye triangulation and sub-pixel angle measurement practice.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_9.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_9.zip"
+        }
+      ]
+    },
+    {
+      "title": "One Cycle Dragon Perch Practice",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "End",
+      "tags": [
+        "End",
+        "1.16.1"
+      ],
+      "description": "Consistent 4-6 bed one-cycle dragon kills from all perch angles.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_10.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_10.zip"
+        }
+      ]
+    },
+    {
+      "title": "Tower & Pillars End Practice",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "End",
+      "tags": [
+        "End",
+        "1.16.1"
+      ],
+      "description": "End crystal tower climbing, bow shots, and pearl clutch saves.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_11.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_11.zip"
+        }
+      ]
+    },
+    {
+      "title": "Ravine & Magma Portal Split",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "Portals",
+      "tags": [
+        "Portals",
+        "1.16.1"
+      ],
+      "description": "Underwater magma ravine bucket-door portal building speed drill.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_12.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_12.zip"
+        }
+      ]
+    },
+    {
+      "title": "Piglin Bartering & Pearl Timing",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "Bastion",
+      "tags": [
+        "Bastion",
+        "1.16.1"
+      ],
+      "description": "Fast gold dropping, hole trapping, and inventory management during barters.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_13.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_13.zip"
+        }
+      ]
+    },
+    {
+      "title": "Lava Pool 10-Second Portal Drill",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "Portals",
+      "tags": [
+        "Portals",
+        "1.16.1"
+      ],
+      "description": "Classic surface lava pool water-cast portal setups from every angle.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_14.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_14.zip"
+        }
+      ]
+    },
+    {
+      "title": "Full RSG Pace Simulator",
+      "author": "MCSR Community",
+      "mc_version": "1.16.1",
+      "category": "MCSR Practice",
+      "tags": [
+        "MCSR Practice",
+        "1.16.1"
+      ],
+      "description": "Timed split-by-split RSG run simulator from spawn to dragon death.",
+      "page_url": "https://minecraftspeedrunning.com",
+      "url": "https://githubusercontent.com/speedrun_15.zip",
+      "versions": [
+        {
+          "label": "1.16.1",
+          "url": "https://githubusercontent.com/speedrun_15.zip"
         }
       ]
     }
