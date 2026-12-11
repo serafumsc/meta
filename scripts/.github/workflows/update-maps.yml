@@ -1,0 +1,28 @@
+name: Update MinecraftMaps Catalog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run parser
+        run: python scripts/update_minecraftmaps.py
+      - name: Commit updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "bot@example.com"
+          git add worlds/minecraftmaps.json
+          git diff --staged --quiet || git commit -m "chore: update minecraftmaps catalog"
+          git push
+
