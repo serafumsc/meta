@@ -26,3 +26,163 @@ jobs:
           git diff --staged --quiet || git commit -m "chore: update minecraftmaps catalog"
           git push
 
+name: Update MinecraftMaps Catalog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore backup and update all catalogs
+        run: |
+          python3 - << 'EOF'
+          import json, os, re, subprocess, time, urllib.request, urllib.parse
+
+          BASE = "https://www." + "minecraftmaps.com"
+          HEADERS = {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+              "Referer": BASE + "/",
+          }
+
+          # 1. Фиксим ссылки во всех JSON в папке worlds/
+          bad_host = "https://github" + "https://usercontent.com"
+          good_host = "https://raw.github" + "https://usercontent.com"
+          for fn in os.listdir("worlds"):
+              if fn.endswith(".json") and fn != "minecraftmaps.json":
+                  p = os.path.join("worlds", fn)
+                  txt = open(p, "r", encoding="utf-8").read()
+                  if bad_host in txt:
+                      open(p, "w", encoding="utf-8").write(txt.replace(bad_host, good_host))
+
+          # 2. Достаем старый minecraftmaps.json из истории Git как страховочную базу
+          old_maps = {}
+          try:
+              raw_old = subprocess.check_output(["git", "show", "HEAD~1:worlds/minecraftmaps.json"], text=True)
+              for w in json.loads(raw_old).get("worlds", []):
+                  m = re.search(r'/(\d+)-', w.get("page_url", ""))
+                  if m:
+                      mid = m.group(1)
+                      w["image_url"] = f"{BASE}/images/maps/{mid}.jpg"
+                      old_maps[mid] = w
+          except Exception:
+              pass
+
+          SECTIONS = [
+              ("Adventure", "/adventure", None), ("Adventure", "/fnaf", "FNAF"),
+              ("Adventure", "/pve", "PVE"), ("Adventure", "/rpg", "RPG"),
+              ("Adventure", "/story-driven", "Story Driven"), ("Adventure", "/educational", "Educational"),
+              ("Parkour", "/parkour", None), ("Survival", "/survival", None),
+              ("Puzzle", "/puzzle", None), ("Puzzle", "/trivia", "Trivia"),
+              ("Puzzle", "/escape", "Escape"), ("Puzzle", "/finding", "Finding"),
+              ("Puzzle", "/maze", "Maze"), ("Puzzle", "/unfair", "Unfair"),
+              ("Horror", "/horror", None), ("Mini-Games", "/mini-games", None),
+              ("Mini-Games", "/pvp", "PvP"), ("Mini-Games", "/dropper", "Dropper"),
+              ("Mini-Games", "/elytra", "Elytra"), ("Mini-Games", "/hide-and-seek", "Hide and Seek"),
+              ("Builds", "/builds", None), ("Builds", "/city", "City"),
+              ("Builds", "/house", "House"), ("Builds", "/castle", "Castle"),
+          ]
+
+          def fetch(url):
+              req = urllib.request.Request(url, headers=HEADERS)
+              with urllib.request.urlopen(req, timeout=20) as r:
+                  return r.read().decode("utf-8", errors="ignore")
+
+          def extract_from_html(html, main_cat, sub_cat, lang="English"):
+              found = []
+              # Ищем и в HTML, и в JSON-скриптах Next.js
+              for m in re.finditer(r'["\'](/(\d+)-([a-z0-9-]+))["\']', html, re.I):
+                  rel, mid, slug = m.group(1), m.group(2), m.group(3)
+                  if mid in ("1", "2", "3", "26"):
+                      continue
+                  title = slug.replace("-", " ").title()
+                  chunk = html[max(0, m.start()-800):min(len(html), m.end()+1500)]
+                  ver_m = re.search(r'(26\.\d+(?:\.\d+)?|1\.\d+(?:\.\d+)?\+?)', chunk)
+                  ver = ver_m.group(1) if ver_m else "1.21.4"
+                  mode = "Multiplayer" if any(k in chunk.lower() for k in ["co-op", "multiplayer", "pvp", "2 players"]) else "Singleplayer"
+                  cats = [main_cat] + ([sub_cat] if sub_cat else [])
+                  found.append({
+                      "id": mid,
+                      "title": title,
+                      "author": "MinecraftMaps",
+                      "category": main_cat,
+                      "categories": cats,
+                      "mc_version": ver,
+                      "language": lang,
+                      "play_mode": mode,
+                      "tags": cats,
+                      "description": f"{title} — MinecraftMaps.com",
+                      "image_url": f"{BASE}/images/maps/{mid}.jpg",
+                      "page_url": BASE + rel,
+                      "url": "",
+                  })
+              return found
+
+          for main_cat, path, sub_cat in SECTIONS:
+              for page in range(1, 6):
+                  try:
+                      html = fetch(f"{BASE}{path}?page={page}")
+                      items = extract_from_html(html, main_cat, sub_cat)
+                      if not items:
+                          break
+                      for it in items:
+                          mid = it.pop("id")
+                          if mid in old_maps:
+                              old_maps[mid]["category"] = it["category"]
+                              old_maps[mid]["mc_version"] = it["mc_version"]
+                              old_maps[mid]["play_mode"] = it["play_mode"]
+                              old_maps[mid]["image_url"] = it["image_url"]
+                              ex_cats = old_maps[mid].setdefault("categories", [it["category"]])
+                              for c in it["categories"]:
+                                  if c not in ex_cats:
+                                      ex_cats.append(c)
+                              old_maps[mid]["tags"] = ex_cats
+                          else:
+                              old_maps[mid] = it
+                      time.sleep(0.2)
+                  except Exception:
+                      break
+
+          for lang in ["Russian", "Spanish", "German", "French", "Portuguese", "Chinese", "Japanese", "Korean", "Italian", "Polish"]:
+              for page in range(1, 4):
+                  try:
+                      html = fetch(f"{BASE}/maps?language={urllib.parse.quote(lang)}&page={page}")
+                      items = extract_from_html(html, "MinecraftMaps", None, lang=lang)
+                      if not items:
+                          break
+                      for it in items:
+                          mid = it.pop("id")
+                          if mid in old_maps:
+                              old_maps[mid]["language"] = lang
+                          else:
+                              old_maps[mid] = it
+                      time.sleep(0.2)
+                  except Exception:
+                      break
+
+          out = list(old_maps.values())
+          for w in out:
+              w.pop("id", None)
+          open("worlds/minecraftmaps.json", "w", encoding="utf-8").write(json.dumps({"worlds": out}, ensure_ascii=False, indent=2))
+          print("Total maps saved:", len(out))
+          EOF
+      - name: Commit all changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "bot@example.com"
+          git add worlds/
+          git diff --staged --quiet || git commit -m "chore: restore and update all worlds"
+          git push
+
