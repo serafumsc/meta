@@ -90,6 +90,26 @@
       "name": "Legacy Fabric",
       "uid": "net.legacyfabric.fabric-loader",
       "sha256": "a56ec93351bdb9e2ea2dc8e04ddf2ad7a9c57ac922609cee7d3a53b915c841fe"
+    },
+    {
+      "name": "FoxLoader",
+      "uid": "com.fox2code.foxloader",
+      "sha256": "da9405f7f59f118358c427cb1fbfe63150c613164ccb3d529b24f2b1b6afdc8e"
+    },
+    {
+      "name": "Rift",
+      "uid": "org.dimdev.rift",
+      "sha256": "a7834f9fbe96f2196425bd9dcbe3d304eb6f68c46ef86d9127966ee60db05b28"
+    },
+    {
+      "name": "Meddle",
+      "uid": "net.fyberoptic.meddle",
+      "sha256": "0d6dc73fa414c4a66f535dd8bd4dd242f2b20c4dd58034d4d3af07aa08505387"
+    },
+    {
+      "name": "Babric (BTA)",
+      "uid": "babric.bta",
+      "sha256": "a814bea10ae6732101e9cd241063ec01fe4a83c5821bc71ea35e175090219d2a"
     }
   ]
 }

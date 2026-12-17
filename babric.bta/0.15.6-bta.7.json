@@ -1,0 +1,44 @@
+{
+  "libraries": [
+    {
+      "name": "net.fabricmc:fabric-loader:0.15.6-bta.7",
+      "url": "https://y2k.diy"
+    },
+    {
+      "name": "net.fabricmc:sponge-mixin:0.12.5+mixin.0.8.5",
+      "url": "https://fabricmc.net"
+    },
+    {
+      "name": "org.ow2.asm:asm:9.6",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-analysis:9.6",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-commons:9.6",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-tree:9.6",
+      "url": "https://maven.org"
+    },
+    {
+      "name": "org.ow2.asm:asm-util:9.6",
+      "url": "https://maven.org"
+    }
+  ],
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "requires": [
+    {
+      "equals": "b1.7.3",
+      "uid": "net.minecraft"
+    }
+  ],
+  "formatVersion": 1,
+  "name": "Babric (BTA)",
+  "uid": "babric.bta",
+  "version": "0.15.6-bta.7",
+  "releaseTime": "2025-06-28T00:00:00+00:00"
+}

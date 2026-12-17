@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "name": "Rift",
+  "uid": "org.dimdev.rift",
+  "versions": [
+    {
+      "version": "1.0.4-77",
+      "type": "release",
+      "recommended": true,
+      "releaseTime": "2019-06-01T00:00:00+00:00",
+      "sha256": "864dd4b1b1c5b7abe5ddb71c04c4786720056de565ee4ff1fad1f4b41f4dba99"
+    },
+    {
+      "version": "1.0.4-66",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2018-10-01T00:00:00+00:00",
+      "sha256": "aef44938a31304ee20288fd8bd02435a927b2ef1c3c265d4d7ecf03aa5d94c55"
+    }
+  ]
+}
