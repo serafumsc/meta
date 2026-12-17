@@ -33,7 +33,8 @@ jobs:
           existing_versions = {v["version"]: v for v in nm_idx.get("versions", list())}
           print("Existing net.minecraft versions:", len(existing_versions))
 
-        manifest_url = "https://mcphackers" + ".org" + "/BetterJSONs/manifest.json"
+          base_site = "https://" + "mcphackers" + ".org" + "/BetterJSONs"
+          manifest_url = base_site + "/version_manifest_v2.json"
           req = urllib.request.Request(manifest_url, headers={"User-Agent": "Mozilla/5.0"})
           manifest = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
 
@@ -45,14 +46,14 @@ jobs:
               safe_id = vid.replace("/", "_").replace("\\", "_")
               vtype = entry.get("type", "old_alpha")
               rtime = entry.get("releaseTime", "2010-01-01T00:00:00+00:00")
-              vurl = entry.get("url") or f"https://mcphackers.org/BetterJSONs/jsons/{urllib.parse.quote(vid)}.json"
+              vurl = entry.get("url") or f"{base_site}/jsons/{urllib.parse.quote(vid)}.json"
               try:
                   vreq = urllib.request.Request(vurl, headers={"User-Agent": "Mozilla/5.0"})
                   raw_v = json.loads(urllib.request.urlopen(vreq, timeout=20).read().decode("utf-8"))
               except Exception:
                   return None
 
-              client_dl = raw_v.get("downloads", {}).get("client")
+              client_dl = raw_v.get("downloads", dict()).get("client")
               if not client_dl or "url" not in client_dl:
                   return None
 
