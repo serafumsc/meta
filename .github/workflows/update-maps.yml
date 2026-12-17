@@ -14,14 +14,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Fetch release assets list
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release view worlds-v1 --json assets > assets.json
       - name: Link all release assets 1-to-1
         run: |
           python3 - << 'EOF'
-          import json, os, re, urllib.request
+          import json, os, re
 
-          api_url = "https://api.github" + ".com" + "/repos/serafumsc/meta/releases/tags/worlds-v1"
-          req = urllib.request.Request(api_url, headers={"User-Agent": "Mozilla/5.0"})
-          rel = json.loads(urllib.request.urlopen(req).read().decode("utf-8"))
+          rel = json.load(open("assets.json", "r", encoding="utf-8"))
           assets = [a for a in rel.get("assets", []) if a["name"].lower().endswith(".zip")]
           print(f"Total .zip assets in release: {len(assets)}")
 
@@ -34,7 +36,7 @@ jobs:
               stop = {'the', 'map', 'world', 'list', 'by', 'and', 'for', 'of', 'in', 'a', 'to', 'with', 'practice'}
               return set(w for w in words if w not in stop and len(w) > 1)
 
-          asset_list = [(a["name"], a["browser_download_url"], tokens(a["name"])) for a in assets]
+          asset_list = [(a["name"], a.get("url") or a.get("browser_download_url"), tokens(a["name"])) for a in assets]
           used_assets = set()
 
           catalogs = {}
@@ -81,6 +83,7 @@ jobs:
           unmatched_files = [n for n, _, _ in asset_list if n not in used_assets]
           print("Unmatched zip files:", unmatched_files)
           EOF
+          rm -f assets.json
       - name: Commit updated JSONs
         run: |
           git config user.name "github-actions[bot]"
