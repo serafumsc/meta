@@ -30,11 +30,11 @@
       ],
       "description": "Housing, Stables, Treasure, and Bridge bastion routing & piglin trade practice.",
       "page_url": "https://minecraftspeedrunning.com",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/speedrun_2.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/26_3_bastion_practice.1.zip",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/speedrun_2.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/26_3_bastion_practice.1.zip"
         }
       ]
     },
@@ -201,11 +201,11 @@
       ],
       "description": "End crystal tower climbing, bow shots, and pearl clutch saves.",
       "page_url": "https://minecraftspeedrunning.com",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/speedrun_11.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/_Ryguy2k4_End_Practice_v3.4.0-1.16.1.1.zip",
       "versions": [
         {
           "label": "1.16.1",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/speedrun_11.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/_Ryguy2k4_End_Practice_v3.4.0-1.16.1.1.zip"
         }
       ]
     },

@@ -11,28 +11,28 @@
         "TierList"
       ],
       "description": "Latest official Clutching TierList training world V5.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_1.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21 - 1.21.5+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_1.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_1.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_1.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_1.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_1.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         }
       ]
     },
@@ -61,28 +61,28 @@
         "HT1"
       ],
       "description": "70 different unverified HT1 clutches.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_3.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_3.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_3.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_3.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_3.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_3.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         }
       ]
     },
@@ -449,28 +449,28 @@
         "Practice"
       ],
       "description": "Official PvP & movement practice map (requires Fabric API & HeroBot; incompatible with Carpet).",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_14.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.11",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_14.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_14.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_14.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_14.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_14.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         }
       ]
     },
@@ -1131,28 +1131,28 @@
         "Clutching"
       ],
       "description": "Clutching TierList world V4.1.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_35.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_35.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_35.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_35.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_35.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_35.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         }
       ]
     },
@@ -1166,28 +1166,28 @@
         "Clutching"
       ],
       "description": "Clutching TierList world V4 (+15 clutches).",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_36.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_36.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_36.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_36.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_36.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_36.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         }
       ]
     },
@@ -1201,28 +1201,28 @@
         "Clutching"
       ],
       "description": "Clutching TierList world V3 (+50 clutches in T2).",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_37.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_37.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_37.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_37.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_37.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_37.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         }
       ]
     },
@@ -1236,28 +1236,28 @@
         "Clutching"
       ],
       "description": "Clutching TierList world V2.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_38.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.19+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_38.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_38.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_38.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_38.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_38.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         }
       ]
     },
@@ -1271,28 +1271,28 @@
         "Clutching"
       ],
       "description": "Original T0-T4 Clutching TierList world.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_39.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.19+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_39.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_39.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_39.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_39.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_39.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
         }
       ]
     },
@@ -1343,28 +1343,28 @@
         "Practice"
       ],
       "description": "Clutching practice world by Turnk.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_41.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.19+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_41.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_41.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_41.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_41.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_41.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         }
       ]
     },
@@ -1379,28 +1379,28 @@
         "Crafting"
       ],
       "description": "Boat, ladder, hay bale and bucket craft clutch practice with timer.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_42.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.19+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_42.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_42.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_42.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_42.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_42.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-05-10_15-16-38_craft_practice.zip"
         }
       ]
     },
@@ -1773,15 +1773,15 @@
       ],
       "description": "Respawn anchor, hit-crystal, and totem refill training map.",
       "page_url": "https://mctiers.com",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_54.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/6Theobald.s.PVP.Practice.1.4.7-.1.21.11.1.zip",
       "versions": [
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_54.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/6Theobald.s.PVP.Practice.1.4.7-.1.21.11.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_54.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/6Theobald.s.PVP.Practice.1.4.7-.1.21.11.1.zip"
         }
       ]
     },
