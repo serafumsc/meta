@@ -42,11 +42,11 @@
       "mc_version": "1.21+",
       "category": "Clutching TierList",
       "description": "Clutching gauntlet map from Clutching TierList Discord.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_2.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/ItsOasis.Gauntlet.2.zip",
       "versions": [
         {
           "label": "1.21+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_2.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/ItsOasis.Gauntlet.2.zip"
         }
       ]
     },
@@ -61,28 +61,28 @@
         "HT1"
       ],
       "description": "70 different unverified HT1 clutches.",
-      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Unverified.Clutches.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21+",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Unverified.Clutches.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Unverified.Clutches.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Unverified.Clutches.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Unverified.Clutches.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Unverified.Clutches.1.zip"
         }
       ]
     },
@@ -96,24 +96,24 @@
         "Movement"
       ],
       "description": "Fruitberries parkour gauntlet rush (4 Maps combined).",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_4.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitberries.Parkour.Gauntlet.Rush.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_4.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitberries.Parkour.Gauntlet.Rush.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_4.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitberries.Parkour.Gauntlet.Rush.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_4.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitberries.Parkour.Gauntlet.Rush.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_4.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitberries.Parkour.Gauntlet.Rush.1.zip"
         }
       ]
     },
@@ -127,28 +127,28 @@
         "Movement"
       ],
       "description": "Updated + QOL Version of fruitberries' original world (Unmodified Map 1.16.1).",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_5.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-40_Fruitberries.Parkour.Gauntlet.1.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.10",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_5.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-40_Fruitberries.Parkour.Gauntlet.1.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_5.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-40_Fruitberries.Parkour.Gauntlet.1.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_5.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-40_Fruitberries.Parkour.Gauntlet.1.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_5.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-40_Fruitberries.Parkour.Gauntlet.1.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_5.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-40_Fruitberries.Parkour.Gauntlet.1.1.zip"
         }
       ]
     },
@@ -162,28 +162,28 @@
         "Clutching"
       ],
       "description": "Added slight QOL adjustments, should be fully future proof. Doing it on 1.20.1 is aura sooo.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_6.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/HARDER.ItsOasis.Gauntlet.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20.1",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_6.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/HARDER.ItsOasis.Gauntlet.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_6.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/HARDER.ItsOasis.Gauntlet.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_6.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/HARDER.ItsOasis.Gauntlet.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_6.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/HARDER.ItsOasis.Gauntlet.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_6.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/HARDER.ItsOasis.Gauntlet.1.zip"
         }
       ]
     },
@@ -197,28 +197,28 @@
         "Clutching"
       ],
       "description": "Added slight QOL adjustments, should be fully future proof to update to a newer version.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_7.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/EVEN.Harder.ItsOasis.Gauntlet.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_7.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/EVEN.Harder.ItsOasis.Gauntlet.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_7.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/EVEN.Harder.ItsOasis.Gauntlet.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_7.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/EVEN.Harder.ItsOasis.Gauntlet.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_7.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/EVEN.Harder.ItsOasis.Gauntlet.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_7.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/EVEN.Harder.ItsOasis.Gauntlet.1.zip"
         }
       ]
     },
@@ -234,29 +234,29 @@
         "Spear"
       ],
       "description": "Easy map for new players, run /function holiday:deathless to beat it without checkpoints. WR time: 0:47:65 (AbyssalMC).",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_8.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/holidays.map.26.1.1.zip",
       "image_url": "",
       "video_url": "https://youtube.com",
       "versions": [
         {
           "label": "26.1",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_8.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/holidays.map.26.1.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_8.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/holidays.map.26.1.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_8.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/holidays.map.26.1.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_8.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/holidays.map.26.1.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_8.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/holidays.map.26.1.1.zip"
         }
       ]
     },
@@ -271,29 +271,29 @@
         "Movement"
       ],
       "description": "Note: Cheesing the Creaking section with use of f5 will result in the run being invalid.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_9.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Tartarus.1.zip",
       "image_url": "",
       "video_url": "https://youtu.be",
       "versions": [
         {
           "label": "1.21.8",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_9.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Tartarus.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_9.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Tartarus.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_9.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Tartarus.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_9.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Tartarus.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_9.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Tartarus.1.zip"
         }
       ]
     },
@@ -341,28 +341,28 @@
         "Mace"
       ],
       "description": "Mace Parkour gauntlet by Turnk.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_11.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2025-11-20_21-07-33_mace.parkour.gauntlet.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20.6",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_11.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2025-11-20_21-07-33_mace.parkour.gauntlet.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_11.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2025-11-20_21-07-33_mace.parkour.gauntlet.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_11.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2025-11-20_21-07-33_mace.parkour.gauntlet.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_11.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2025-11-20_21-07-33_mace.parkour.gauntlet.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_11.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2025-11-20_21-07-33_mace.parkour.gauntlet.1.zip"
         }
       ]
     },
@@ -376,28 +376,28 @@
         "Mace"
       ],
       "description": "Spleefy mace gauntlet.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_12.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleefy.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.8",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_12.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleefy.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_12.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleefy.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_12.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleefy.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_12.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleefy.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_12.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleefy.1.zip"
         }
       ]
     },
@@ -412,28 +412,28 @@
         "Fruitbridging"
       ],
       "description": "Official Fruitbridging TierList map v1.5.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_13.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.1.3.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.0 - 1.21.1",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_13.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.1.3.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_13.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.1.3.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_13.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.1.3.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_13.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.1.3.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_13.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.1.3.zip"
         }
       ]
     },
@@ -484,28 +484,28 @@
         "Movement"
       ],
       "description": "Updated + QOL Version of fruitberries' original world (Unmodified Map 1.8.9).",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_15.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-58_Fruitberries.Parkour.Gauntlet.2.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.10",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_15.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-58_Fruitberries.Parkour.Gauntlet.2.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_15.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-58_Fruitberries.Parkour.Gauntlet.2.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_15.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-58_Fruitberries.Parkour.Gauntlet.2.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_15.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-58_Fruitberries.Parkour.Gauntlet.2.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_15.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-23-58_Fruitberries.Parkour.Gauntlet.2.1.zip"
         }
       ]
     },
@@ -534,28 +534,28 @@
         "Movement"
       ],
       "description": "Minecraft Parkour Gauntlet 4. Slight QoL features added. Recreation By: @Mitzi and @pgpepgpgpg.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_17.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-24-02_Fruitberries.Parkour.Gauntlet.3.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.10",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_17.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-24-02_Fruitberries.Parkour.Gauntlet.3.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_17.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-24-02_Fruitberries.Parkour.Gauntlet.3.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_17.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-24-02_Fruitberries.Parkour.Gauntlet.3.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_17.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-24-02_Fruitberries.Parkour.Gauntlet.3.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_17.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-01-20_13-24-02_Fruitberries.Parkour.Gauntlet.3.1.zip"
         }
       ]
     },
@@ -607,25 +607,25 @@
         "Mace"
       ],
       "description": "Nya Nya gauntlet.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_19.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/nya.nya.x3.1.zip",
       "image_url": "",
       "video_url": "https://youtu.be",
       "versions": [
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_19.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/nya.nya.x3.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_19.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/nya.nya.x3.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_19.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/nya.nya.x3.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_19.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/nya.nya.x3.1.zip"
         }
       ]
     },
@@ -691,28 +691,28 @@
         "Mace"
       ],
       "description": "Rail Run gauntlet by @noz.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_22.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Rail-Run.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.11",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_22.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Rail-Run.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_22.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Rail-Run.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_22.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Rail-Run.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_22.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Rail-Run.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_22.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Rail-Run.1.zip"
         }
       ]
     },
@@ -727,28 +727,28 @@
         "Recreation"
       ],
       "description": "ANXIOUS Parkour Gauntlet. Be careful breaking crystals in creative. Recreation By: @pepepepepepg.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_23.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/ANXIOUS.Parkour.Gauntlet.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.10",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_23.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/ANXIOUS.Parkour.Gauntlet.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_23.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/ANXIOUS.Parkour.Gauntlet.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_23.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/ANXIOUS.Parkour.Gauntlet.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_23.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/ANXIOUS.Parkour.Gauntlet.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_23.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/ANXIOUS.Parkour.Gauntlet.1.zip"
         }
       ]
     },
@@ -764,28 +764,28 @@
         "Movement"
       ],
       "description": "Your side doesn't affect completion just as long as you both complete the gauntlet entering the boat at the end.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_24.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Duo.Parkour.Gauntlet.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.10",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_24.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Duo.Parkour.Gauntlet.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_24.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Duo.Parkour.Gauntlet.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_24.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Duo.Parkour.Gauntlet.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_24.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Duo.Parkour.Gauntlet.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_24.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Duo.Parkour.Gauntlet.1.zip"
         }
       ]
     },
@@ -838,28 +838,28 @@
         "Movement"
       ],
       "description": "Baablu's Manhunt Gauntlet. Downgrade to 1.18.1 or 1.18 for ghost scaffolding.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_26.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Baablu.s.Manhunt.Gauntlet.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.18.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_26.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Baablu.s.Manhunt.Gauntlet.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_26.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Baablu.s.Manhunt.Gauntlet.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_26.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Baablu.s.Manhunt.Gauntlet.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_26.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Baablu.s.Manhunt.Gauntlet.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_26.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Baablu.s.Manhunt.Gauntlet.1.zip"
         }
       ]
     },
@@ -887,28 +887,28 @@
         "Mace"
       ],
       "description": "Gonk_e Mace Gauntlet.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_28.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Mace.Gauntlet.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21(.1)",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_28.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Mace.Gauntlet.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_28.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Mace.Gauntlet.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_28.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Mace.Gauntlet.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_28.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Mace.Gauntlet.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_28.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Mace.Gauntlet.1.zip"
         }
       ]
     },
@@ -925,28 +925,28 @@
         "Bridging"
       ],
       "description": "Both Goosey gauntlets in one map (spawn at -25 1 12). First: Parkour, Clutching, Bridging. Second: Parkour, Bridging, Block Placements.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_29.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Prison.break.1.2.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.10",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_29.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Prison.break.1.2.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_29.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Prison.break.1.2.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_29.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Prison.break.1.2.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_29.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Prison.break.1.2.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_29.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Prison.break.1.2.1.zip"
         }
       ]
     },
@@ -962,28 +962,28 @@
         "Recreation"
       ],
       "description": "Verified pre 1.21.2 so don't hold space on slime blocks. Recreation By: @pgpgpgpgpg.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_30.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleef.Trident.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.10",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_30.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleef.Trident.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_30.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleef.Trident.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_30.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleef.Trident.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_30.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleef.Trident.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_30.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Spleef.Trident.1.zip"
         }
       ]
     },
@@ -999,24 +999,24 @@
         "Trident"
       ],
       "description": "Abyssal Trident Course.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_31.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2024-03-09_18-05-03_trident.course.3.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_31.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2024-03-09_18-05-03_trident.course.3.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_31.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2024-03-09_18-05-03_trident.course.3.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_31.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2024-03-09_18-05-03_trident.course.3.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_31.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2024-03-09_18-05-03_trident.course.3.zip"
         }
       ]
     },
@@ -1031,24 +1031,24 @@
         "Trident"
       ],
       "description": "Trident Trickshots gauntlet.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_32.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/trident_trickshots.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_32.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/trident_trickshots.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_32.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/trident_trickshots.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_32.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/trident_trickshots.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_32.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/trident_trickshots.zip"
         }
       ]
     },
@@ -1064,28 +1064,28 @@
         "Movement"
       ],
       "description": "Candy Land gauntlet.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_33.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Candy.Land.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.8",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_33.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Candy.Land.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_33.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Candy.Land.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_33.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Candy.Land.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_33.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Candy.Land.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_33.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Candy.Land.1.zip"
         }
       ]
     },
@@ -1166,28 +1166,28 @@
         "Clutching"
       ],
       "description": "Clutching TierList world V4 (+15 clutches).",
-      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-10-24_17-11-02_random_clutches.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20+",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-10-24_17-11-02_random_clutches.zip"
         },
         {
           "label": "26.2",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-10-24_17-11-02_random_clutches.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-10-24_17-11-02_random_clutches.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-10-24_17-11-02_random_clutches.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-10-24_17-11-02_random_clutches.zip"
         }
       ]
     },
@@ -1201,28 +1201,28 @@
         "Clutching"
       ],
       "description": "Clutching TierList world V3 (+50 clutches in T2).",
-      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V3.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20+",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V3.zip"
         },
         {
           "label": "26.2",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V3.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V3.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V3.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V3.zip"
         }
       ]
     },
@@ -1236,28 +1236,28 @@
         "Clutching"
       ],
       "description": "Clutching TierList world V2.",
-      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V2.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.19+",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V2.zip"
         },
         {
           "label": "26.2",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V2.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V2.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V2.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutches_List_World_V2.zip"
         }
       ]
     },
@@ -1271,28 +1271,28 @@
         "Clutching"
       ],
       "description": "Original T0-T4 Clutching TierList world.",
-      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-12-12_10-24-32_Clutches_List_World.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.19+",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-12-12_10-24-32_Clutches_List_World.zip"
         },
         {
           "label": "26.2",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-12-12_10-24-32_Clutches_List_World.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-12-12_10-24-32_Clutches_List_World.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-12-12_10-24-32_Clutches_List_World.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-07-20_10-45-16_Clutches_List_World.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2023-12-12_10-24-32_Clutches_List_World.zip"
         }
       ]
     },
@@ -1415,28 +1415,28 @@
         "Fruitbridging"
       ],
       "description": "Fruitbridging map 1.4 with revamped lobby.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_43.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_43.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_43.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_43.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_43.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_43.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.1.zip"
         }
       ]
     },
@@ -1450,28 +1450,28 @@
         "Bridging"
       ],
       "description": "Fruitbridging TierList world v1.3.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_44.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.2.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_44.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.2.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_44.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.2.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_44.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.2.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_44.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.2.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_44.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.List.World.v1.2.zip"
         }
       ]
     },
@@ -1485,28 +1485,28 @@
         "Bridging"
       ],
       "description": "Fruitbridging TierList world v1.2.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_45.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.5.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.20+",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_45.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.5.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_45.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.5.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_45.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.5.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_45.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.5.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_45.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.5.1.zip"
         }
       ]
     },
@@ -1593,28 +1593,28 @@
         "Movement"
       ],
       "description": "Clutch Gauntlet 2 Baablu (MLG CACTUS?). Updated + QOL Version of Baablu's original world (Unmodified Map 1.17.1).",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_48.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutch.Gauntlet.2.Baablu.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_48.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutch.Gauntlet.2.Baablu.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_48.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutch.Gauntlet.2.Baablu.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_48.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutch.Gauntlet.2.Baablu.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_48.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutch.Gauntlet.2.Baablu.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_48.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Clutch.Gauntlet.2.Baablu.1.zip"
         }
       ]
     },
@@ -1629,28 +1629,28 @@
         "Recreation"
       ],
       "description": "GOING UP (Y=5 -> Y=BUILD HEIGHT) - Minecraft Parkour Gauntlet. Recreation by @Mitzi.",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_49.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-05-06_04-48-22_Fruitberries.Parkour.Gauntlet.4.1.zip",
       "image_url": "",
       "versions": [
         {
           "label": "1.21.10",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_49.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-05-06_04-48-22_Fruitberries.Parkour.Gauntlet.4.1.zip"
         },
         {
           "label": "26.2",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_49.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-05-06_04-48-22_Fruitberries.Parkour.Gauntlet.4.1.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_49.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-05-06_04-48-22_Fruitberries.Parkour.Gauntlet.4.1.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_49.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-05-06_04-48-22_Fruitberries.Parkour.Gauntlet.4.1.zip"
         },
         {
           "label": "1.8.9",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_49.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/2026-05-06_04-48-22_Fruitberries.Parkour.Gauntlet.4.1.zip"
         }
       ]
     },
@@ -1665,19 +1665,19 @@
       ],
       "description": "Official Fruitbridging TierList map v1.5 with revamped lobby.",
       "page_url": "https://discord.gg",
-      "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_50.zip",
+      "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.4.zip",
       "versions": [
         {
           "label": "1.21.8",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_50.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.4.zip"
         },
         {
           "label": "1.21.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_50.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.4.zip"
         },
         {
           "label": "1.20.4",
-          "url": "https://raw.githubusercontent.com/serafumsc/meta/main/worlds/files/discord_full_50.zip"
+          "url": "https://github.com/serafumsc/meta/releases/download/worlds-v1/Fruitbridging.Tierlist.Map.1.4.zip"
         }
       ]
     },
