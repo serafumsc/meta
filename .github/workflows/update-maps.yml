@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Link all release assets to JSON catalogs
+      - name: Link all release assets 1-to-1
         run: |
           python3 - << 'EOF'
           import json, os, re, urllib.request
@@ -22,8 +22,8 @@ jobs:
           api_url = "https://api.github" + ".com" + "/repos/serafumsc/meta/releases/tags/worlds-v1"
           req = urllib.request.Request(api_url, headers={"User-Agent": "Mozilla/5.0"})
           rel = json.loads(urllib.request.urlopen(req).read().decode("utf-8"))
-          assets = rel.get("assets", [])
-          print(f"Found {len(assets)} assets in release worlds-v1")
+          assets = [a for a in rel.get("assets", []) if a["name"].lower().endswith(".zip")]
+          print(f"Total .zip assets in release: {len(assets)}")
 
           def tokens(s):
               s = re.sub(r'\.zip$', '', s, flags=re.I)
@@ -31,55 +31,61 @@ jobs:
               s = re.sub(r'\(\d+\)', '', s)
               s = re.sub(r'v?\d+\.\d+(?:\.\d+)?', '', s, flags=re.I)
               words = re.findall(r'[a-z0-9]+', s.lower())
-              stop = {'the', 'map', 'world', 'list', 'by', 'and', 'for', 'of', 'in', 'a', 'to', 'with', 'v1', 'v2', 'v3', 'v4', 'v5'}
+              stop = {'the', 'map', 'world', 'list', 'by', 'and', 'for', 'of', 'in', 'a', 'to', 'with', 'practice'}
               return set(w for w in words if w not in stop and len(w) > 1)
 
           asset_list = [(a["name"], a["browser_download_url"], tokens(a["name"])) for a in assets]
+          used_assets = set()
 
-          def best_match(title, desc=""):
-              t_words = tokens(title)
-              if not t_words:
-                  return None
-              best_url, best_score = None, 0.0
-              for name, url, a_words in asset_list:
-                  if not a_words:
-                      continue
-                  inter = len(t_words & a_words)
-                  if inter == 0:
-                      continue
-                  score = inter / max(len(t_words), len(a_words))
-                  # Бонус если все слова названия вошли в имя файла
-                  if t_words.issubset(a_words):
-                      score += 0.5
-                  if score > best_score:
-                      best_score = score
-                      best_url = url
-              return best_url if best_score >= 0.35 else None
-
+          catalogs = {}
+          pairs = []
           for fn in ["discord.json", "speedrun.json", "draftout.json"]:
               path = os.path.join("worlds", fn)
-              if not os.path.exists(path):
+              if os.path.exists(path):
+                  data = json.load(open(path, "r", encoding="utf-8"))
+                  worlds = data.get("worlds", data) if isinstance(data, dict) else data
+                  catalogs[fn] = (path, data, worlds)
+                  for idx, w in enumerate(worlds):
+                      tw = tokens(w.get("title", ""))
+                      if not tw:
+                          continue
+                      for name, url, aw in asset_list:
+                          inter = len(tw & aw)
+                          if inter == 0:
+                              continue
+                          score = inter / max(len(tw), len(aw))
+                          if tw.issubset(aw):
+                              score += 0.4
+                          if score >= 0.35:
+                              pairs.append((score, fn, idx, name, url))
+
+          pairs.sort(key=lambda x: x[0], reverse=True)
+          assigned = set()
+          for score, fn, idx, name, url in pairs:
+              if (fn, idx) in assigned or name in used_assets:
                   continue
-              data = json.load(open(path, "r", encoding="utf-8"))
-              worlds = data.get("worlds", data) if isinstance(data, dict) else data
-              matched = 0
-              for w in worlds:
-                  url = best_match(w.get("title", ""), w.get("description", ""))
-                  if url:
-                      w["url"] = url
-                      matched += 1
-                      for v in w.get("versions", []):
-                          if isinstance(v, dict):
-                              v["url"] = url
+              assigned.add((fn, idx))
+              used_assets.add(name)
+              w = catalogs[fn][2][idx]
+              w["url"] = url
+              for v in w.get("versions", []):
+                  if isinstance(v, dict):
+                      v["url"] = url
+
+          for fn, (path, data, worlds) in catalogs.items():
+              cnt = sum(1 for i in range(len(worlds)) if (fn, i) in assigned)
               out_obj = {"worlds": worlds} if isinstance(data, dict) else worlds
               json.dump(out_obj, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-              print(f"{fn}: matched {matched}/{len(worlds)} maps")
+              print(f"{fn}: matched {cnt}/{len(worlds)}")
+
+          unmatched_files = [n for n, _, _ in asset_list if n not in used_assets]
+          print("Unmatched zip files:", unmatched_files)
           EOF
       - name: Commit updated JSONs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "bot@example.com"
           git add worlds/
-          git diff --staged --quiet || git commit -m "feat: link real release archives to discord, speedrun and draftout"
+          git diff --staged --quiet || git commit -m "feat: 1-to-1 link release archives"
           git push
 
