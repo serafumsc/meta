@@ -7,38 +7,54 @@ permissions:
   contents: write
 
 jobs:
-  fix-links:
+  link-releases:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Fix Discord, Speedrun and Draftout URLs
+      - name: Link all release assets to JSON catalogs
         run: |
           python3 - << 'EOF'
-          import json, os
+          import json, os, re, urllib.request
 
-          real_files = {}
-          if os.path.isdir("worlds/files"):
-              for fn in os.listdir("worlds/files"):
-                  real_files[fn.lower()] = fn
+          api_url = "https://api.github" + ".com" + "/repos/serafumsc/meta/releases/tags/worlds-v1"
+          req = urllib.request.Request(api_url, headers={"User-Agent": "Mozilla/5.0"})
+          rel = json.loads(urllib.request.urlopen(req).read().decode("utf-8"))
+          assets = rel.get("assets", [])
+          print(f"Found {len(assets)} assets in release worlds-v1")
 
-          raw_prefix = "https://raw.github" + "usercontent" + ".com" + "/serafumsc/meta/main/worlds/files/"
-          bad_prefix = "https://github" + "usercontent" + ".com/"
+          def tokens(s):
+              s = re.sub(r'\.zip$', '', s, flags=re.I)
+              s = re.sub(r'^\d{4}-\d{2}-\d{2}_\d{2}-\d{2}-\d{2}_', '', s)
+              s = re.sub(r'\(\d+\)', '', s)
+              s = re.sub(r'v?\d+\.\d+(?:\.\d+)?', '', s, flags=re.I)
+              words = re.findall(r'[a-z0-9]+', s.lower())
+              stop = {'the', 'map', 'world', 'list', 'by', 'and', 'for', 'of', 'in', 'a', 'to', 'with', 'v1', 'v2', 'v3', 'v4', 'v5'}
+              return set(w for w in words if w not in stop and len(w) > 1)
 
-          def fix_url(u):
-              if not u or not isinstance(u, str):
-                  return u
-              if u.startswith(bad_prefix):
-                  tail = u[len(bad_prefix):].lstrip("/")
-                  if tail.lower() in real_files:
-                      return raw_prefix + real_files[tail.lower()]
-                  return raw_prefix + tail
-              fname = u.rstrip("/").split("/")[-1].split("?")[0]
-              if fname.lower() in real_files:
-                  return raw_prefix + real_files[fname.lower()]
-              return u
+          asset_list = [(a["name"], a["browser_download_url"], tokens(a["name"])) for a in assets]
+
+          def best_match(title, desc=""):
+              t_words = tokens(title)
+              if not t_words:
+                  return None
+              best_url, best_score = None, 0.0
+              for name, url, a_words in asset_list:
+                  if not a_words:
+                      continue
+                  inter = len(t_words & a_words)
+                  if inter == 0:
+                      continue
+                  score = inter / max(len(t_words), len(a_words))
+                  # Бонус если все слова названия вошли в имя файла
+                  if t_words.issubset(a_words):
+                      score += 0.5
+                  if score > best_score:
+                      best_score = score
+                      best_url = url
+              return best_url if best_score >= 0.35 else None
 
           for fn in ["discord.json", "speedrun.json", "draftout.json"]:
               path = os.path.join("worlds", fn)
@@ -46,25 +62,24 @@ jobs:
                   continue
               data = json.load(open(path, "r", encoding="utf-8"))
               worlds = data.get("worlds", data) if isinstance(data, dict) else data
-              if not isinstance(worlds, list):
-                  continue
+              matched = 0
               for w in worlds:
-                  if "url" in w:
-                      w["url"] = fix_url(w["url"])
-                  if w.get("image_url") == "https://minecraft.wiki":
-                      w["image_url"] = ""
-                  for v in w.get("versions", []):
-                      if isinstance(v, dict) and "url" in v:
-                          v["url"] = fix_url(v["url"])
+                  url = best_match(w.get("title", ""), w.get("description", ""))
+                  if url:
+                      w["url"] = url
+                      matched += 1
+                      for v in w.get("versions", []):
+                          if isinstance(v, dict):
+                              v["url"] = url
               out_obj = {"worlds": worlds} if isinstance(data, dict) else worlds
               json.dump(out_obj, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-              print(f"Fixed {fn}: {len(worlds)} maps")
+              print(f"{fn}: matched {matched}/{len(worlds)} maps")
           EOF
-      - name: Commit fixed JSONs
+      - name: Commit updated JSONs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "bot@example.com"
           git add worlds/
-          git diff --staged --quiet || git commit -m "fix: repair zip links in discord, speedrun and draftout"
+          git diff --staged --quiet || git commit -m "feat: link real release archives to discord, speedrun and draftout"
           git push
 
