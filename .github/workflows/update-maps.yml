@@ -1,4 +1,4 @@
-name: Update MinecraftMaps Catalog
+name: Build Extra Loaders Meta
 
 on:
   workflow_dispatch:
@@ -7,88 +7,207 @@ permissions:
   contents: write
 
 jobs:
-  link-releases:
+  build-loaders:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Fetch release assets list
+      - name: Generate loader packages and update root index.json
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh release view worlds-v1 --json assets > assets.json
-      - name: Link all release assets 1-to-1
         run: |
           python3 - << 'EOF'
-          import json, os, re
+          import hashlib, io, json, os, subprocess, urllib.request, zipfile
 
-          rel = json.load(open("assets.json", "r", encoding="utf-8"))
-          assets = [a for a in rel.get("assets", []) if a["name"].lower().endswith(".zip")]
-          print(f"Total .zip assets in release: {len(assets)}")
+          def sha256_bytes(b):
+              return hashlib.sha256(b).hexdigest()
 
-          def tokens(s):
-              s = re.sub(r'\.zip$', '', s, flags=re.I)
-              s = re.sub(r'^\d{4}-\d{2}-\d{2}_\d{2}-\d{2}-\d{2}_', '', s)
-              s = re.sub(r'\(\d+\)', '', s)
-              s = re.sub(r'v?\d+\.\d+(?:\.\d+)?', '', s, flags=re.I)
-              words = re.findall(r'[a-z0-9]+', s.lower())
-              stop = {'the', 'map', 'world', 'list', 'by', 'and', 'for', 'of', 'in', 'a', 'to', 'with', 'practice'}
-              return set(w for w in words if w not in stop and len(w) > 1)
+          def write_json(path, obj):
+              os.makedirs(os.path.dirname(path), exist_ok=True)
+              raw = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+              open(path, "wb").write(raw)
+              return sha256_bytes(raw)
 
-          asset_list = [(a["name"], a.get("url") or a.get("browser_download_url"), tokens(a["name"])) for a in assets]
-          used_assets = set()
+          def gh_release_assets(repo, limit=5):
+              out = subprocess.check_output(
+                  ["gh", "release", "list", "-R", repo, "--limit", str(limit), "--json", "tagName,publishedAt"],
+                  text=True
+              )
+              rels = json.loads(out)
+              results = list()
+              for r in rels:
+                  tag = r["tagName"]
+                  info = json.loads(subprocess.check_output(
+                      ["gh", "release", "view", tag, "-R", repo, "--json", "assets,publishedAt"],
+                      text=True
+                  ))
+                  results.append((tag, info.get("publishedAt", "2025-01-01T00:00:00+00:00"), info.get("assets", list())))
+              return results
 
-          catalogs = {}
-          pairs = []
-          for fn in ["discord.json", "speedrun.json", "draftout.json"]:
-              path = os.path.join("worlds", fn)
-              if os.path.exists(path):
-                  data = json.load(open(path, "r", encoding="utf-8"))
-                  worlds = data.get("worlds", data) if isinstance(data, dict) else data
-                  catalogs[fn] = (path, data, worlds)
-                  for idx, w in enumerate(worlds):
-                      tw = tokens(w.get("title", ""))
-                      if not tw:
-                          continue
-                      for name, url, aw in asset_list:
-                          inter = len(tw & aw)
-                          if inter == 0:
-                              continue
-                          score = inter / max(len(tw), len(aw))
-                          if tw.issubset(aw):
-                              score += 0.4
-                          if score >= 0.35:
-                              pairs.append((score, fn, idx, name, url))
+          def save_package(uid, name, versions_data):
+              pkg_versions = list()
+              for idx, (ver, rtime, rec, patch) in enumerate(versions_data):
+                  patch["formatVersion"] = 1
+                  patch["name"] = name
+                  patch["uid"] = uid
+                  patch["version"] = ver
+                  if "releaseTime" not in patch:
+                      patch["releaseTime"] = rtime
+                  v_sha = write_json(f"{uid}/{ver}.json", patch)
+                  pkg_versions.append({
+                      "version": ver,
+                      "type": "release",
+                      "recommended": rec,
+                      "releaseTime": rtime,
+                      "sha256": v_sha
+                  })
+              idx_sha = write_json(f"{uid}/index.json", {
+                  "formatVersion": 1,
+                  "name": name,
+                  "uid": uid,
+                  "versions": pkg_versions
+              })
+              return idx_sha
 
-          pairs.sort(key=lambda x: x[0], reverse=True)
-          assigned = set()
-          for score, fn, idx, name, url in pairs:
-              if (fn, idx) in assigned or name in used_assets:
-                  continue
-              assigned.add((fn, idx))
-              used_assets.add(name)
-              w = catalogs[fn][2][idx]
-              w["url"] = url
-              for v in w.get("versions", []):
-                  if isinstance(v, dict):
-                      v["url"] = url
+          added_packages = list()
 
-          for fn, (path, data, worlds) in catalogs.items():
-              cnt = sum(1 for i in range(len(worlds)) if (fn, i) in assigned)
-              out_obj = {"worlds": worlds} if isinstance(data, dict) else worlds
-              json.dump(out_obj, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-              print(f"{fn}: matched {cnt}/{len(worlds)}")
+          # 1. Cleanroom Loader (1.12.2)
+          try:
+              cleanroom_vers = list()
+              for i, (tag, rtime, assets) in enumerate(gh_release_assets("CleanroomMC/Cleanroom", limit=5)):
+                  mmc_asset = next((a for a in assets if "mmc" in a["name"].lower() and a["name"].endswith(".zip")), None)
+                  if not mmc_asset:
+                      continue
+                  zdata = urllib.request.urlopen(mmc_asset["url"]).read()
+                  with zipfile.ZipFile(io.BytesIO(zdata)) as zf:
+                      patch_file = next((n for n in zf.namelist() if n.startswith("patches/") and n.endswith(".json") and "minecraft" not in n.lower()), None)
+                      if patch_file:
+                          patch = json.loads(zf.read(patch_file).decode("utf-8"))
+                          ver = tag.lstrip("v")
+                          cleanroom_vers.append((ver, rtime, i == 0, patch))
+              if cleanroom_vers:
+                  sha = save_package("com.cleanroommc.cleanroom", "Cleanroom Loader", cleanroom_vers)
+                  added_packages.append({"name": "Cleanroom Loader", "uid": "com.cleanroommc.cleanroom", "sha256": sha})
+                  print(f"Cleanroom: {len(cleanroom_vers)} versions")
+          except Exception as e:
+              print("Cleanroom skip:", e)
 
-          unmatched_files = [n for n, _, _ in asset_list if n not in used_assets]
-          print("Unmatched zip files:", unmatched_files)
+          # 2. NilLoader
+          try:
+              nil_vers = list()
+              for i, ver in enumerate(["1.3.4", "1.3.3", "1.3.2"]):
+                  url = f"https://sleeping.town{ver}/nilloader-{ver}-prism.json"
+                  patch = json.loads(urllib.request.urlopen(url).read().decode("utf-8"))
+                  nil_vers.append((ver, "2024-08-01T00:00:00+00:00", i == 0, patch))
+              sha = save_package("com.unascribed.nilloader", "NilLoader", nil_vers)
+              added_packages.append({"name": "NilLoader", "uid": "com.unascribed.nilloader", "sha256": sha})
+              print("NilLoader: 3 versions")
+          except Exception as e:
+              print("NilLoader skip:", e)
+
+          # 3. FoxLoader (ReIndev)
+          try:
+              fox_vers = list()
+              for i, (tag, rtime, assets) in enumerate(gh_release_assets("Fox2Code/FoxLoader", limit=4)):
+                  mmc_asset = next((a for a in assets if "mmc" in a["name"].lower() and a["name"].endswith(".zip")), None)
+                  if not mmc_asset:
+                      continue
+                  zdata = urllib.request.urlopen(mmc_asset["url"]).read()
+                  with zipfile.ZipFile(io.BytesIO(zdata)) as zf:
+                      patch_file = next((n for n in zf.namelist() if n.startswith("patches/") and n.endswith(".json") and "foxloader" in n.lower()), None)
+                      if not patch_file:
+                          patch_file = next((n for n in zf.namelist() if n.startswith("patches/") and n.endswith(".json")), None)
+                      if patch_file:
+                          patch = json.loads(zf.read(patch_file).decode("utf-8"))
+                          ver = tag.lstrip("v")
+                          fox_vers.append((ver, rtime, i == 0, patch))
+              if fox_vers:
+                  sha = save_package("com.fox2code.foxloader", "FoxLoader", fox_vers)
+                  added_packages.append({"name": "FoxLoader", "uid": "com.fox2code.foxloader", "sha256": sha})
+                  print(f"FoxLoader: {len(fox_vers)} versions")
+          except Exception as e:
+              print("FoxLoader skip:", e)
+
+          # 4. Rift (1.13.2 и 1.13)
+          rift_vers = [
+              ("1.0.4-77", "2019-06-01T00:00:00+00:00", True, {
+                  "+tweakers": ["org.dimdev.riftloader.launch.RiftLoaderClientTweaker"],
+                  "libraries": [
+                      {"name": "com.github.Chocohead:rift:v1.0.4-77", "url": "https://jitpack.io"},
+                      {"name": "net.minecraft:launchwrapper:1.12", "url": "https://minecraft.net"},
+                      {"name": "org.ow2.asm:asm-all:5.2", "url": "https://maven.org"},
+                      {"name": "org.spongepowered:mixin:0.7.11-SNAPSHOT", "url": "https://spongepowered.org"}
+                  ],
+                  "mainClass": "net.minecraft.launchwrapper.Launch",
+                  "requires": [{"equals": "1.13.2", "uid": "net.minecraft"}]
+              }),
+              ("1.0.4-66", "2018-10-01T00:00:00+00:00", False, {
+                  "+tweakers": ["org.dimdev.riftloader.launch.RiftLoaderClientTweaker"],
+                  "libraries": [
+                      {"name": "org.dimdev:rift:1.0.4-66", "url": "https://jitpack.io"},
+                      {"name": "net.minecraft:launchwrapper:1.12", "url": "https://minecraft.net"},
+                      {"name": "org.ow2.asm:asm-all:5.2", "url": "https://maven.org"},
+                      {"name": "org.spongepowered:mixin:0.7.11-SNAPSHOT", "url": "https://spongepowered.org"}
+                  ],
+                  "mainClass": "net.minecraft.launchwrapper.Launch",
+                  "requires": [{"equals": "1.13", "uid": "net.minecraft"}]
+              })
+          ]
+          sha = save_package("org.dimdev.rift", "Rift", rift_vers)
+          added_packages.append({"name": "Rift", "uid": "org.dimdev.rift", "sha256": sha})
+
+          # 5. Meddle (1.9 - 1.11)
+          meddle_vers = list()
+          for idx, mc_v in enumerate(["1.11", "1.10.2", "1.9.4", "1.9"]):
+              meddle_vers.append((f"1.3.1-{mc_v}", "2016-12-01T00:00:00+00:00", idx == 0, {
+                  "+tweakers": ["net.fyberoptic.meddle.MeddleTweaker"],
+                  "libraries": [
+                      {"name": "net.fyberoptic:meddle:1.3.1", "url": "https://github.io"},
+                      {"name": "net.fyberoptic:meddleapi:1.0.7", "url": "https://github.io"},
+                      {"name": "net.fyberoptic:dynamicmappings:028", "url": "https://github.io"},
+                      {"name": "net.minecraft:launchwrapper:1.12", "url": "https://minecraft.net"},
+                      {"name": "org.ow2.asm:asm-all:5.0.3", "url": "https://maven.org"}
+                  ],
+                  "mainClass": "net.minecraft.launchwrapper.Launch",
+                  "requires": [{"equals": mc_v, "uid": "net.minecraft"}]
+              }))
+          sha = save_package("net.fyberoptic.meddle", "Meddle", meddle_vers)
+          added_packages.append({"name": "Meddle", "uid": "net.fyberoptic.meddle", "sha256": sha})
+
+          # 6. Babric (Better Than Adventure! BTA для b1.7.3)
+          bta_vers = [(
+              "0.15.6-bta.7", "2025-06-28T00:00:00+00:00", True, {
+                  "libraries": [
+                      {"name": "net.fabricmc:fabric-loader:0.15.6-bta.7", "url": "https://y2k.diy"},
+                      {"name": "net.fabricmc:sponge-mixin:0.12.5+mixin.0.8.5", "url": "https://fabricmc.net"},
+                      {"name": "org.ow2.asm:asm:9.6", "url": "https://maven.org"},
+                      {"name": "org.ow2.asm:asm-analysis:9.6", "url": "https://maven.org"},
+                      {"name": "org.ow2.asm:asm-commons:9.6", "url": "https://maven.org"},
+
+                      {"name": "org.ow2.asm:asm-tree:9.6", "url": "https://maven.org"},
+                      {"name": "org.ow2.asm:asm-util:9.6", "url": "https://maven.org"}
+                  ],
+                  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+                  "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}]
+              }
+          )]
+          sha = save_package("babric.bta", "Babric (BTA)", bta_vers)
+          added_packages.append({"name": "Babric (BTA)", "uid": "babric.bta", "sha256": sha})
+
+          root_idx = json.load(open("index.json", "r", encoding="utf-8"))
+          pkgs = [p for p in root_idx.get("packages", list()) if p["uid"] not in {x["uid"] for x in added_packages}]
+          pkgs.extend(added_packages)
+          root_idx["packages"] = pkgs
+          open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+          print("Root index.json updated with", len(added_packages), "extra loaders!")
           EOF
-          rm -f assets.json
-      - name: Commit updated JSONs
+      - name: Commit generated loaders
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "bot@example.com"
-          git add worlds/
-          git diff --staged --quiet || git commit -m "feat: 1-to-1 link release archives"
+          git add .
+          git diff --staged --quiet || git commit -m "feat: add extra loaders to meta"
           git push
 
