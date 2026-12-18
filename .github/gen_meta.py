@@ -9,6 +9,10 @@ def write_json(path, obj):
     open(path, "wb").write(raw)
     return sha256_bytes(raw)
 
+def run_gh(args):
+    cmd = ["gh"] + args
+    return json.loads(subprocess.check_output(cmd, text=True))
+
 def save_package(uid, name, versions_data):
     pkg_versions = list()
     for ver, rtime, rec, patch in versions_data:
@@ -37,10 +41,7 @@ added_packages = list()
 
 # 1. Cleanroom Loader (1.12.2)
 try:
-    rels = json.loads(subprocess.check_output(
-        ["gh", "release", "list", "-R", "CleanroomMC/Cleanroom", "--limit", "5", "--json", "tagName,publishedAt"],
-        text=True
-    ))
+    rels = run_gh(["release", "list", "-R", "CleanroomMC/Cleanroom", "--limit", "5", "--json", "tagName,publishedAt"])
     cleanroom_vers = list()
     cr_repo = "https://" + "maven.cleanroommc" + ".com/releases/"
     for i, r in enumerate(rels):
@@ -92,10 +93,7 @@ added_packages.append({"name": "NilLoader", "uid": "com.unascribed.nilloader", "
 
 # 3. FoxLoader (ReIndev)
 try:
-    rels = json.loads(subprocess.check_output(
-        ["gh", "release", "list", "-R", "Fox2Code/FoxLoader", "--limit", "4", "--json", "tagName,publishedAt"],
-        text=True
-    ))
+    rels = run_gh(["release", "list", "-R", "Fox2Code/FoxLoader", "--limit", "4", "--json", "tagName,publishedAt"])
     fox_vers = list()
     for i, r in enumerate(rels):
         tag = r["tagName"]
@@ -188,17 +186,137 @@ added_packages.append({"name": "Babric (BTA)", "uid": "babric.bta", "sha256": sh
 
 # 7. Каталог утилит (Tools)
 repos = [
-    ("Ninjabrain Bot", "Калькулятор стронгхолдов (авто-чувствительность по пикселям)", "Ninjabrain1/Ninjabrain-Bot", [".jar", ".zip"]),
-    ("Jingle", "Макросы, изменение размера окна (Eye Measuring) и утилиты для спидрана", "DuncanRuns/Jingle", [".jar", ".zip"]),
-    ("Tool Screen", "Оверлей и измерение пикселей экрана для спидраннинга", "Ninjabrain1/ToolScreen", [".zip", ".exe", ".jar"]),
-    ("Amulet Map Editor", "Современный 3D-редактор миров Minecraft", "Amulet-Team/Amulet-Map-Editor", [".zip"]),
-    ("NBTExplorer", "Редактор NBT-тегов, level.dat и файлов игроков", "jaquadro/NBTExplorer", [".zip", ".msi"]),
-    ("MCEdit Unified", "Классический 3D-редактор миров для старых версий Minecraft", "Podshot/MCEdit-Unified", [".zip", ".exe"]),
-    ("RetroWrapper", "Обёртка для звука и скинов на старых версиях Alpha/Beta", "NeRd24/RetroWrapper", [".jar", ".zip"])
+    ("Ninjabrain Bot", "Stronghold calculator with pixel eye measuring", "Ninjabrain1/Ninjabrain-Bot", [".jar", ".zip"]),
+    ("Jingle", "Speedrun macros and window resizing", "DuncanRuns/Jingle", [".jar", ".zip"]),
+    ("Tool Screen", "Screen overlay and pixel measuring", "Ninjabrain1/ToolScreen", [".zip", ".exe", ".jar"]),
+    ("Amulet Map Editor", "3D Minecraft world editor", "Amulet-Team/Amulet-Map-Editor", [".zip"]),
+    ("NBTExplorer", "NBT data and level.dat editor", "jaquadro/NBTExplorer", [".zip", ".msi"]),
+    ("MCEdit Unified", "Classic 3D world editor", "Podshot/MCEdit-Unified", [".zip", ".exe"]),
+    ("RetroWrapper", "Audio and skin wrapper for Alpha/Beta", "NeRd24/RetroWrapper", [".jar", ".zip"])
 ]
 
 tools_list = list()
 for name, desc, repo, exts in repos:
     try:
-        rels = json.loads(subprocess.check_output(["gh", "release", "list", "-R", repo, "--limit", "1", "--json", "tagName"], text=True))
+        rels = run_gh(["release", "list", "-R", repo, "--limit", "1", "--json", "tagName"])
+        if not rels:
+            continue
+        tag = rels[0]["tagName"]
+        info = run_gh(["release", "view", tag, "-R", repo, "--json", "assets"])
+        assets = info.get("assets", list())
+               for ext in exts:
+            for a in assets:
+                aname = a["name"].lower()
+                if aname.endswith(ext) and ("source" not in aname) and ("linux" not in aname) and ("mac" not in aname):
+                    chosen = a
+                    break
+            if chosen:
+                break
+        if chosen:
+            tools_list.append({
+                "name": name,
+                "version": tag,
+                "description": desc,
+                "filename": chosen["name"],
+                "url": chosen["url"]
+            })
+    except Exception as e:
+        print("Skip tool:", name, e)
+
+tools_sha = write_json("tools/index.json", {"formatVersion": 1, "tools": tools_list})
+added_packages.append({"name": "Tools", "uid": "tools", "sha256": tools_sha})
+
+# 8. Все версии BetaCraft и Omniarchive
+nm_idx_path = "net.minecraft/index.json"
+nm_idx = json.load(open(nm_idx_path, "r", encoding="utf-8"))
+existing_versions = {v["version"]: v for v in nm_idx.get("versions", list())}
+
+base_site = "https://" + "mcphackers" + ".org" + "/BetterJSONs"
+req = urllib.request.Request(base_site + "/version_manifest_v2.json", headers={"User-Agent": "Mozilla/5.0"})
+manifest = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
+
+missing = [v for v in manifest.get("versions", list()) if v["id"] not in existing_versions]
+
+def map_type(t):
+    t = (t or "").lower()
+    if t in ("release", "snapshot", "old_alpha", "old_beta", "experiment"):
+        return t
+    if "beta" in t:
+        return "old_beta"
+    return "old_alpha"
+
+def process_version(entry):
+    vid = entry["id"]
+    safe_id = vid.replace("/", "_").replace("\\", "_")
+    vtype = map_type(entry.get("type", "old_alpha"))
+    rtime = entry.get("releaseTime", "2010-01-01T00:00:00+00:00")
+    vurl = entry.get("url") or f"{base_site}/jsons/{urllib.parse.quote(vid)}.json"
+    try:
+        vreq = urllib.request.Request(vurl, headers={"User-Agent": "Mozilla/5.0"})
+        raw_v = json.loads(urllib.request.urlopen(vreq, timeout=20).read().decode("utf-8"))
+    except Exception:
+        return None
+
+    client_dl = raw_v.get("downloads", dict()).get("client")
+    if not client_dl or "url" not in client_dl:
+        return None
+
+    prism_json = {
+        "formatVersion": 1,
+        "name": "Minecraft",
+        "uid": "net.minecraft",
+        "version": safe_id,
+        "type": vtype,
+        "releaseTime": rtime,
+        "mainClass": raw_v.get("mainClass", "net.minecraft.client.Minecraft"),
+        "mainJar": {
+            "downloads": {
+                "artifact": {
+                    "sha1": client_dl.get("sha1", ""),
+                    "size": client_dl.get("size", 0),
+                    "url": client_dl["url"]
+                }
+            },
+            "name": f"com.mojang:minecraft:{safe_id}:client"
+        },
+        "libraries": raw_v.get("libraries", list())
+    }
+    if "minecraftArguments" in raw_v:
+        prism_json["minecraftArguments"] = raw_v["minecraftArguments"]
+    elif "arguments" in raw_v:
+        game_args = list()
+        for a in raw_v["arguments"].get("game", list()):
+            if isinstance(a, str):
+                game_args.append(a)
+        if game_args:
+            prism_json["minecraftArguments"] = " ".join(game_args)
+    if "assetIndex" in raw_v:
+        prism_json["assetIndex"] = raw_v["assetIndex"]
+    if vtype in ("old_alpha", "old_beta") or "assetIndex" not in raw_v:
+        prism_json["+traits"] = ["legacyLaunch", "no-texturepacks"]
+
+    v_sha = write_json(f"net.minecraft/{safe_id}.json", prism_json)
+    return {"version": safe_id, "type": vtype, "releaseTime": rtime, "sha256": v_sha}
+
+added_mc = list()
+with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
+    for res in pool.map(process_version, missing):
+        if res:
+            added_mc.append(res)
+
+all_versions = nm_idx.get("versions", list()) + added_mc
+all_versions.sort(key=lambda x: x.get("releaseTime", ""), reverse=True)
+nm_idx["versions"] = all_versions
+nm_sha = write_json(nm_idx_path, nm_idx)
+
+root_idx = json.load(open("index.json", "r", encoding="utf-8"))
+used_uids = {x["uid"] for x in added_packages} | {"net.minecraft"}
+pkgs = [p for p in root_idx.get("packages", list()) if p["uid"] not in used_uids]
+pkgs.append({"name": "Minecraft", "uid": "net.minecraft", "sha256": nm_sha})
+pkgs.extend(added_packages)
+root_idx["packages"] = pkgs
+open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+print("All done!")
+
+
 
