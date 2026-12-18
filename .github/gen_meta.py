@@ -188,7 +188,8 @@ added_packages.append({"name": "Babric (BTA)", "uid": "babric.bta", "sha256": sh
 repos = [
     ("Ninjabrain Bot", "Stronghold calculator with pixel eye measuring", "Ninjabrain1/Ninjabrain-Bot", [".jar", ".zip"]),
     ("Jingle", "Speedrun macros and window resizing", "DuncanRuns/Jingle", [".jar", ".zip"]),
-    ("Tool Screen", "Screen mirroring, EyeZoom and overlays for fullscreen Minecraft", "jojoe77777/Toolscreen", [".exe", ".jar", ".zip"]),
+        ("Tool Screen (Recommended .exe)", "Screen mirroring & EyeZoom — запуск без установки Java-агента", "jojoe77777/Toolscreen", [".exe"]),
+    ("Tool Screen (.jar)", "Java-версия Toolscreen для ручного или консольного запуска", "jojoe77777/Toolscreen", [".jar"]),
     ("Amulet Map Editor", "3D Minecraft world editor", "Amulet-Team/Amulet-Map-Editor", [".zip"]),
     ("NBTExplorer", "NBT data and level.dat editor", "jaquadro/NBTExplorer", [".zip", ".msi"]),
     ("MCEdit Unified", "Classic 3D world editor", "Podshot/MCEdit-Unified", [".zip", ".exe"]),
