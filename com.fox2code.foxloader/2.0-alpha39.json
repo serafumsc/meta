@@ -24,9 +24,9 @@
   ],
   "formatVersion": 1,
   "mainJar": {
-    "MMC-displayname": "foxloader-2.0-alpha40",
+    "MMC-displayname": "foxloader-2.0-alpha38",
     "MMC-hint": "local",
-    "name": "custom:foxloader:2.0-alpha40"
+    "name": "custom:foxloader:2.0-alpha38"
   },
   "name": "FoxLoader",
   "requires": [

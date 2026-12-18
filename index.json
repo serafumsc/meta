@@ -104,7 +104,7 @@
     {
       "name": "FoxLoader",
       "uid": "com.fox2code.foxloader",
-      "sha256": "b4011f6e398a22fcdaf4ea809286bd5a5c02ffc6f0a68d7c98f7a593aef42889"
+      "sha256": "8a8ac0da6b262c140cc22fc5d079d9f56f3660b289b3011d7e3d3929d212c31a"
     },
     {
       "name": "Rift",
@@ -124,7 +124,7 @@
     {
       "name": "Tools",
       "uid": "tools",
-      "sha256": "3e9d1200a9242440390389c0967efa6668b8e9f670efcfb8d4d93fe6df631433"
+      "sha256": "fdb845a5ba4837d0976baf446b71db187279862569f5307c7e7d45df40a4cbae"
     }
   ]
 }

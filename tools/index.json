@@ -16,11 +16,25 @@
       "url": "https://github.com/DuncanRuns/Jingle/releases/download/v2.0.0%2Bpre7/Jingle-2.0.0%2Bpre7.jar"
     },
     {
+      "name": "Tool Screen (Recommended .exe)",
+      "version": "v1.5.2",
+      "description": "Screen mirroring & EyeZoom — запуск без установки Java-агента",
+      "filename": "Toolscreen-1.5.2-double-click-me.exe",
+      "url": "https://github.com/jojoe77777/Toolscreen/releases/download/v1.5.2/Toolscreen-1.5.2-double-click-me.exe"
+    },
+    {
+      "name": "Tool Screen (.jar)",
+      "version": "v1.5.2",
+      "description": "Java-версия Toolscreen для ручного или консольного запуска",
+      "filename": "Toolscreen-1.5.2-double-click-me.jar",
+      "url": "https://github.com/jojoe77777/Toolscreen/releases/download/v1.5.2/Toolscreen-1.5.2-double-click-me.jar"
+    },
+    {
       "name": "Amulet Map Editor",
       "version": "0.10.69b0",
       "description": "3D Minecraft world editor",
-      "filename": "Jingle-2.0.0+pre7.jar",
-      "url": "https://github.com/DuncanRuns/Jingle/releases/download/v2.0.0%2Bpre7/Jingle-2.0.0%2Bpre7.jar"
+      "filename": "Toolscreen-1.5.2-double-click-me.jar",
+      "url": "https://github.com/jojoe77777/Toolscreen/releases/download/v1.5.2/Toolscreen-1.5.2-double-click-me.jar"
     },
     {
       "name": "NBTExplorer",
