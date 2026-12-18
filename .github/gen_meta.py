@@ -1,4 +1,4 @@
-import glob, hashlib, json, os, subprocess, zipfile
+import concurrent.futures, glob, hashlib, json, os, subprocess, urllib.parse, urllib.request, zipfile
 
 def sha256_bytes(b):
     return hashlib.sha256(b).hexdigest()
@@ -33,7 +33,7 @@ def save_package(uid, name, versions_data):
         "versions": pkg_versions
     })
 
-added_loaders = list()
+added_packages = list()
 
 # 1. Cleanroom Loader (1.12.2)
 try:
@@ -73,7 +73,7 @@ try:
         cleanroom_vers.append((ver, rtime, i == 0, patch))
     if cleanroom_vers:
         sha = save_package("com.cleanroommc.cleanroom", "Cleanroom Loader", cleanroom_vers)
-        added_loaders.append({"name": "Cleanroom Loader", "uid": "com.cleanroommc.cleanroom", "sha256": sha})
+        added_packages.append({"name": "Cleanroom Loader", "uid": "com.cleanroommc.cleanroom", "sha256": sha})
 except Exception as e:
     print("Cleanroom error:", e)
 
@@ -88,7 +88,7 @@ for i, ver in enumerate(["1.3.5", "1.3.4", "1.3.3"]):
         ]
     }))
 sha = save_package("com.unascribed.nilloader", "NilLoader", nil_vers)
-added_loaders.append({"name": "NilLoader", "uid": "com.unascribed.nilloader", "sha256": sha})
+added_packages.append({"name": "NilLoader", "uid": "com.unascribed.nilloader", "sha256": sha})
 
 # 3. FoxLoader (ReIndev)
 try:
@@ -116,7 +116,7 @@ try:
             os.remove(zpath)
     if fox_vers:
         sha = save_package("com.fox2code.foxloader", "FoxLoader", fox_vers)
-        added_loaders.append({"name": "FoxLoader", "uid": "com.fox2code.foxloader", "sha256": sha})
+        added_packages.append({"name": "FoxLoader", "uid": "com.fox2code.foxloader", "sha256": sha})
 except Exception as e:
     print("FoxLoader error:", e)
 
@@ -146,9 +146,9 @@ rift_vers = [
     })
 ]
 sha = save_package("org.dimdev.rift", "Rift", rift_vers)
-added_loaders.append({"name": "Rift", "uid": "org.dimdev.rift", "sha256": sha})
+added_packages.append({"name": "Rift", "uid": "org.dimdev.rift", "sha256": sha})
 
-# 5. Meddle (1.9 - 1.11, официальный Maven fyberoptic)
+# 5. Meddle (1.9 - 1.11)
 meddle_vers = list()
 meddle_repo = "https://" + "fyberoptic.github.io/meddle/"
 for idx, mc_v in enumerate(["1.11", "1.10.2", "1.9.4", "1.9"]):
@@ -165,7 +165,7 @@ for idx, mc_v in enumerate(["1.11", "1.10.2", "1.9.4", "1.9"]):
         "requires": [{"equals": mc_v, "uid": "net.minecraft"}]
     }))
 sha = save_package("net.fyberoptic.meddle", "Meddle", meddle_vers)
-added_loaders.append({"name": "Meddle", "uid": "net.fyberoptic.meddle", "sha256": sha})
+added_packages.append({"name": "Meddle", "uid": "net.fyberoptic.meddle", "sha256": sha})
 
 # 6. Babric (BTA)
 bta_vers = [(
@@ -184,12 +184,21 @@ bta_vers = [(
     }
 )]
 sha = save_package("babric.bta", "Babric (BTA)", bta_vers)
-added_loaders.append({"name": "Babric (BTA)", "uid": "babric.bta", "sha256": sha})
+added_packages.append({"name": "Babric (BTA)", "uid": "babric.bta", "sha256": sha})
 
-root_idx = json.load(open("index.json", "r", encoding="utf-8"))
-pkgs = [p for p in root_idx.get("packages", list()) if p["uid"] not in {x["uid"] for x in added_loaders}]
-pkgs.extend(added_loaders)
-root_idx["packages"] = pkgs
-open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
-print("All 6 loaders restored cleanly!")
+# 7. Каталог утилит (Tools)
+repos = [
+    ("Ninjabrain Bot", "Калькулятор стронгхолдов (авто-чувствительность по пикселям)", "Ninjabrain1/Ninjabrain-Bot", [".jar", ".zip"]),
+    ("Jingle", "Макросы, изменение размера окна (Eye Measuring) и утилиты для спидрана", "DuncanRuns/Jingle", [".jar", ".zip"]),
+    ("Tool Screen", "Оверлей и измерение пикселей экрана для спидраннинга", "Ninjabrain1/ToolScreen", [".zip", ".exe", ".jar"]),
+    ("Amulet Map Editor", "Современный 3D-редактор миров Minecraft", "Amulet-Team/Amulet-Map-Editor", [".zip"]),
+    ("NBTExplorer", "Редактор NBT-тегов, level.dat и файлов игроков", "jaquadro/NBTExplorer", [".zip", ".msi"]),
+    ("MCEdit Unified", "Классический 3D-редактор миров для старых версий Minecraft", "Podshot/MCEdit-Unified", [".zip", ".exe"]),
+    ("RetroWrapper", "Обёртка для звука и скинов на старых версиях Alpha/Beta", "NeRd24/RetroWrapper", [".jar", ".zip"])
+]
+
+tools_list = list()
+for name, desc, repo, exts in repos:
+    try:
+        rels = json.loads(subprocess.check_output(["gh", "release", "list", "-R", repo, "--limit", "1", "--json", "tagName"], text=True))
 
