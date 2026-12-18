@@ -42,11 +42,6 @@
       "uid": "net.fabricmc.intermediary"
     },
     {
-      "name": "Minecraft",
-      "sha256": "f32688bf913257d40af28d6340fa6ffa2bd5d33be666328848bf42024fd6fc6a",
-      "uid": "net.minecraft"
-    },
-    {
       "name": "Java Runtimes",
       "sha256": "57044819c0e1ef9185c5fcf12c00d4ece88789c70e8065d79a5ca3d2f495960a",
       "uid": "net.minecraft.java"
@@ -110,6 +105,16 @@
       "name": "Babric (BTA)",
       "uid": "babric.bta",
       "sha256": "a814bea10ae6732101e9cd241063ec01fe4a83c5821bc71ea35e175090219d2a"
+    },
+    {
+      "name": "Minecraft",
+      "uid": "net.minecraft",
+      "sha256": "093817dc9def28a9271004d5d44d072b53b28a2166df2372cb1194799dc2104e"
+    },
+    {
+      "name": "NilLoader",
+      "uid": "com.unascribed.nilloader",
+      "sha256": "c6b6453714418de7bf80b359e25decc8ec1b5692b784a522df01bb6b611c9076"
     }
   ]
 }

@@ -1066,6 +1066,12 @@
       "sha256": "07c06dc7c6a89e035df9f197e7a1c3f55915aefa163437ad981c8fea7354d594"
     },
     {
+      "version": "26.2-snap1",
+      "type": "snapshot",
+      "releaseTime": "2026-04-07T11:52:43+00:00",
+      "sha256": "8d933e869269a1c39c66b31aa07b3f41aec001cae719c1484619760d15d2a120"
+    },
+    {
       "recommended": false,
       "releaseTime": "2026-04-01T12:13:30+00:00",
       "requires": [
@@ -4233,6 +4239,12 @@
       "sha256": "8331a00e8a2ea49e32b7c84b7909abaaf5d113b04bcdb222a404ffdfe6533dc3",
       "type": "snapshot",
       "version": "24w09a"
+    },
+    {
+      "version": "24w09a-lwjgl3",
+      "type": "release",
+      "releaseTime": "2024-02-28T12:38:12+00:00",
+      "sha256": "2e3929e5a5c0be6826d28ecf876f39b667e29ad0d6b5311182deecbfb285947e"
     },
     {
       "recommended": false,
@@ -11521,6 +11533,12 @@
       "sha256": "dc641f992eafa73b96a716f049abf6835191c03d36b36d56976e82a4f86d804c",
       "type": "snapshot",
       "version": "18w20a"
+    },
+    {
+      "version": "18w20a-lwjgl3",
+      "type": "snapshot",
+      "releaseTime": "2018-05-15T14:02:25+00:00",
+      "sha256": "c19bd7a99c299924c9694cc888f665b21a8cdf6fe65b8c20f2244f0f8d3cd452"
     },
     {
       "recommended": false,
@@ -19756,6 +19774,12 @@
       "sha256": "3c63739af68e4b9d3f73289a22e607fc13ee042786e22ccdce49d3ccc18d516e"
     },
     {
+      "version": "b1.8-pre2-131225-lwjgl3",
+      "type": "snapshot",
+      "releaseTime": "2011-09-13T12:41:06+00:00",
+      "sha256": "876cf5d6aa9e8111f7d463abfb7c7e361887ca1d39204a58be468dd3ee975526"
+    },
+    {
       "recommended": false,
       "releaseTime": "2011-09-13T00:00:00+02:00",
       "requires": [
@@ -19773,6 +19797,12 @@
       "type": "snapshot",
       "releaseTime": "2011-09-12T15:59:32+00:00",
       "sha256": "bb696d3eea97d66ee81b4ebbe33eaa44d00f70d04c74d69881d7084c8677baf5"
+    },
+    {
+      "version": "b1.8-pre2-121559-lwjgl3",
+      "type": "snapshot",
+      "releaseTime": "2011-09-12T15:59:32+00:00",
+      "sha256": "a1d45a183fbc65d6dfd2f15570d4d99cdf96b230091375aaed40ad25afa16c9b"
     },
     {
       "version": "b1.8-pre1-091358-lwjgl3",
@@ -21979,6 +22009,12 @@
       "type": "release",
       "releaseTime": "2009-09-01T17:55:34+00:00",
       "sha256": "1b21ff953339112601ff797eb970a72cfc8817f3d3116bdad5feb98aa63fb0b8"
+    },
+    {
+      "version": "c0.24_st_03",
+      "type": "release",
+      "releaseTime": "2009-09-01T17:55:34+00:00",
+      "sha256": "50b79f55c570aa0e8985839b38c12bc8c1d434646282330c6d44b312dfde719c"
     },
     {
       "version": "c0.0.23a_01",
