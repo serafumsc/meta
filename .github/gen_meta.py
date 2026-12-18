@@ -42,20 +42,35 @@ try:
         text=True
     ))
     cleanroom_vers = list()
+    cr_repo = "https://" + "maven.cleanroommc" + ".com/releases/"
     for i, r in enumerate(rels):
         tag = r["tagName"]
+        ver = tag.lstrip("v")
         rtime = r.get("publishedAt", "2026-01-01T00:00:00+00:00")
         os.makedirs("tmp_cr", exist_ok=True)
-        subprocess.run(["gh", "release", "download", tag, "-R", "CleanroomMC/Cleanroom", "-p", "*MMC*.zip", "-p", "*mmc*.zip", "-D", "tmp_cr"], check=False)
-        zips = glob.glob("tmp_cr/*.zip")
-        if zips:
-            with zipfile.ZipFile(zips[0]) as zf:
-                pfile = next((n for n in zf.namelist() if n.startswith("patches/") and n.endswith(".json") and "minecraft" not in n.lower()), None)
-                if pfile:
-                    patch = json.loads(zf.read(pfile).decode("utf-8"))
-                    cleanroom_vers.append((tag.lstrip("v"), rtime, i == 0, patch))
-        for f in zips:
-            os.remove(f)
+        subprocess.run(["gh", "release", "download", tag, "-R", "CleanroomMC/Cleanroom", "-p", "*.zip", "-D", "tmp_cr"], check=False)
+        patch = None
+        for zpath in glob.glob("tmp_cr/*.zip"):
+            try:
+                with zipfile.ZipFile(zpath) as zf:
+                    pfile = next((n for n in zf.namelist() if n.endswith(".json") and "cleanroom" in n.lower()), None)
+                    if pfile:
+                        patch = json.loads(zf.read(pfile).decode("utf-8"))
+                        break
+            except Exception:
+                pass
+            os.remove(zpath)
+        if not patch:
+            patch = {
+                "+tweakers": ["net.minecraftforge.fml.common.launcher.FMLTweaker"],
+                "libraries": [
+                    {"name": f"com.cleanroommc:cleanroom:{ver}:universal", "url": cr_repo},
+                    {"name": "net.minecraft:launchwrapper:1.12", "url": "https://" + "libraries.minecraft.net/"}
+                ],
+                "mainClass": "net.minecraft.launchwrapper.Launch",
+                "requires": [{"equals": "1.12.2", "uid": "net.minecraft"}]
+            }
+        cleanroom_vers.append((ver, rtime, i == 0, patch))
     if cleanroom_vers:
         sha = save_package("com.cleanroommc.cleanroom", "Cleanroom Loader", cleanroom_vers)
         added_loaders.append({"name": "Cleanroom Loader", "uid": "com.cleanroommc.cleanroom", "sha256": sha})
