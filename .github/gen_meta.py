@@ -186,18 +186,19 @@ added_packages.append({"name": "Babric (BTA)", "uid": "babric.bta", "sha256": sh
 
 # 7. Каталог утилит (Tools)
 repos = [
-    ("Ninjabrain Bot", "Stronghold calculator with pixel eye measuring", "Ninjabrain1/Ninjabrain-Bot", [".jar", ".zip"]),
-    ("Jingle", "Speedrun macros and window resizing", "DuncanRuns/Jingle", [".jar", ".zip"]),
-        ("Tool Screen (Recommended .exe)", "Screen mirroring & EyeZoom — запуск без установки Java-агента", "jojoe77777/Toolscreen", [".exe"]),
-    ("Tool Screen (.jar)", "Java-версия Toolscreen для ручного или консольного запуска", "jojoe77777/Toolscreen", [".jar"]),
-    ("Amulet Map Editor", "3D Minecraft world editor", "Amulet-Team/Amulet-Map-Editor", [".zip"]),
-    ("NBTExplorer", "NBT data and level.dat editor", "jaquadro/NBTExplorer", [".zip", ".msi"]),
-    ("MCEdit Unified", "Classic 3D world editor", "Podshot/MCEdit-Unified", [".zip", ".exe"]),
-    ("RetroWrapper", "Audio and skin wrapper for Alpha/Beta", "NeRd24/RetroWrapper", [".jar", ".zip"])
+    ("Ninjabrain Bot", "Калькулятор стронгхолдов (авто-чувствительность по пикселям)", "Ninjabrain1/Ninjabrain-Bot", [".jar", ".zip"], False),
+    ("Jingle", "Макросы, изменение размера окна (Eye Measuring) и утилиты для спидрана", "DuncanRuns/Jingle", [".jar", ".zip"], False),
+    ("Tool Screen (Recommended .exe)", "Screen mirroring и EyeZoom — рекомендуется для автозапуска с игрой", "jojoe77777/Toolscreen", [".exe"], True),
+    ("Tool Screen (.jar)", "Java-версия Toolscreen для ручного или консольного запуска", "jojoe77777/Toolscreen", [".jar"], False),
+    ("Amulet Map Editor", "Современный 3D-редактор миров Minecraft", "Amulet-Team/Amulet-Map-Editor", [".zip"], False),
+    ("NBTExplorer", "Редактор NBT-тегов, level.dat и файлов игроков", "jaquadro/NBTExplorer", [".zip", ".msi"], False),
+    ("MCEdit Unified", "Классический 3D-редактор миров для старых версий Minecraft", "Podshot/MCEdit-Unified", [".zip", ".exe"], False),
+    ("RetroWrapper", "Обёртка для звука и скинов на старых версиях Alpha/Beta", "NeRd24/RetroWrapper", [".jar", ".zip"], False)
 ]
 
+sep = chr(92)
 tools_list = list()
-for name, desc, repo, exts in repos:
+for name, desc, repo, exts, is_rec in repos:
     try:
         rels = run_gh(["release", "list", "-R", repo, "--limit", "1", "--json", "tagName"])
         if not rels:
@@ -205,6 +206,7 @@ for name, desc, repo, exts in repos:
         tag = rels[0]["tagName"]
         info = run_gh(["release", "view", tag, "-R", repo, "--json", "assets"])
         assets = info.get("assets", list())
+        chosen = None
         for ext in exts:
             for a in assets:
                 aname = a["name"].lower()
@@ -214,14 +216,21 @@ for name, desc, repo, exts in repos:
             if chosen:
                 break
         if chosen:
+            fname = chosen["name"]
+            pre_cmd = ""
+            if fname.lower().endswith(".exe"):
+                pre_cmd = "cmd /c start " + chr(34) + chr(34) + " " + chr(34) + "tools" + sep + fname + chr(34)
+            elif fname.lower().endswith(".jar"):
+                pre_cmd = "javaw -jar " + chr(34) + "tools" + sep + fname + chr(34)
             tools_list.append({
                 "name": name,
                 "version": tag,
+                "recommended": is_rec,
                 "description": desc,
-                "filename": chosen["name"],
-                "url": chosen["url"]
+                "filename": fname,
+                "url": chosen["url"],
+                "preLaunchCommand": pre_cmd
             })
-
     except Exception as e:
         print("Skip tool:", name, e)
 
@@ -249,7 +258,7 @@ def map_type(t):
 
 def process_version(entry):
     vid = entry["id"]
-    safe_id = vid.replace("/", "_").replace("\\", "_")
+    safe_id = vid.replace("/", "_").replace(sep, "_")
     vtype = map_type(entry.get("type", "old_alpha"))
     rtime = entry.get("releaseTime", "2010-01-01T00:00:00+00:00")
     vurl = entry.get("url") or f"{base_site}/jsons/{urllib.parse.quote(vid)}.json"
@@ -319,7 +328,5 @@ pkgs.extend(added_packages)
 root_idx["packages"] = pkgs
 open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
 print("All done!")
-
-
 
 
