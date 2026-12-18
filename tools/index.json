@@ -1,0 +1,40 @@
+{
+  "formatVersion": 1,
+  "tools": [
+    {
+      "name": "Ninjabrain Bot",
+      "version": "1.5.2",
+      "description": "Stronghold calculator with pixel eye measuring",
+      "filename": "Ninjabrain-Bot-1.5.2.jar",
+      "url": "https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/download/1.5.2/Ninjabrain-Bot-1.5.2.jar"
+    },
+    {
+      "name": "Jingle",
+      "version": "v2.0.0+pre7",
+      "description": "Speedrun macros and window resizing",
+      "filename": "Jingle-2.0.0+pre7.jar",
+      "url": "https://github.com/DuncanRuns/Jingle/releases/download/v2.0.0%2Bpre7/Jingle-2.0.0%2Bpre7.jar"
+    },
+    {
+      "name": "Amulet Map Editor",
+      "version": "0.10.69b0",
+      "description": "3D Minecraft world editor",
+      "filename": "Jingle-2.0.0+pre7.jar",
+      "url": "https://github.com/DuncanRuns/Jingle/releases/download/v2.0.0%2Bpre7/Jingle-2.0.0%2Bpre7.jar"
+    },
+    {
+      "name": "NBTExplorer",
+      "version": "v2.8.0-win",
+      "description": "NBT data and level.dat editor",
+      "filename": "NBTExplorer-2.8.0.zip",
+      "url": "https://github.com/jaquadro/NBTExplorer/releases/download/v2.8.0-win/NBTExplorer-2.8.0.zip"
+    },
+    {
+      "name": "MCEdit Unified",
+      "version": "1.5.6.0",
+      "description": "Classic 3D world editor",
+      "filename": "MCEdit.v1.5.6.0.OSX.64bit.zip",
+      "url": "https://github.com/Podshot/MCEdit-Unified/releases/download/1.5.6.0/MCEdit.v1.5.6.0.OSX.64bit.zip"
+    }
+  ]
+}

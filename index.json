@@ -120,6 +120,11 @@
       "name": "Babric (BTA)",
       "uid": "babric.bta",
       "sha256": "53e44fe1e726046010b70104a6387c6f32e90bc8ff7b5884c86fd59d1d8f69ad"
+    },
+    {
+      "name": "Tools",
+      "uid": "tools",
+      "sha256": "3e9d1200a9242440390389c0967efa6668b8e9f670efcfb8d4d93fe6df631433"
     }
   ]
 }
