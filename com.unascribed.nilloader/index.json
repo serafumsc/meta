@@ -1,0 +1,28 @@
+{
+  "formatVersion": 1,
+  "name": "NilLoader",
+  "uid": "com.unascribed.nilloader",
+  "versions": [
+    {
+      "version": "1.3.5",
+      "type": "release",
+      "recommended": true,
+      "releaseTime": "2026-08-05T00:00:00+00:00",
+      "sha256": "cc0dc8f9c5bd45f1c97512a4f8014ec14d417f644e585a4b9592991a51c7c66c"
+    },
+    {
+      "version": "1.3.4",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2026-08-05T00:00:00+00:00",
+      "sha256": "da3e14d1c58c081bd29325d92030f9eabefe43a4e66cb55881819bda3633966b"
+    },
+    {
+      "version": "1.3.3",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2026-08-05T00:00:00+00:00",
+      "sha256": "7281bdf6fbb2ca015900d22c770ca71320380476b0b4ffa1c3f22f8541f78ab0"
+    }
+  ]
+}

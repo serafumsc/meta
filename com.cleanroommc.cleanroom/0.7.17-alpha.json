@@ -1,0 +1,27 @@
+{
+  "+tweakers": [
+    "net.minecraftforge.fml.common.launcher.FMLTweaker"
+  ],
+  "libraries": [
+    {
+      "name": "com.cleanroommc:cleanroom:0.7.17-alpha:universal",
+      "url": "https://maven.cleanroommc.com/releases/"
+    },
+    {
+      "name": "net.minecraft:launchwrapper:1.12",
+      "url": "https://libraries.minecraft.net/"
+    }
+  ],
+  "mainClass": "net.minecraft.launchwrapper.Launch",
+  "requires": [
+    {
+      "equals": "1.12.2",
+      "uid": "net.minecraft"
+    }
+  ],
+  "formatVersion": 1,
+  "name": "Cleanroom Loader",
+  "uid": "com.cleanroommc.cleanroom",
+  "version": "0.7.17-alpha",
+  "releaseTime": "2026-12-02T02:58:15Z"
+}

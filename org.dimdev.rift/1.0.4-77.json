@@ -1,0 +1,35 @@
+{
+  "+tweakers": [
+    "org.dimdev.riftloader.launch.RiftLoaderClientTweaker"
+  ],
+  "libraries": [
+    {
+      "name": "com.github.Chocohead:rift:v1.0.4-77",
+      "url": "https://jitpack.io/"
+    },
+    {
+      "name": "net.minecraft:launchwrapper:1.12",
+      "url": "https://libraries.minecraft.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm-all:5.2",
+      "url": "https://repo1.maven.org/maven2/"
+    },
+    {
+      "name": "org.spongepowered:mixin:0.7.11-SNAPSHOT",
+      "url": "https://repo.spongepowered.org/maven/"
+    }
+  ],
+  "mainClass": "net.minecraft.launchwrapper.Launch",
+  "requires": [
+    {
+      "equals": "1.13.2",
+      "uid": "net.minecraft"
+    }
+  ],
+  "formatVersion": 1,
+  "name": "Rift",
+  "uid": "org.dimdev.rift",
+  "version": "1.0.4-77",
+  "releaseTime": "2019-06-01T00:00:00+00:00"
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "name": "Meddle",
+  "uid": "net.fyberoptic.meddle",
+  "versions": [
+    {
+      "version": "1.3.1-1.11",
+      "type": "release",
+      "recommended": true,
+      "releaseTime": "2016-12-01T00:00:00+00:00",
+      "sha256": "6fb4dd73999a9a8558220d6d001b2fbba0057c19b91e3e7b57aa60bd611402b9"
+    },
+    {
+      "version": "1.3.1-1.10.2",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2016-12-01T00:00:00+00:00",
+      "sha256": "f278ef4ea13c62e89154faa5e4a6fea86533c94b219107ef87e22c119ce14b16"
+    },
+    {
+      "version": "1.3.1-1.9.4",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2016-12-01T00:00:00+00:00",
+      "sha256": "c8b07f2a6a2fe7c2de41ec5f3052fce2709966a6b8af91f0ab0771cc29d847e9"
+    },
+    {
+      "version": "1.3.1-1.9",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2016-12-01T00:00:00+00:00",
+      "sha256": "626d39ab640f8553fccad9424fd603e3997e1bcce3e022aad622cdb6a372ea44"
+    }
+  ]
+}

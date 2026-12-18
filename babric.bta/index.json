@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "name": "Babric (BTA)",
+  "uid": "babric.bta",
+  "versions": [
+    {
+      "version": "0.15.6-bta.7",
+      "type": "release",
+      "recommended": true,
+      "releaseTime": "2025-06-28T00:00:00+00:00",
+      "sha256": "93751cc6e5f97d3abd4aa5f638cac4450094ad348c42f9020ec82c3d011356bb"
+    }
+  ]
+}

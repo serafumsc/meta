@@ -1,0 +1,35 @@
+{
+  "formatVersion": 1,
+  "name": "FoxLoader",
+  "uid": "com.fox2code.foxloader",
+  "versions": [
+    {
+      "version": "2.0-alpha40",
+      "type": "release",
+      "recommended": true,
+      "releaseTime": "2026-10-14T14:14:41Z",
+      "sha256": "7a6fdeb5d9beac5f1078bfb4f106f13b4f23bc037608500955694cc76f588062"
+    },
+    {
+      "version": "2.0-alpha39",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2026-01-20T12:17:18Z",
+      "sha256": "ff4942e2ebbb28ba157d3d10ce79b8f044406b935cdbb0c657521bd6c2f34ead"
+    },
+    {
+      "version": "2.0-alpha38",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2025-10-09T11:24:20Z",
+      "sha256": "8ba8d6bf9c8b664cc03c367699fd2c3a272afe7b9a42e2ab4532435547511d8a"
+    },
+    {
+      "version": "2.0-alpha37",
+      "type": "release",
+      "recommended": false,
+      "releaseTime": "2025-09-07T12:11:38Z",
+      "sha256": "6e435a5066f534f09eb8100e9d7cd0fad3528e30b805d2265462cb00c502907f"
+    }
+  ]
+}
