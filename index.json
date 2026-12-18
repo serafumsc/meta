@@ -112,6 +112,11 @@
       "sha256": "093817dc9def28a9271004d5d44d072b53b28a2166df2372cb1194799dc2104e"
     },
     {
+      "name": "Cleanroom Loader",
+      "uid": "com.cleanroommc.cleanroom",
+      "sha256": "f10ea775e24e5630f5c5ea0f97aea64c812a17829b946a453801fe9ee786f02d"
+    },
+    {
       "name": "NilLoader",
       "uid": "com.unascribed.nilloader",
       "sha256": "c6b6453714418de7bf80b359e25decc8ec1b5692b784a522df01bb6b611c9076"
