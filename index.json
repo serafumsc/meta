@@ -87,39 +87,9 @@
       "sha256": "a56ec93351bdb9e2ea2dc8e04ddf2ad7a9c57ac922609cee7d3a53b915c841fe"
     },
     {
-      "name": "FoxLoader",
-      "uid": "com.fox2code.foxloader",
-      "sha256": "da9405f7f59f118358c427cb1fbfe63150c613164ccb3d529b24f2b1b6afdc8e"
-    },
-    {
-      "name": "Rift",
-      "uid": "org.dimdev.rift",
-      "sha256": "a7834f9fbe96f2196425bd9dcbe3d304eb6f68c46ef86d9127966ee60db05b28"
-    },
-    {
-      "name": "Meddle",
-      "uid": "net.fyberoptic.meddle",
-      "sha256": "0d6dc73fa414c4a66f535dd8bd4dd242f2b20c4dd58034d4d3af07aa08505387"
-    },
-    {
-      "name": "Babric (BTA)",
-      "uid": "babric.bta",
-      "sha256": "a814bea10ae6732101e9cd241063ec01fe4a83c5821bc71ea35e175090219d2a"
-    },
-    {
       "name": "Minecraft",
       "uid": "net.minecraft",
       "sha256": "093817dc9def28a9271004d5d44d072b53b28a2166df2372cb1194799dc2104e"
-    },
-    {
-      "name": "Cleanroom Loader",
-      "uid": "com.cleanroommc.cleanroom",
-      "sha256": "f10ea775e24e5630f5c5ea0f97aea64c812a17829b946a453801fe9ee786f02d"
-    },
-    {
-      "name": "NilLoader",
-      "uid": "com.unascribed.nilloader",
-      "sha256": "c6b6453714418de7bf80b359e25decc8ec1b5692b784a522df01bb6b611c9076"
     }
   ]
 }
