@@ -204,7 +204,7 @@ for name, desc, repo, exts in repos:
         tag = rels[0]["tagName"]
         info = run_gh(["release", "view", tag, "-R", repo, "--json", "assets"])
         assets = info.get("assets", list())
-               for ext in exts:
+        for ext in exts:
             for a in assets:
                 aname = a["name"].lower()
                 if aname.endswith(ext) and ("source" not in aname) and ("linux" not in aname) and ("mac" not in aname):
@@ -220,6 +220,7 @@ for name, desc, repo, exts in repos:
                 "filename": chosen["name"],
                 "url": chosen["url"]
             })
+
     except Exception as e:
         print("Skip tool:", name, e)
 
@@ -317,6 +318,7 @@ pkgs.extend(added_packages)
 root_idx["packages"] = pkgs
 open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
 print("All done!")
+
 
 
 
