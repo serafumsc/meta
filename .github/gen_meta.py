@@ -219,7 +219,7 @@ for name, desc, repo, exts, is_rec in repos:
                 break
         if chosen:
             fname = chosen["name"]
-            subprocess.run(["gh", "release", "download", tag, "-R", repo, "-p", fname, "-D", "tools/files", "--clobber"], check=False)
+            subprocess.run(["gh", "release", "download", tag, "-R", repo, "-p", fname, "-D", "tools/files"], check=False)
             local_file = os.path.join("tools/files", fname)
             dl_url = chosen["url"]
             if os.path.exists(local_file):
