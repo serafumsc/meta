@@ -184,7 +184,7 @@ bta_vers = [(
 sha = save_package("babric.bta", "Babric (BTA)", bta_vers)
 added_packages.append({"name": "Babric (BTA)", "uid": "babric.bta", "sha256": sha})
 
-# 7. Каталог утилит (Tools)
+# 7. Каталог утилит (Tools) с кэшированием на GitHub Pages
 repos = [
     ("Ninjabrain Bot", "Калькулятор стронгхолдов (авто-чувствительность по пикселям)", "Ninjabrain1/Ninjabrain-Bot", [".jar", ".zip"], False),
     ("Jingle", "Макросы, изменение размера окна (Eye Measuring) и утилиты для спидрана", "DuncanRuns/Jingle", [".jar", ".zip"], False),
@@ -196,8 +196,10 @@ repos = [
     ("RetroWrapper", "Обёртка для звука и скинов на старых версиях Alpha/Beta", "NeRd24/RetroWrapper", [".jar", ".zip"], False)
 ]
 
-sep = chr(92)
+os.makedirs("tools/files", exist_ok=True)
+meta_pages = "https://" + "serafumsc.github.io/meta/tools/files/"
 tools_list = list()
+
 for name, desc, repo, exts, is_rec in repos:
     try:
         rels = run_gh(["release", "list", "-R", repo, "--limit", "1", "--json", "tagName"])
@@ -217,6 +219,14 @@ for name, desc, repo, exts, is_rec in repos:
                 break
         if chosen:
             fname = chosen["name"]
+            subprocess.run(["gh", "release", "download", tag, "-R", repo, "-p", fname, "-D", "tools/files", "--clobber"], check=False)
+            local_file = os.path.join("tools/files", fname)
+            dl_url = chosen["url"]
+            if os.path.exists(local_file):
+                if os.path.getsize(local_file) < 95 * 1024 * 1024:
+                    dl_url = meta_pages + urllib.parse.quote(fname)
+                else:
+                    os.remove(local_file)
             pre_cmd = ""
             if fname.lower().endswith(".exe"):
                 pre_cmd = "cmd /c start " + chr(34) + chr(34) + " " + chr(34) + "tools" + sep + fname + chr(34)
@@ -228,7 +238,7 @@ for name, desc, repo, exts, is_rec in repos:
                 "recommended": is_rec,
                 "description": desc,
                 "filename": fname,
-                "url": chosen["url"],
+                "url": dl_url,
                 "preLaunchCommand": pre_cmd
             })
     except Exception as e:
@@ -328,5 +338,4 @@ pkgs.extend(added_packages)
 root_idx["packages"] = pkgs
 open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
 print("All done!")
-
 
