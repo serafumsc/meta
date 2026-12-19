@@ -223,7 +223,7 @@ for name, desc, repo, exts, is_rec in repos:
             local_file = os.path.join("tools/files", fname)
             dl_url = chosen["url"]
             if os.path.exists(local_file):
-                if os.path.getsize(local_file) < 95 * 1024 * 1024:
+                                if os.path.getsize(local_file) < 50 * 1024 * 1024:
                     dl_url = meta_pages + urllib.parse.quote(fname)
                 else:
                     os.remove(local_file)
