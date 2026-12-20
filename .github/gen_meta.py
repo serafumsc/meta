@@ -108,69 +108,65 @@ for name, desc, repo, exts, is_rec in repos:
             print(f"OK tool: {name} -> {dl_url}")
     except Exception as e:
         print(f"Skip tool {name}:", e)
-
-tools_sha = write_json("tools/index.json", {"formatVersion": 1, "tools": tools_list})
-added_packages.append({"name": "Tools", "uid": "tools", "sha256": tools_sha})
-
-# 2. Обновляем корневой index.json (сохраняя все существующие пакеты)
-root_idx = json.load(open("index.json", "r", encoding="utf-8"))
-pkgs = [p for p in root_idx.get("packages", list()) if p["uid"] != "tools"]
-pkgs.append({"name": "Tools", "uid": "tools", "sha256": tools_sha})
-root_idx["packages"] = pkgs
-open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8")),
-discord_path = "worlds/discord.json"
-d_data = json.load(open(discord_path, "r", encoding="utf-8"))
-discord_server = "Minecraft Parkour Central"
 s = chr(47)
-base_raw = "https:" + s + s + "raw." + "githubusercontent" + f".com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
+if not tools_list and os.path.isdir("tools/files"):
+    p_url = f"https:{s}{s}serafumsc.github.io{s}meta{s}tools{s}files{s}"
+    for fn in sorted(os.listdir("tools/files")):
+        tools_list.append({
+            "name": fn, "version": "latest",
+            "recommended": "toolscreen" in fn.lower(),
+            "description": fn, "filename": fn,
+            "url": p_url + urllib.parse.quote(fn)
+        })
 
-def get_verifier(t):
+if tools_list:
+    t_sha = write_json("tools/index.json", {"formatVersion": 1, "tools": tools_list})
+    added_packages.append({"name": "Tools", "uid": "tools", "sha256": t_sha})
+    r_idx = json.load(open("index.json", "r", encoding="utf-8"))
+    pkgs = [p for p in r_idx.get("packages", []) if p["uid"] != "tools"]
+    pkgs.append({"name": "Tools", "uid": "tools", "sha256": t_sha})
+    r_idx["packages"] = pkgs
+    write_json("index.json", r_idx)
+
+d_path = "worlds/discord.json"
+d_data = json.load(open(d_path, "r", encoding="utf-8"))
+srv = "Minecraft Parkour Central"
+b_raw = "https:" + s + s + "raw." + "githubusercontent" + f".com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
+
+def verif(t):
     low = t.lower()
-    if "pandora" in low:
-        return "mundell1"
-    if "unnerfed" in low and "gcxv" in low:
-        return "Hulk1050"
-    if "gallopcraft" in low or "evil" in low:
-        return "Tyresekyle"
-    if "arcade" in low:
-        return "natepk"
-    if "bonus 11" in low:
-        return "Tyresekyle & greypk"
+    if "pandora" in low: return "mundell1"
+    if "unnerfed" in low and "gcxv" in low: return "Hulk1050"
+    if "gallopcraft" in low or "evil" in low: return "Tyresekyle"
+    if "arcade" in low: return "natepk"
+    if "bonus 11" in low: return "Tyresekyle & greypk"
     return "LinkCraft Staff"
 
 for w in d_data.get("worlds", []):
-    if w.get("category") in ("RankUP", "Linkcraft", "Minecraft Parkour Central") or w.get("author") == "Fuzzbearplush":
-        title = w.get("title", "")
-        clean_u = base_raw + urllib.parse.quote(title + ".zip")
-        w["category"] = discord_server
-        w["author"] = "Fuzzbearplush"
-        w["verified_by"] = get_verifier(title)
-        w["tags"] = ["Parkour", "RankUP", "Linkcraft"]
-        w["description"] = f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({title})."
-        w["url"] = clean_u
-        w["versions"] = [{"label": "1.8.9", "url": clean_u}]
+    if w.get("category") in ("RankUP", "Linkcraft", srv) or w.get("author") == "Fuzzbearplush":
+        ttl = w.get("title", "")
+        cu = b_raw + urllib.parse.quote(ttl + ".zip")
+        w.update({
+            "category": srv, "author": "Fuzzbearplush", "verified_by": verif(ttl),
+            "tags": ["Parkour", "RankUP", "Linkcraft"],
+            "description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({ttl}).",
+            "url": cu, "versions": [{"label": "1.8.9", "url": cu}]
+        })
 
-existing_urls = {w.get("url", "") for w in d_data.get("worlds", [])}
-
-for fname in sorted(os.listdir("worlds/files")):
-    if not fname.endswith(".zip") or fname.startswith("discord_"):
-        continue
-    url = base_raw + urllib.parse.quote(fname)
-    if url in existing_urls:
-        continue
-    title = fname[:-4]
+ex_urls = {w.get("url", "") for w in d_data.get("worlds", [])}
+for fn in sorted(os.listdir("worlds/files")):
+    if not fn.endswith(".zip") or fn.startswith("discord_"): continue
+    u = b_raw + urllib.parse.quote(fn)
+    if u in ex_urls: continue
+    ttl = fn[:-4]
     d_data["worlds"].append({
-        "title": title,
-        "author": "Fuzzbearplush",
-        "verified_by": get_verifier(title),
-        "mc_version": "1.8.9",
-        "category": discord_server,
-        "tags": ["Parkour", "RankUP", "Linkcraft"],
-        "description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({title}).",
-        "url": url,
-        "versions": [{"label": "1.8.9", "url": url}]
+        "title": ttl, "author": "Fuzzbearplush", "verified_by": verif(ttl),
+        "mc_version": "1.8.9", "category": srv, "tags": ["Parkour", "RankUP", "Linkcraft"],
+        "description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({ttl}).",
+        "url": u, "versions": [{"label": "1.8.9", "url": u}]
     })
 
-write_json(discord_path, d_data)
+write_json(d_path, d_data)
 print("All done cleanly!")
+
 
