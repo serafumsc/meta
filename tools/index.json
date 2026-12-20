@@ -9,7 +9,7 @@
       "recommended": true,
       "description": "Screen mirroring & EyeZoom for modern Minecraft (Java 17/21)",
       "filename": "Toolscreen-1.5.2.jar",
-      "url": "https://github.com/jojoe77777/Toolscreen/releases/download/v1.5.2/Toolscreen.jar"
+      "url": "https://github.com/jojoe77777/Toolscreen/releases/download/v1.5.2/Toolscreen.jar-1.5.2.jar"
     },
     {
       "name": "Ninjabrain Bot (1.16 - 1.21+ / Java 17+)",
@@ -19,7 +19,7 @@
       "recommended": true,
       "description": "Stronghold calculator with auto-sensitivity (Java 17/21)",
       "filename": "Ninjabrain-Bot-1.5.2.jar",
-      "url": "https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/download/v1.5.2/Ninjabrain-Bot-1.5.2.jar"
+      "url": "https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/download/1.5.2/Ninjabrain-Bot-1.5.2.jar"
     },
     {
       "name": "Ninjabrain Bot Legacy (1.16 - 1.20 / Java 8+)",
@@ -29,7 +29,7 @@
       "recommended": false,
       "description": "Lightweight version compatible with Java 8 and older systems",
       "filename": "Ninjabrain-Bot-1.4.2.jar",
-      "url": "https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/download/v1.4.2/Ninjabrain-Bot-1.4.2.jar"
+      "url": "https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/download/1.4.2/Ninjabrain-Bot-1.4.2.jar"
     },
     {
       "name": "Jingle (1.16.1 - 1.21+ / Java 17+)",
@@ -59,8 +59,9 @@
       "recommended": true,
       "description": "Fixes skins, sounds & proxy for old Alpha/Beta versions (Java 8)",
       "filename": "RetroWrapper-1.6.10.jar",
-      "url": "https://github.com1. /NeRd24/RetroWrapper/releases/download/1.6.10/RetroWrapper-1.6.10.jar"
+      "url": "https://github.com/NeRd24/RetroWrapper/releases/download/1.6.10/RetroWrapper-1.6.10.jar"
     }
   ]
 }
+
 
