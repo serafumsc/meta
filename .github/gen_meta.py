@@ -127,8 +127,16 @@ base_raw = "https:" + s + s + "raw." + "githubusercontent" + f".com{s}serafumsc{
 def get_verifier(t):
     low = t.lower()
     if "pandora" in low:
-        return "EntityWolf & _XM_"
-    return "Linkcraft"
+        return "mundell1"
+    if "unnerfed" in low and "gcxv" in low:
+        return "Hulk1050"
+    if "gallopcraft" in low or "evil" in low:
+        return "Tyresekyle"
+    if "arcade" in low:
+        return "natepk"
+    if "bonus 11" in low:
+        return "Tyresekyle & greypk"
+    return "LinkCraft Staff"
 
 for w in d_data.get("worlds", []):
     if w.get("category") in ("RankUP", "Linkcraft", "Minecraft Parkour Central") or w.get("author") == "Fuzzbearplush":
@@ -165,12 +173,4 @@ for fname in sorted(os.listdir("worlds/files")):
 
 write_json(discord_path, d_data)
 print("All done cleanly!")
-
-
-
-
-
-
-
-
 
