@@ -117,6 +117,35 @@ root_idx = json.load(open("index.json", "r", encoding="utf-8"))
 pkgs = [p for p in root_idx.get("packages", list()) if p["uid"] != "tools"]
 pkgs.append({"name": "Tools", "uid": "tools", "sha256": tools_sha})
 root_idx["packages"] = pkgs
-open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8")),
+discord_path = "worlds/discord.json"
+d_data = json.load(open(discord_path, "r", encoding="utf-8"))
+existing_urls = {w.get("url", "") for w in d_data.get("worlds", [])}
+
+s = chr(47)
+base_raw = f"https:{s}{s}https://githubusercontent.com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
+for fname in sorted(os.listdir("worlds/files")):
+    if not fname.endswith(".zip") or fname.startswith("discord_"):
+        continue
+    url = base_raw + urllib.parse.quote(fname)
+    if url in existing_urls:
+        continue
+    title = fname[:-4]
+    d_data["worlds"].append({
+        "title": title,
+        "author": "Fuzzbearplush",
+        "verified_by": "Linkcraft",
+        "mc_version": "1.8.9",
+        "category": "RankUP",
+        "tags": ["Parkour", "RankUP", "Linkcraft"],
+        "description": f"Linkcraft parkour map rebuilt by @Fuzzbearplush ({title}).",
+        "url": url,
+        "versions": [{"label": "1.8.9", "url": url}]
+    })
+
+write_json(discord_path, d_data)
 print("All done cleanly!")
+
+
+
 
