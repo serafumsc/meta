@@ -120,10 +120,30 @@ root_idx["packages"] = pkgs
 open("index.json", "wb").write((json.dumps(root_idx, ensure_ascii=False, indent=2) + "\n").encode("utf-8")),
 discord_path = "worlds/discord.json"
 d_data = json.load(open(discord_path, "r", encoding="utf-8"))
+discord_server = "Minecraft Parkour Central"
+s = chr(47)
+base_raw = "https:" + s + s + "raw." + "githubusercontent" + f".com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
+
+def get_verifier(t):
+    low = t.lower()
+    if "pandora" in low:
+        return "EntityWolf & _XM_"
+    return "Linkcraft"
+
+for w in d_data.get("worlds", []):
+    if w.get("category") in ("RankUP", "Linkcraft", "Minecraft Parkour Central") or w.get("author") == "Fuzzbearplush":
+        title = w.get("title", "")
+        clean_u = base_raw + urllib.parse.quote(title + ".zip")
+        w["category"] = discord_server
+        w["author"] = "Fuzzbearplush"
+        w["verified_by"] = get_verifier(title)
+        w["tags"] = ["Parkour", "RankUP", "Linkcraft"]
+        w["description"] = f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({title})."
+        w["url"] = clean_u
+        w["versions"] = [{"label": "1.8.9", "url": clean_u}]
+
 existing_urls = {w.get("url", "") for w in d_data.get("worlds", [])}
 
-s = chr(47)
-base_raw = f"https:{s}{s}https://githubusercontent.com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
 for fname in sorted(os.listdir("worlds/files")):
     if not fname.endswith(".zip") or fname.startswith("discord_"):
         continue
@@ -134,17 +154,22 @@ for fname in sorted(os.listdir("worlds/files")):
     d_data["worlds"].append({
         "title": title,
         "author": "Fuzzbearplush",
-        "verified_by": "Linkcraft",
+        "verified_by": get_verifier(title),
         "mc_version": "1.8.9",
-        "category": "RankUP",
+        "category": discord_server,
         "tags": ["Parkour", "RankUP", "Linkcraft"],
-        "description": f"Linkcraft parkour map rebuilt by @Fuzzbearplush ({title}).",
+        "description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({title}).",
         "url": url,
         "versions": [{"label": "1.8.9", "url": url}]
     })
 
 write_json(discord_path, d_data)
 print("All done cleanly!")
+
+
+
+
+
 
 
 
