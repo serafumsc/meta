@@ -1,10 +1,10 @@
 import hashlib, json, os, urllib.parse, urllib.request
-    def write_json(path, obj):
-    if os.path.dirname(path):
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-    raw = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
-    open(path, "wb").write(raw)
-    return hashlib.sha256(raw).hexdigest()
+def write_json(path, obj):
+if os.path.dirname(path):
+os.makedirs(os.path.dirname(path), exist_ok=True)
+raw = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+open(path, "wb").write(raw)
+return hashlib.sha256(raw).hexdigest()
 def get_rel(repo, ext, tag=None):
     s = chr(47)
     u = "https:" + s + s + "api." + "github.com" + f"{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
