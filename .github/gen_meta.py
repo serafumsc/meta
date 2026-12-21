@@ -1,58 +1,50 @@
 import hashlib, json, os, urllib.parse, urllib.request
 
-def sha256_bytes(b):
-    return hashlib.sha256(b).hexdigest()
-
 def write_json(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     raw = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     open(path, "wb").write(raw)
-    return sha256_bytes(raw)
-
-def get_latest_asset(owner_repo, ext, tag=None):
+    return hashlib.sha256(raw).hexdigest()
+def get_rel(repo, ext, tag=None):
     s = chr(47)
-    api = f"https:{s}{s}https://github.com{s}repos{s}{owner_repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
-    headers = {"User-Agent": "Mozilla/5.0"}
-    tok = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
-    if tok:
-        headers["Authorization"] = f"Bearer {tok}"
-    req = urllib.request.Request(api, headers=headers)
-    rel = json.loads(urllib.request.urlopen(req, timeout=20).read().decode("utf-8"))
+   u = "https:" + s + s + "api." + "github.com" + f"{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
+    h = {"User-Agent": "Mozilla/5.0"}
+    t = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if t:
+        h["Authorization"] = f"Bearer {t}"
+    rel = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=20).read().decode("utf-8"))
     for a in rel.get("assets", []):
         n = a["name"].lower()
-        if n.endswith(ext) and "source" not in n and "linux" not in n and "mac" not in n:
+        if n.endswith(ext) and "linux" not in n and "mac" not in n and "source" not in n:
             return rel.get("tag_name", "latest"), a["name"], a["browser_download_url"]
     return None, None, None
-
 specs = [
-    ("Tool Screen (1.20 - 1.21+ / Java 21)", "jojoe77777/Toolscreen", ".jar", None, 17, ["1.20", "1.21"], True, "Screen mirroring & EyeZoom for modern Minecraft (Java 17/21)"),
-    ("Ninjabrain Bot (1.16 - 1.21+ / Java 17+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Stronghold calculator with auto-sensitivity (Java 17/21)"),
-    ("Ninjabrain Bot Legacy (1.16 - 1.20 / Java 8+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", "1.4.2", 8, ["1.16", "1.17", "1.18", "1.19", "1.20"], False, "Lightweight version compatible with Java 8"),
-    ("Jingle (1.16.1 - 1.21+ / Java 17+)", "DuncanRuns/Jingle", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], False, "Speedrun macros & window resizer (Java 17/21)"),
-    ("NBTExplorer (All Versions / Windows)", "jaquadro/NBTExplorer", ".zip", None, 0, [], False, "NBT tag & level.dat editor for any Minecraft version"),
-    ("RetroWrapper (Alpha / Beta 1.7.3 / Java 8)", "NeRd24/RetroWrapper", ".jar", None, 8, ["a1.", "b1.", "c0.", "inf-", "in-"], True, "Fixes skins & sounds for old Alpha/Beta versions (Java 8)")
+    ("Tool Screen (1.20-1.21+ / Java 17+)", "jojoe77777/Toolscreen", ".jar", None, 17, ["1.20", "1.21"], True, "EyeZoom & screen mirror"),
+    ("Ninjabrain Bot (1.16-1.21+ / Java 17+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Stronghold calculator"),
+    ("Ninjabrain Bot Legacy (Java 8+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", "1.4.2", 8, ["1.16", "1.17", "1.18", "1.19", "1.20"], False, "Stronghold calc for Java 8"),
+    ("Jingle (1.16-1.21+ / Java 17+)", "DuncanRuns/Jingle", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], False, "Speedrun macros & resizer"),
+    ("MCEdit Unified (1.0 - 1.12.2)", "Podshot/MCEdit-Unified", ".zip", None, 0, ["1.0", "1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8", "1.9", "1.10", "1.11", "1.12"], True, "Classic world editor"),
+    ("MCEdit 2 (1.8 - 1.11)", "mcedit/mcedit2", ".zip", None, 0, ["1.8", "1.9", "1.10", "1.11"], False, "MCEdit 2 beta"),
+    ("Amulet Editor (1.12 - 1.21+)", "Amulet-Team/Amulet-Map-Editor", ".zip", None, 0, ["1.12", "1.13", "1.14", "1.15", "1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Modern world editor"),
+    ("NBTExplorer (All Versions)", "jaquadro/NBTExplorer", ".zip", None, 0, [], False, "NBT & level.dat editor"),
+    ("RetroWrapper (Alpha / Beta / Java 8)", "NeRd24/RetroWrapper", ".jar", None, 8, ["a1.", "b1.", "c0.", "inf-", "in-"], True, "Alpha/Beta sound & skin fix")
 ]
-
 tools_list = []
-for label, repo, ext, tag, mjava, mc_vers, rec, desc in specs:
+for lbl, repo, ext, tag, mj, mcv, rec, dsc in specs:
     try:
-        ver, fname, dl_url = get_latest_asset(repo, ext, tag)
-        if dl_url:
-            tools_list.append({
-                "name": label, "version": ver, "minJava": mjava,
-                "mcVersions": mc_vers, "recommended": rec,
-                "description": desc, "filename": fname, "url": dl_url
-            })
+        v, fn, dl = get_rel(repo, ext, tag)
+        if dl:
+            tools_list.append({"name": lbl, "version": v, "minJava": mj, "mcVersions": mcv, "recommended": rec, "description": dsc, "filename": fn, "url": dl})
     except Exception as e:
-        print("Skip:", label, e)
+        print("Skip:", lbl, e)
 
 if tools_list:
     t_sha = write_json("tools/index.json", {"formatVersion": 1, "tools": tools_list})
-    r_idx = json.load(open("index.json", "r", encoding="utf-8"))
-    pkgs = [p for p in r_idx.get("packages", []) if p["uid"] != "tools"]
+    idx = json.load(open("index.json", "r", encoding="utf-8"))
+    pkgs = [p for p in idx.get("packages", []) if p["uid"] != "tools"]
     pkgs.append({"name": "Tools", "uid": "tools", "sha256": t_sha})
-    r_idx["packages"] = pkgs
-    write_json("index.json", r_idx)
+    idx["packages"] = pkgs
+    write_json("index.json", idx)
 s = chr(47)
 d_path = "worlds/discord.json"
 d_data = json.load(open(d_path, "r", encoding="utf-8"))
@@ -95,5 +87,9 @@ if os.path.isdir("worlds/files"):
 
 write_json(d_path, d_data)
 print("All done cleanly!")
+
+
+
+
 
 
