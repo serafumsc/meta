@@ -104,6 +104,27 @@
       "url": "https://github.com/mcedit/mcedit2/releases/download/2.0.0-beta14/mcedit2-win32-2.0.0-beta14.exe"
     },
     {
+      "name": "Amulet Editor (1.12 - 1.21+)",
+      "version": "0.10.44",
+      "minJava": 0,
+      "mcVersions": [
+        "1.12",
+        "1.13",
+        "1.14",
+        "1.15",
+        "1.16",
+        "1.17",
+        "1.18",
+        "1.19",
+        "1.20",
+        "1.21"
+      ],
+      "recommended": true,
+      "description": "Modern world editor",
+      "filename": "Amulet-v0.10.44-Windows-x64.zip",
+      "url": "https://github.com/Amulet-Team/Amulet-Map-Editor/releases/download/0.10.44/Amulet-v0.10.44-Windows-x64.zip"
+    },
+    {
       "name": "NBTExplorer (All Versions)",
       "version": "v2.8.0-win",
       "minJava": 0,
@@ -112,6 +133,22 @@
       "description": "NBT & level.dat editor",
       "filename": "NBTExplorer-2.8.0.zip",
       "url": "https://github.com/jaquadro/NBTExplorer/releases/download/v2.8.0-win/NBTExplorer-2.8.0.zip"
+    },
+    {
+      "name": "RetroWrapper (Alpha / Beta / Java 8)",
+      "version": "v1.7.8+neRd",
+      "minJava": 8,
+      "mcVersions": [
+        "a1.",
+        "b1.",
+        "c0.",
+        "inf-",
+        "in-"
+      ],
+      "recommended": true,
+      "description": "Alpha/Beta sound & skin fix",
+      "filename": "RetroWrapper-1.7.8-debug.jar",
+      "url": "https://github.com/NeRdTheNed/RetroWrapper/releases/download/v1.7.8%2BneRd/RetroWrapper-1.7.8-debug.jar"
     }
   ]
 }
