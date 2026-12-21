@@ -23,11 +23,11 @@ specs = [
     ("Ninjabrain Bot (1.16-1.21+ / Java 17+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Stronghold calculator"),
     ("Ninjabrain Bot Legacy (Java 8+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", "1.4.2", 8, ["1.16", "1.17", "1.18", "1.19", "1.20"], False, "Stronghold calc for Java 8"),
     ("Jingle (1.16-1.21+ / Java 17+)", "DuncanRuns/Jingle", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], False, "Speedrun macros & resizer"),
-    ("MCEdit Unified (1.0 - 1.12.2)", "Podshot/MCEdit-Unified", ".zip", None, 0, ["1.0", "1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8", "1.9", "1.10", "1.11", "1.12"], True, "Classic world editor"),
-    ("MCEdit 2 (1.8 - 1.11)", "mcedit/mcedit2", ".zip", "2.0.0-beta14", 0, ["1.8", "1.9", "1.10", "1.11"], False, "MCEdit 2 beta"),
-    ("Amulet Editor (1.12 - 1.21+)", "Amulet-Team/Amulet-Map-Editor", ".zip", None, 0, ["1.12", "1.13", "1.14", "1.15", "1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Modern world editor"),
+    ("MCEdit Unified (1.0 - 1.12.2)", "Podshot/MCEdit-Unified", ".zip", None, 0, ["1.0.", "1.1.", "1.2.", "1.3.", "1.4.", "1.5.", "1.6.", "1.7.", "1.8.", "1.9.", "1.10.", "1.11.", "1.12."], True, "Classic world editor"),
+    ("MCEdit 2 (1.8 - 1.11)", "mcedit/mcedit2", ".exe", "2.0.0-beta14", 0, ["1.8", "1.9", "1.10", "1.11"], False, "MCEdit 2 beta"),
+    ("Amulet Editor (1.12 - 1.21+)", "Amulet-Team/Amulet-Map-Editor", ".exe", None, 0, ["1.12", "1.13", "1.14", "1.15", "1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Modern world editor"),
     ("NBTExplorer (All Versions)", "jaquadro/NBTExplorer", ".zip", None, 0, [], False, "NBT & level.dat editor"),
-    ("RetroWrapper (Alpha / Beta / Java 8)", "NeRd24/RetroWrapper", ".jar", "1.6.10", 8, ["a1.", "b1.", "c0.", "inf-", "in-"], True, "Alpha/Beta sound & skin fix")
+    ("RetroWrapper (Alpha / Beta / Java 8)", "NeRd24/RetroWrapper", ".jar", "v1.6.10", 8, ["a1.", "b1.", "c0.", "inf-", "in-"], True, "Alpha/Beta sound & skin fix")
 ]
 tools_list = []
 for lbl, repo, ext, tag, mj, mcv, rec, dsc in specs:
