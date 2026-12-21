@@ -7,7 +7,7 @@ def write_json(path, obj):
     return hashlib.sha256(raw).hexdigest()
 def get_rel(repo, ext, tag=None):
     s = chr(47)
-   u = "https:" + s + s + "api." + "github.com" + f"{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
+    u = "https:" + s + s + "api." + "github.com" + f"{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
     h = {"User-Agent": "Mozilla/5.0"}
     t = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if t:
