@@ -2,65 +2,101 @@
   "formatVersion": 1,
   "tools": [
     {
-      "name": "Tool Screen (1.20 - 1.21+ / Java 21)",
-      "version": "1.5.2",
+      "name": "Tool Screen (1.20-1.21+ / Java 17+)",
+      "version": "v1.5.2",
       "minJava": 17,
-      "mcVersions": ["1.20", "1.21"],
+      "mcVersions": [
+        "1.20",
+        "1.21"
+      ],
       "recommended": true,
-      "description": "Screen mirroring & EyeZoom for modern Minecraft (Java 17/21)",
-      "filename": "Toolscreen-1.5.2.jar",
-      "url": "https://github.com"
+      "description": "EyeZoom & screen mirror",
+      "filename": "Toolscreen-1.5.2-double-click-me.jar",
+      "url": "https://github.com/jojoe77777/Toolscreen/releases/download/v1.5.2/Toolscreen-1.5.2-double-click-me.jar"
     },
     {
-      "name": "Ninjabrain Bot (1.16 - 1.21+ / Java 17+)",
+      "name": "Ninjabrain Bot (1.16-1.21+ / Java 17+)",
       "version": "1.5.2",
       "minJava": 17,
-      "mcVersions": ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"],
+      "mcVersions": [
+        "1.16",
+        "1.17",
+        "1.18",
+        "1.19",
+        "1.20",
+        "1.21"
+      ],
       "recommended": true,
-      "description": "Stronghold calculator with auto-sensitivity (Java 17/21)",
+      "description": "Stronghold calculator",
       "filename": "Ninjabrain-Bot-1.5.2.jar",
-      "url": "https://github.com"
+      "url": "https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/download/1.5.2/Ninjabrain-Bot-1.5.2.jar"
     },
     {
-      "name": "Ninjabrain Bot Legacy (1.16 - 1.20 / Java 8+)",
+      "name": "Ninjabrain Bot Legacy (Java 8+)",
       "version": "1.4.2",
       "minJava": 8,
-      "mcVersions": ["1.16", "1.17", "1.18", "1.19", "1.20"],
+      "mcVersions": [
+        "1.16",
+        "1.17",
+        "1.18",
+        "1.19",
+        "1.20"
+      ],
       "recommended": false,
-      "description": "Lightweight version compatible with Java 8",
+      "description": "Stronghold calc for Java 8",
       "filename": "Ninjabrain-Bot-1.4.2.jar",
-      "url": "https://github.com"
+      "url": "https://github.com/Ninjabrain1/Ninjabrain-Bot/releases/download/1.4.2/Ninjabrain-Bot-1.4.2.jar"
     },
     {
-      "name": "Jingle (1.16.1 - 1.21+ / Java 17+)",
-      "version": "2.0.0+pre7",
+      "name": "Jingle (1.16-1.21+ / Java 17+)",
+      "version": "v2.0.0+pre6",
       "minJava": 17,
-      "mcVersions": ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"],
+      "mcVersions": [
+        "1.16",
+        "1.17",
+        "1.18",
+        "1.19",
+        "1.20",
+        "1.21"
+      ],
       "recommended": false,
-      "description": "Speedrun macros & window resizer (Java 17/21)",
-      "filename": "Jingle-2.0.0+pre7.jar",
-      "url": "https://github.com"
+      "description": "Speedrun macros & resizer",
+      "filename": "Jingle-2.0.0+pre6.jar",
+      "url": "https://github.com/DuncanRuns/Jingle/releases/download/v2.0.0%2Bpre6/Jingle-2.0.0%2Bpre6.jar"
     },
     {
-      "name": "NBTExplorer (All Versions / Windows)",
-      "version": "2.8.0",
+      "name": "MCEdit Unified (1.0 - 1.12.2)",
+      "version": "1.5.6.0",
+      "minJava": 0,
+      "mcVersions": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "1.3",
+        "1.4",
+        "1.5",
+        "1.6",
+        "1.7",
+        "1.8",
+        "1.9",
+        "1.10",
+        "1.11",
+        "1.12"
+      ],
+      "recommended": true,
+      "description": "Classic world editor",
+      "filename": "MCEdit.v1.5.6.0.OSX.64bit.zip",
+      "url": "https://github.com/Podshot/MCEdit-Unified/releases/download/1.5.6.0/MCEdit.v1.5.6.0.OSX.64bit.zip"
+    },
+    {
+      "name": "NBTExplorer (All Versions)",
+      "version": "v2.8.0-win",
       "minJava": 0,
       "mcVersions": [],
       "recommended": false,
-      "description": "NBT tag & level.dat editor for any Minecraft version",
+      "description": "NBT & level.dat editor",
       "filename": "NBTExplorer-2.8.0.zip",
-      "url": "https://github.com"
-    },
-    {
-      "name": "RetroWrapper (Alpha / Beta 1.7.3 / Java 8)",
-      "version": "1.6.10",
-      "minJava": 8,
-      "mcVersions": ["a1.", "b1.", "c0.", "inf-", "in-"],
-      "recommended": true,
-      "description": "Fixes skins & sounds for old Alpha/Beta versions (Java 8)",
-      "filename": "RetroWrapper-1.6.10.jar",
-      "url": "https://github.com"
+      "url": "https://github.com/jaquadro/NBTExplorer/releases/download/v2.8.0-win/NBTExplorer-2.8.0.zip"
     }
   ]
 }
-
