@@ -1,0 +1,1207 @@
+{
+  "total": 296,
+  "categories": {
+    "Лаунчеры": [
+      {
+        "name": "BetterPrismLauncher (Serafumsc)",
+        "url": "https://github.com/serafumsc/Launcher"
+      },
+      {
+        "name": "ElyPrismLauncher",
+        "url": "https://github.com/ElyPrismLauncher/Launcher"
+      },
+      {
+        "name": "PineconeMC",
+        "url": "https://github.com/PineconeMC/Launcher"
+      },
+      {
+        "name": "Prism Launcher (Official)",
+        "url": "https://prismlauncher.org"
+      },
+      {
+        "name": "CrackedPrismLauncher (Diegiwg)",
+        "url": "https://github.com/Diegiwg/PrismLauncher-Cracked"
+      },
+      {
+        "name": "PrismLauncher-Offline (antunnitrix)",
+        "url": "https://github.com/antunnitrix/PrismLauncher"
+      },
+      {
+        "name": "PrismLauncher ARM64",
+        "url": "https://github.com/gavr123456789/PrismLauncher"
+      },
+      {
+        "name": "PolyMC (Original)",
+        "url": "https://polymc.org"
+      },
+      {
+        "name": "PollyMC (Offline / Ely.by)",
+        "url": "https://github.com/fn2006/PollyMC"
+      },
+      {
+        "name": "PolyMC-Cracked (NotImBallin)",
+        "url": "https://github.com/NotImBallin/PolyMC"
+      },
+      {
+        "name": "PolyMC Offline (xX-Millenium-Xx)",
+        "url": "https://github.com/xX-Millenium-Xx/PolyMC"
+      },
+      {
+        "name": "Fjord Launcher (Authlib-Injector)",
+        "url": "https://github.com/unmojang/FjordLauncher"
+      },
+      {
+        "name": "UltimMC (MultiMC Fork)",
+        "url": "https://github.com/UltimMC/Launcher"
+      },
+      {
+        "name": "ManyMC (ARM64)",
+        "url": "https://github.com/MinecraftMachina/ManyMC"
+      },
+      {
+        "name": "MultiMC",
+        "url": "https://multimc.org"
+      },
+      {
+        "name": "XMCL (X Minecraft Launcher)",
+        "url": "https://xmcl.app"
+      },
+      {
+        "name": "XMCL GitHub",
+        "url": "https://github.com/Voxelum/x-minecraft-launcher"
+      },
+      {
+        "name": "TLauncher (Official)",
+        "url": "https://tlauncher.org"
+      },
+      {
+        "name": "Legacy Launcher",
+        "url": "https://llaun.ch"
+      },
+      {
+        "name": "SKlauncher",
+        "url": "https://skmedix.pl"
+      },
+      {
+        "name": "KLauncher",
+        "url": "https://klauncher.gg"
+      },
+      {
+        "name": "Modrinth App",
+        "url": "https://modrinth.com/app"
+      },
+      {
+        "name": "CurseForge App",
+        "url": "https://curseforge.com/download/app"
+      },
+      {
+        "name": "ATLauncher",
+        "url": "https://atlauncher.com"
+      },
+      {
+        "name": "GDLauncher",
+        "url": "https://gdlauncher.com"
+      },
+      {
+        "name": "Technic Launcher",
+        "url": "https://technicpack.net"
+      },
+      {
+        "name": "FTB App",
+        "url": "https://feed-the-beast.com"
+      },
+      {
+        "name": "HMCL Launcher",
+        "url": "https://hmcl.huangyuhui.net"
+      },
+      {
+        "name": "PojavLauncher",
+        "url": "https://pojavlauncherteam.github.io"
+      },
+      {
+        "name": "BakaXL Launcher",
+        "url": "https://bakaxl.com"
+      },
+      {
+        "name": "Plain Craft Launcher 2 (PCL2)",
+        "url": "https://github.com/Hex-Dragon/PCL2"
+      },
+      {
+        "name": "Fold Craft Launcher (FCL)",
+        "url": "https://github.com/FCL-Team/FoldCraftLauncher"
+      },
+      {
+        "name": "Zalith Launcher",
+        "url": "https://github.com/ZalithLauncher/ZalithLauncher"
+      },
+      {
+        "name": "Lunar Client",
+        "url": "https://lunarclient.com"
+      },
+      {
+        "name": "Badlion Client",
+        "url": "https://badlion.net"
+      },
+      {
+        "name": "Feather Client",
+        "url": "https://feathermc.com"
+      },
+      {
+        "name": "LabyMod",
+        "url": "https://labymod.net"
+      },
+      {
+        "name": "Salwyrr Launcher",
+        "url": "https://salwyrr.com"
+      },
+      {
+        "name": "Cosmic Client",
+        "url": "https://cosmicclient.com"
+      }
+    ],
+    "Вики": [
+      {
+        "name": "Minecraft Wiki (EN)",
+        "url": "https://minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki (RU)",
+        "url": "https://ru.minecraft.wiki"
+      },
+      {
+        "name": "MCC Island Wiki",
+        "url": "https://mccisland.wiki"
+      },
+      {
+        "name": "MC Championship (MCC) Wiki",
+        "url": "https://fandom.com"
+      },
+      {
+        "name": "Hypixel Wiki",
+        "url": "https://wiki.hypixel.net"
+      },
+      {
+        "name": "Wynncraft Wiki",
+        "url": "https://wynncraft.wiki.gg"
+      },
+      {
+        "name": "Dream SMP Wiki",
+        "url": "https://fandom.com/wiki/Dream_SMP"
+      },
+      {
+        "name": "2b2t Wiki",
+        "url": "https://2b2t.miraheze.org"
+      },
+      {
+        "name": "Origin Realms Wiki",
+        "url": "https://originrealms.com"
+      },
+      {
+        "name": "CubeCraft Wiki",
+        "url": "https://wiki.cubecraft.net"
+      },
+      {
+        "name": "MineShield Wiki",
+        "url": "https://mineshield.wiki"
+      },
+      {
+        "name": "Technical Minecraft Wiki",
+        "url": "https://techmc.wiki"
+      },
+      {
+        "name": "Minecraft Commands Wiki",
+        "url": "https://minecraftcommands.github.io/wiki/"
+      },
+      {
+        "name": "MCPK Parkour Wiki",
+        "url": "https://mcpk.wiki"
+      },
+      {
+        "name": "DigMinecraft",
+        "url": "https://digminecraft.com"
+      },
+      {
+        "name": "Minecraft ID List",
+        "url": "https://grahamedgecombe.com"
+      },
+      {
+        "name": "Ninjabrain Bot Wiki",
+        "url": "https://github.com/Ninjabrain1/Ninjabrain-Bot/wiki"
+      }
+    ],
+    "Тир-листы": [
+      {
+        "name": "SubTiers (Main Hub)",
+        "url": "https://subtiers.net"
+      },
+      {
+        "name": "SubTiers: Mace",
+        "url": "https://subtiers.net/rankings/mace"
+      },
+      {
+        "name": "SubTiers: Minecart",
+        "url": "https://subtiers.net/rankings/minecart"
+      },
+      {
+        "name": "SubTiers: Creeper",
+        "url": "https://subtiers.net/rankings/creeper"
+      },
+      {
+        "name": "SubTiers: Diamond SMP",
+        "url": "https://subtiers.net/rankings/diasmp"
+      },
+      {
+        "name": "SubTiers: Elytra",
+        "url": "https://subtiers.net/rankings/elytra"
+      },
+      {
+        "name": "SubTiers: Bow",
+        "url": "https://subtiers.net/rankings/bow"
+      },
+      {
+        "name": "SubTiers: Trident",
+        "url": "https://subtiers.net/rankings/trident"
+      },
+      {
+        "name": "SubTiers: Manhunt",
+        "url": "https://subtiers.net/rankings/manhunt"
+      },
+      {
+        "name": "SubTiers: Debuff",
+        "url": "https://subtiers.net/rankings/debuff"
+      },
+      {
+        "name": "SubTiers: Speed",
+        "url": "https://subtiers.net/rankings/speed"
+      },
+      {
+        "name": "SubTiers: Shieldless UHC",
+        "url": "https://subtiers.net/rankings/shieldless_uhc"
+      },
+      {
+        "name": "MCTiers (Main Hub)",
+        "url": "https://mctiers.com"
+      },
+      {
+        "name": "MCTiers: Vanilla / Crystal",
+        "url": "https://mctiers.com/rankings/vanilla"
+      },
+      {
+        "name": "MCTiers: Sword",
+        "url": "https://mctiers.com/rankings/sword"
+      },
+      {
+        "name": "MCTiers: UHC",
+        "url": "https://mctiers.com/rankings/uhc"
+      },
+      {
+        "name": "MCTiers: Pot",
+        "url": "https://mctiers.com/rankings/pot"
+      },
+      {
+        "name": "MCTiers: NethPot",
+        "url": "https://mctiers.com/rankings/nethpot"
+      },
+      {
+        "name": "MCTiers: SMP",
+        "url": "https://mctiers.com/rankings/smp"
+      },
+      {
+        "name": "MCTiers: Axe",
+        "url": "https://mctiers.com/rankings/axe"
+      },
+      {
+        "name": "MCTiers: Mace",
+        "url": "https://mctiers.com/rankings/mace"
+      },
+      {
+        "name": "AlterTiers",
+        "url": "https://altertiers.com"
+      },
+      {
+        "name": "ATiers",
+        "url": "https://atiers.net"
+      },
+      {
+        "name": "PVPTiers",
+        "url": "https://pvptiers.com"
+      },
+      {
+        "name": "OGTiers",
+        "url": "https://ogtiers.com"
+      },
+      {
+        "name": "ClubTiers",
+        "url": "https://clubtiers.com"
+      },
+      {
+        "name": "CISTiers (CIS PvP)",
+        "url": "https://cistiers.com"
+      }
+    ],
+    "Сервера": [
+      {
+        "name": "Hypixel",
+        "url": "https://hypixel.net"
+      },
+      {
+        "name": "MCC Island",
+        "url": "https://mccisland.net"
+      },
+      {
+        "name": "CubeCraft Games",
+        "url": "https://cubecraft.net"
+      },
+      {
+        "name": "Mineplex",
+        "url": "https://mineplex.com"
+      },
+      {
+        "name": "The Hive",
+        "url": "https://playhive.com"
+      },
+      {
+        "name": "GommeHD",
+        "url": "https://gommehd.net"
+      },
+      {
+        "name": "Wynncraft",
+        "url": "https://wynncraft.com"
+      },
+      {
+        "name": "2b2t (Anarchy)",
+        "url": "https://2b2t.org"
+      },
+      {
+        "name": "9b9t (Anarchy)",
+        "url": "https://9b9t.com"
+      },
+      {
+        "name": "Constantiam (Anarchy)",
+        "url": "https://constantiam.net"
+      },
+      {
+        "name": "Minemen Club (PvP)",
+        "url": "https://minemen.club"
+      },
+      {
+        "name": "PvP Legacy (1.9+ Practice)",
+        "url": "https://pvplegacy.net"
+      },
+      {
+        "name": "Lunar Network (PvP)",
+        "url": "https://lunar.gg"
+      },
+      {
+        "name": "Hoplite (Battle Royale)",
+        "url": "https://hoplite.gg"
+      },
+      {
+        "name": "TubNet",
+        "url": "https://tubnet.gg"
+      },
+      {
+        "name": "Complex Gaming",
+        "url": "https://mc-complex.com"
+      },
+      {
+        "name": "Purple Prison",
+        "url": "https://purpleprison.net"
+      },
+      {
+        "name": "Manacube",
+        "url": "https://manacube.com"
+      },
+      {
+        "name": "DonutSMP",
+        "url": "https://donutsmp.net"
+      },
+      {
+        "name": "MCSR Ranked",
+        "url": "https://mcsrranked.com"
+      },
+      {
+        "name": "VimeWorld (RU)",
+        "url": "https://vimeworld.com"
+      },
+      {
+        "name": "Cristalix (RU)",
+        "url": "https://cristalix.gg"
+      },
+      {
+        "name": "SwagTime (RU)",
+        "url": "https://swagtime.su"
+      },
+      {
+        "name": "FunTime (RU)",
+        "url": "https://funtime.su"
+      },
+      {
+        "name": "ReallyWorld (RU)",
+        "url": "https://reallyworld.ru"
+      },
+      {
+        "name": "HolyWorld (RU)",
+        "url": "https://holyworld.ru"
+      },
+      {
+        "name": "SpookyTime (RU)",
+        "url": "https://spookytime.net"
+      },
+      {
+        "name": "AresMine (RU)",
+        "url": "https://aresmine.ru"
+      },
+      {
+        "name": "MusteryWorld (RU)",
+        "url": "https://musteryworld.ru"
+      },
+      {
+        "name": "SunRise (RU)",
+        "url": "https://sunrise.ms"
+      },
+      {
+        "name": "MST Network (RU)",
+        "url": "https://mstnw.net"
+      },
+      {
+        "name": "JetMine (RU)",
+        "url": "https://jetmine.ru"
+      },
+      {
+        "name": "LonyGrief (RU)",
+        "url": "https://lonygrief.ru"
+      },
+      {
+        "name": "NexusGrief (RU)",
+        "url": "https://nexusgrief.ru"
+      },
+      {
+        "name": "DexLand (RU)",
+        "url": "https://dexland.org"
+      },
+      {
+        "name": "TeslaCraft (RU)",
+        "url": "https://teslacraft.org"
+      },
+      {
+        "name": "McSkill (RU)",
+        "url": "https://mcskill.net"
+      },
+      {
+        "name": "Excalibur-Craft (RU)",
+        "url": "https://excalibur-craft.ru"
+      },
+      {
+        "name": "SimpleMinecraft (RU)",
+        "url": "https://simpleminecraft.ru"
+      },
+      {
+        "name": "StreamCraft (RU)",
+        "url": "https://streamcraft.net"
+      },
+      {
+        "name": "RedServer (RU)",
+        "url": "https://redserver.su"
+      },
+      {
+        "name": "Kaboom 2.0 (RU)",
+        "url": "https://kaboom2.ru"
+      },
+      {
+        "name": "GrandMine (RU)",
+        "url": "https://grandmine.ru"
+      },
+      {
+        "name": "Borealis (RU)",
+        "url": "https://borealis.su"
+      },
+      {
+        "name": "ShadowCraft (RU)",
+        "url": "https://shadowcraft.ru"
+      },
+      {
+        "name": "GravityCraft (RU)",
+        "url": "https://gravitycraft.net"
+      },
+      {
+        "name": "CubixWorld (RU)",
+        "url": "https://cubixworld.net"
+      },
+      {
+        "name": "LemonCraft (RU)",
+        "url": "https://lemoncraft.ru"
+      },
+      {
+        "name": "SideMC (RU)",
+        "url": "https://sidemc.net"
+      },
+      {
+        "name": "PentaCraft (RU)",
+        "url": "https://pentacraft.ru"
+      },
+      {
+        "name": "Hilarious (RU)",
+        "url": "https://hil.su"
+      },
+      {
+        "name": "Gamai (RU)",
+        "url": "https://gamai.ru"
+      },
+      {
+        "name": "GreenCubes (RU)",
+        "url": "https://greencubes.org"
+      },
+      {
+        "name": "Ensemplix (RU)",
+        "url": "https://ensemplix.ru"
+      },
+      {
+        "name": "Pepeland (RU SMP)",
+        "url": "https://pepeland.net"
+      },
+      {
+        "name": "MineShield (RU SMP)",
+        "url": "https://mineshield.ru"
+      },
+      {
+        "name": "SubShield (RU SMP)",
+        "url": "https://subshield.ru"
+      },
+      {
+        "name": "PolitMine (RU)",
+        "url": "https://politmine.ru"
+      },
+      {
+        "name": "Millida (Мониторинг и голосование)",
+        "url": "https://millida.net"
+      },
+      {
+        "name": "HotMC (Мониторинг)",
+        "url": "https://hotmc.ru"
+      },
+      {
+        "name": "MonitoringMinecraft",
+        "url": "https://monitoringminecraft.ru"
+      },
+      {
+        "name": "MinecraftRating",
+        "url": "https://minecraftrating.ru"
+      },
+      {
+        "name": "TopCraft",
+        "url": "https://topcraft.ru"
+      },
+      {
+        "name": "MCTop",
+        "url": "https://mctop.su"
+      },
+      {
+        "name": "Minecraft-Monitor",
+        "url": "https://minecraft-monitor.ru"
+      },
+      {
+        "name": "TMonitoring",
+        "url": "https://tmonitoring.com"
+      },
+      {
+        "name": "McMonitoring",
+        "url": "https://mcmonitoring.info"
+      },
+      {
+        "name": "Minecraft-MP",
+        "url": "https://minecraft-mp.com"
+      },
+      {
+        "name": "MinecraftServers.org",
+        "url": "https://minecraftservers.org"
+      },
+      {
+        "name": "TopG Minecraft Servers",
+        "url": "https://topg.org/minecraft-servers"
+      },
+      {
+        "name": "PlanetMinecraft Servers",
+        "url": "https://planetminecraft.com/servers/"
+      },
+      {
+        "name": "ServerPact",
+        "url": "https://serverpact.com"
+      },
+      {
+        "name": "Minecraft-Server-List",
+        "url": "https://minecraft-server-list.com"
+      },
+      {
+        "name": "TopMinecraftServers",
+        "url": "https://topminecraftservers.org"
+      },
+      {
+        "name": "Minecraft.buzz",
+        "url": "https://minecraft.buzz"
+      },
+      {
+        "name": "FindMCServer (Official)",
+        "url": "https://findmcserver.com"
+      }
+    ],
+    "Калькуляторы": [
+      {
+        "name": "Mouse Sensitivity Converter (DPI / cm360)",
+        "url": "https://mouse-sensitivity.com"
+      },
+      {
+        "name": "Toolscreen (GitHub & Global Sens)",
+        "url": "https://github.com/jojoe77777/Toolscreen"
+      },
+      {
+        "name": "Jingle Macro (GitHub)",
+        "url": "https://github.com/DuncanRuns/Jingle"
+      },
+      {
+        "name": "MCRTracker (MCSR Ranked Stats)",
+        "url": "https://mcrtracker.com"
+      },
+      {
+        "name": "PaceMan.gg (Live Pace Tracker)",
+        "url": "https://paceman.gg"
+      },
+      {
+        "name": "MCSR Ranked Leaderboard",
+        "url": "https://mcsrranked.com/leaderboard"
+      },
+      {
+        "name": "Plancke.io (Hypixel Stats)",
+        "url": "https://plancke.io/hypixel/player/stats/"
+      },
+      {
+        "name": "SkyCrypt (Hypixel SkyBlock Stats)",
+        "url": "https://sky.shiiyu.moe"
+      },
+      {
+        "name": "25karma (Hypixel Stats)",
+        "url": "https://25karma.xyz"
+      },
+      {
+        "name": "Laby.net (Ники и плащи)",
+        "url": "https://laby.net"
+      },
+      {
+        "name": "Crafty.gg (Профили и серверы)",
+        "url": "https://crafty.gg"
+      },
+      {
+        "name": "Chunkbase (Seed Map & Slimes)",
+        "url": "https://chunkbase.com"
+      },
+      {
+        "name": "MCSeedMap",
+        "url": "https://mcseedmap.net"
+      },
+      {
+        "name": "Cubiomes Viewer (Поиск сидов)",
+        "url": "https://github.com/Cubitect/cubiomes-viewer"
+      },
+      {
+        "name": "Nether Portal Calculator (Координаты X/Z)",
+        "url": "https://maximumfx.nl/portal/en/"
+      },
+      {
+        "name": "Minecraft Circle Generator (Круги и овалы)",
+        "url": "https://donatstudios.com/PixelCircleGenerator"
+      },
+      {
+        "name": "Plotz Modeller (Сферы, торы, маяки 3D)",
+        "url": "https://plotz.co.uk"
+      },
+      {
+        "name": "Enchantment Order Tool (Без 'Слишком дорого!')",
+        "url": "https://iamcal.github.io/enchant-order/"
+      },
+      {
+        "name": "Minecraft XP & Levels Calculator",
+        "url": "https://minecraft.tools/en/xp.php"
+      },
+      {
+        "name": "MCStacker (Генератор команд)",
+        "url": "https://mcstacker.net"
+      },
+      {
+        "name": "GamerGeeks (Команды, зелья, фейерверки)",
+        "url": "https://gamergeeks.net"
+      },
+      {
+        "name": "Minecraft.tools (Команды, книги, баннеры, MOTD)",
+        "url": "https://minecraft.tools"
+      },
+      {
+        "name": "Misode (Генераторы датапаков и JSON)",
+        "url": "https://misode.github.io"
+      },
+      {
+        "name": "Command Science (Генератор команд)",
+        "url": "https://command.science"
+      },
+      {
+        "name": "DigMinecraft Command Generators",
+        "url": "https://digminecraft.com/generators/index.php"
+      },
+      {
+        "name": "Minecraft JSON Tellraw Generator",
+        "url": "https://minecraftjson.com"
+      },
+      {
+        "name": "Haselkern Armor Stand Poser",
+        "url": "https://haselkern.com/Minecraft-ArmorStand/"
+      },
+      {
+        "name": "SkinMC Banner & Totem Generators",
+        "url": "https://skinmc.net/banner"
+      },
+      {
+        "name": "MineSkin (Генератор голов)",
+        "url": "https://mineskin.org"
+      },
+      {
+        "name": "MapartCraft (Pixel Art Converter)",
+        "url": "https://rebane2001.com/mapartcraft/"
+      },
+      {
+        "name": "Minecraft Color & Gradient Text Generator",
+        "url": "https://birdflop.com"
+      },
+      {
+        "name": "Server.properties & Start.bat Generator",
+        "url": "https://flags.sh"
+      },
+      {
+        "name": "mclo.gs (Log Analyzer)",
+        "url": "https://mclo.gs"
+      },
+      {
+        "name": "Spark Profiler",
+        "url": "https://spark.lucko.me"
+      }
+    ],
+    "Скачивания": [
+      {
+        "name": "Lunar Client (Скачать)",
+        "url": "https://lunarclient.com/download"
+      },
+      {
+        "name": "TLauncher (Скачать)",
+        "url": "https://tlauncher.org/ru/"
+      },
+      {
+        "name": "Prism Launcher (Скачать)",
+        "url": "https://prismlauncher.org/download/"
+      },
+      {
+        "name": "Fabric Installer",
+        "url": "https://fabricmc.net/use/installer/"
+      },
+      {
+        "name": "Quilt Installer",
+        "url": "https://quiltmc.org/en/install/"
+      },
+      {
+        "name": "NeoForge Files",
+        "url": "https://neoforged.net"
+      },
+      {
+        "name": "Minecraft Forge Files",
+        "url": "https://files.minecraftforge.net"
+      },
+      {
+        "name": "OrnitheMC Installer",
+        "url": "https://ornithemc.net"
+      },
+      {
+        "name": "Legacy Fabric Installer",
+        "url": "https://legacyfabric.net/downloads.html"
+      },
+      {
+        "name": "Babric (Beta 1.7.3)",
+        "url": "https://babric.github.io"
+      },
+      {
+        "name": "CleanroomMC (1.12.2 Java 21+)",
+        "url": "https://cleanroommc.com"
+      },
+      {
+        "name": "PaperMC & Velocity Downloads",
+        "url": "https://papermc.io/downloads"
+      },
+      {
+        "name": "PurpurMC Downloads",
+        "url": "https://purpurmc.org/downloads"
+      },
+      {
+        "name": "BungeeCord (Jenkins)",
+        "url": "https://ci.md-5.net/job/BungeeCord/"
+      },
+      {
+        "name": "OptiFine Downloads",
+        "url": "https://optifine.net/downloads"
+      },
+      {
+        "name": "Amulet Map Editor (Скачать)",
+        "url": "https://amuletmc.com"
+      },
+      {
+        "name": "MCEdit Unified (Скачать)",
+        "url": "https://mcedit-unified.net"
+      },
+      {
+        "name": "Blockbench (Скачать)",
+        "url": "https://blockbench.net/downloads"
+      }
+    ],
+    "Официальные сайты майнкрафта": [
+      {
+        "name": "Minecraft.net (Главная)",
+        "url": "https://minecraft.net"
+      },
+      {
+        "name": "Minecraft Classic (Браузерная версия)",
+        "url": "https://classic.minecraft.net"
+      },
+      {
+        "name": "Minecraft Feedback (Идеи)",
+        "url": "https://feedback.minecraft.net"
+      },
+      {
+        "name": "Mojira Bug Tracker (Баг-трекер)",
+        "url": "https://bugs.mojang.com"
+      },
+      {
+        "name": "Crowdin Minecraft (Перевод игры)",
+        "url": "https://crowdin.com/project/minecraft"
+      },
+      {
+        "name": "Minecraft Help (Поддержка)",
+        "url": "https://help.minecraft.net"
+      },
+      {
+        "name": "Official Minecraft Shop (Мерч)",
+        "url": "https://shop.minecraft.net"
+      },
+      {
+        "name": "Speedrun.com (Minecraft Java)",
+        "url": "https://speedrun.com/mc"
+      },
+      {
+        "name": "Speedrun.com (Category Extensions)",
+        "url": "https://speedrun.com/mcce"
+      },
+      {
+        "name": "Draftout Official",
+        "url": "https://draftout.net"
+      },
+      {
+        "name": "Minecraft Speedrunning Docs",
+        "url": "https://minecraftspeedrunning.com"
+      },
+      {
+        "name": "Noxcrew Official",
+        "url": "https://noxcrew.com"
+      },
+      {
+        "name": "NerkinShop (Мерч Неркина)",
+        "url": "https://nerkinshop.ru"
+      }
+    ],
+    "Платформы для покупки": [
+      {
+        "name": "Minecraft.net (Официальная покупка)",
+        "url": "https://minecraft.net/store/minecraft-java-bedrock-edition-pc"
+      },
+      {
+        "name": "Xbox / Microsoft Store",
+        "url": "https://xbox.com/games/store/minecraft-java-bedrock-edition-for-pc/9nxp44l49shj"
+      },
+      {
+        "name": "Playerok (Ключи и аккаунты)",
+        "url": "https://playerok.com/games/minecraft"
+      },
+      {
+        "name": "FunPay (Ключи и аккаунты)",
+        "url": "https://funpay.com/lots/210/"
+      },
+      {
+        "name": "GGSel (Ключи активации)",
+        "url": "https://ggsel.net/catalog/minecraft"
+      },
+      {
+        "name": "Plati.Market (Ключи и гифты)",
+        "url": "https://plati.market/games/minecraft/323/"
+      },
+      {
+        "name": "Eneba (Ключи активации)",
+        "url": "https://eneba.com/store/minecraft"
+      },
+      {
+        "name": "CDKeys (Ключи активации)",
+        "url": "https://cdkeys.com/pc/games/minecraft-java-bedrock-edition-pc-cd-key"
+      },
+      {
+        "name": "Hypixel Store (Донат и ранги)",
+        "url": "https://store.hypixel.net"
+      },
+      {
+        "name": "Badlion Store (Косметика)",
+        "url": "https://store.badlion.net"
+      },
+      {
+        "name": "Aternos (Бесплатный хостинг)",
+        "url": "https://aternos.org"
+      },
+      {
+        "name": "Minehut (Хостинг серверов)",
+        "url": "https://minehut.com"
+      },
+      {
+        "name": "Modrinth Servers (Хостинг)",
+        "url": "https://modrinth.com/servers"
+      },
+      {
+        "name": "BisectHosting",
+        "url": "https://bisecthosting.com"
+      },
+      {
+        "name": "Apex Hosting",
+        "url": "https://apexminecrafthosting.com"
+      },
+      {
+        "name": "PebbleHost",
+        "url": "https://pebblehost.com"
+      }
+    ],
+    "Сайты с скачиваниями": [
+      {
+        "name": "Modrinth (Моды, Шейдеры, Паки)",
+        "url": "https://modrinth.com"
+      },
+      {
+        "name": "Modrinth Shaders (Шейдеры)",
+        "url": "https://modrinth.com/shaders"
+      },
+      {
+        "name": "Modrinth Plugins (Плагины)",
+        "url": "https://modrinth.com/plugins"
+      },
+      {
+        "name": "CurseForge (Моды, Сборки, Миры)",
+        "url": "https://curseforge.com/minecraft"
+      },
+      {
+        "name": "CurseForge Bedrock (Аддоны и миры)",
+        "url": "https://curseforge.com/minecraft-bedrock"
+      },
+      {
+        "name": "ModGrade (Проверка и каталог модов)",
+        "url": "https://modgrade.com"
+      },
+      {
+        "name": "ModBay (Каталог модов и аддонов)",
+        "url": "https://modbay.org"
+      },
+      {
+        "name": "MCreator (Конструктор модов)",
+        "url": "https://mcreator.net"
+      },
+      {
+        "name": "MCArchive (Архив старых модов Alpha/Beta)",
+        "url": "https://mcarchive.net"
+      },
+      {
+        "name": "Omniarchive (Архив старых версий)",
+        "url": "https://omniarchive.uk"
+      },
+      {
+        "name": "BetaCraft (Архив Alpha/Beta)",
+        "url": "https://betacraft.uk"
+      },
+      {
+        "name": "Planet Minecraft (Карты, Скины, Текстуры)",
+        "url": "https://planetminecraft.com"
+      },
+      {
+        "name": "Planet Minecraft Data Packs (Датапаки)",
+        "url": "https://planetminecraft.com/data-packs/"
+      },
+      {
+        "name": "Smithed (Каталог датапаков)",
+        "url": "https://smithed.net"
+      },
+      {
+        "name": "Vanilla Tweaks (Конструктор паков)",
+        "url": "https://vanillatweaks.net"
+      },
+      {
+        "name": "Feed The Beast (FTB Модпаки)",
+        "url": "https://feed-the-beast.com/modpacks"
+      },
+      {
+        "name": "Technic Platform (Сборки модов)",
+        "url": "https://technicpack.net/modpacks"
+      },
+      {
+        "name": "Minecraft Forum (Архив модов и карт)",
+        "url": "https://minecraftforum.net/forums/mapping-and-modding-java-edition"
+      },
+      {
+        "name": "McMod.cn (Крупнейшая база модов)",
+        "url": "https://mcmod.cn"
+      },
+      {
+        "name": "MinecraftSix (Каталог модов и карт)",
+        "url": "https://minecraftsix.com"
+      },
+      {
+        "name": "Minecraft-France (FR Моды и карты)",
+        "url": "https://minecraft-france.fr"
+      },
+      {
+        "name": "9Minecraft (Каталог модов и карт)",
+        "url": "https://9minecraft.net"
+      },
+      {
+        "name": "MCPEDL (Каталог Bedrock и аддонов)",
+        "url": "https://mcpedl.com"
+      },
+      {
+        "name": "Minecraft Club (RU 85 000+ модов)",
+        "url": "https://minecraft-club.ru"
+      },
+      {
+        "name": "Minecraft-Inside (RU Моды, карты, скины)",
+        "url": "https://minecraft-inside.ru"
+      },
+      {
+        "name": "Ru-Minecraft (RU Моды и текстуры)",
+        "url": "https://ru-minecraft.ru"
+      },
+      {
+        "name": "Mincrafts.net (RU Каталог модов)",
+        "url": "https://mincrafts.net"
+      },
+      {
+        "name": "Mine-Craft.ru (RU Моды и сборки)",
+        "url": "https://mine-craft.ru"
+      },
+      {
+        "name": "Bendercraft (RU Моды)",
+        "url": "https://bendercraft.ru"
+      },
+      {
+        "name": "Geroncraft (RU Моды и сборки)",
+        "url": "https://geroncraft.ru"
+      },
+      {
+        "name": "Minecraft-Mod.ru (RU Моды)",
+        "url": "https://minecraft-mod.ru"
+      },
+      {
+        "name": "Minecraft10.net (RU Каталог)",
+        "url": "https://minecraft10.net"
+      },
+      {
+        "name": "Minecraft-Book.ru (RU Моды и карты)",
+        "url": "https://minecraft-book.ru"
+      },
+      {
+        "name": "McPeHub (Bedrock и Java ресурсы)",
+        "url": "https://mcpehub.org"
+      },
+      {
+        "name": "ModBase (Каталог модов)",
+        "url": "https://modbase.ru"
+      },
+      {
+        "name": "MineZone (RU Портал)",
+        "url": "https://minezone.pro"
+      },
+      {
+        "name": "10Minecraft (RU Моды и текстуры)",
+        "url": "https://10minecraft.ru"
+      },
+      {
+        "name": "TLauncher Mods Catalog",
+        "url": "https://tlauncher.org/ru/mods/"
+      },
+      {
+        "name": "ResourcePack.net (Текстурпаки и шейдеры)",
+        "url": "https://resourcepack.net"
+      },
+      {
+        "name": "ShaderLabs (База шейдеров)",
+        "url": "https://shaderlabs.org"
+      },
+      {
+        "name": "ShaderPacks.net (Шейдеры)",
+        "url": "https://shaderpacks.net"
+      },
+      {
+        "name": "Texture-Packs.com (Текстурпаки)",
+        "url": "https://texture-packs.com"
+      },
+      {
+        "name": "MinecraftMaps (Каталог карт)",
+        "url": "https://minecraftmaps.com"
+      },
+      {
+        "name": "CTM Repository (Карты CTM)",
+        "url": "https://ctmrepository.com"
+      },
+      {
+        "name": "Minecraft-Heads (Декоративные головы)",
+        "url": "https://minecraft-heads.com"
+      },
+      {
+        "name": "NameMC (Скины и плащи)",
+        "url": "https://namemc.com"
+      },
+      {
+        "name": "The Skindex (Скины)",
+        "url": "https://minecraftskins.com"
+      },
+      {
+        "name": "Nova Skin (Редактор скинов)",
+        "url": "https://minecraft.novaskin.me"
+      },
+      {
+        "name": "SkinMC (Скины, плащи, серверы)",
+        "url": "https://skinmc.net"
+      },
+      {
+        "name": "MSkins (Скины Minecraft)",
+        "url": "https://mskins.net"
+      },
+      {
+        "name": "Hangar (Плагины PaperMC)",
+        "url": "https://hangar.papermc.io"
+      },
+      {
+        "name": "SpigotMC (Плагины и ядра)",
+        "url": "https://spigotmc.org"
+      },
+      {
+        "name": "BuiltByBit (Сборки и модели)",
+        "url": "https://builtbybit.com"
+      },
+      {
+        "name": "Polymart (Плагины и сборки)",
+        "url": "https://polymart.org"
+      },
+      {
+        "name": "BukkitDev (Архив плагинов)",
+        "url": "https://dev.bukkit.org"
+      },
+      {
+        "name": "Sponge Ore (Плагины Sponge)",
+        "url": "https://ore.spongepowered.org"
+      }
+    ]
+  }
+}
