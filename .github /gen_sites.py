@@ -541,6 +541,41 @@ PLUGIN_SLUGS = [
     "fastasyncworldedit", "chunky", "spark", "plan", "dynmap", "bluemap", "squaremap", "jobs",
     "quickshop-hikari", "chestshop", "auctionhouse", "cmi", "deluxemenus", "itemsadder", "oraxen"
 ]
+RAW_DATA["Вики"].append(("wiki.vg (Minecraft Protocol & Dev Wiki)", "wiki.vg", ""))
+
+RAW_DATA["Ядра серверов и форумы"].extend([
+    ("Fabric Maven Repository", "maven.fabricmc.net", ""),
+    ("Forge Maven Repository", "maven.minecraftforge.net", ""),
+    ("NeoForged Maven Repository", "maven.neoforged.net", ""),
+    ("JitPack Maven", "jitpack.io", ""),
+    ("Modrinth API Docs", "https://modrinth.com", ""),
+    ("CurseForge for Developers", "https://curseforge.com", ""),
+    ("Open Redstone Engineers (ORE)", "openredstone.org", "")
+])
+
+RAW_DATA["Датапаки, карты и скины"].extend([
+    ("Abfielder Litematica Schematics", "abfielder.com", ""),
+    ("Minecraft-Schematics.com", "minecraft-schematics.com", ""),
+    ("NeedCoolerShoes (Skin & Banner Editor)", "needcoolershoes.com", ""),
+    ("Minotar (Skin & Head Render API)", "minotar.net", ""),
+    ("Crafatar (Avatar Render API)", "crafatar.com", ""),
+    ("MC-Heads (3D Skin & Head API)", "mc-heads.net", "")
+])
+
+RAW_DATA["Калькуляторы"].extend([
+    ("Chunker (Java <-> Bedrock World Converter)", "chunker.app", ""),
+    ("MOTD.gg (Server MOTD Generator)", "motd.gg", ""),
+    ("MCTools.org (Server Utilities)", "mctools.org", ""),
+    ("Minecraft.tools Title Generator", "minecraft.tools", "/en/title.php"),
+    ("MCSrvStat.us (Server Status API)", "mcsrvstat.us", ""),
+    ("MCStatus.io (Server Status Checker)", "mcstatus.io", "")
+])
+
+RAW_DATA["Официальные сайты и Draftout"].extend([
+    ("Minecraft Speedrunning Tools", "minecraftspeedrunning.com", "/public-resources/tools"),
+    ("MCSR.gg (Speedrun Hub)", "mcsr.gg", ""),
+    ("MCSR Ranked Web", "ranked.mcsr.gg", "")
+])
 
 seen_urls = set()
 final_categories = {}
@@ -575,4 +610,6 @@ print(f"Generated {count} unique sites in {len(final_categories)} categories!")
 
 
     
+
+
 
