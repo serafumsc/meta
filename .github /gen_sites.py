@@ -212,7 +212,6 @@ item("Server.properties & Start.bat Generator", "flags.sh"),
 item("mclo.gs (Log Analyzer)", "mclo.gs"),
 item("Spark Profiler", "spark.lucko.me")
 ],
-python
     "Скачивания": [
         item("Lunar Client (Скачать)", "lunarclient.com", "/download"),
         item("TLauncher (Скачать)", "tlauncher.org", "/ru/"),
