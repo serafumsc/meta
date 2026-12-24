@@ -1,5 +1,5 @@
 {
-  "total": 296,
+  "total": 968,
   "categories": {
     "Лаунчеры": [
       {
@@ -15,15 +15,15 @@
         "url": "https://github.com/PineconeMC/Launcher"
       },
       {
-        "name": "Prism Launcher (Official)",
+        "name": "Prism Launcher",
         "url": "https://prismlauncher.org"
       },
       {
-        "name": "CrackedPrismLauncher (Diegiwg)",
+        "name": "CrackedPrismLauncher",
         "url": "https://github.com/Diegiwg/PrismLauncher-Cracked"
       },
       {
-        "name": "PrismLauncher-Offline (antunnitrix)",
+        "name": "PrismLauncher-Offline",
         "url": "https://github.com/antunnitrix/PrismLauncher"
       },
       {
@@ -31,31 +31,27 @@
         "url": "https://github.com/gavr123456789/PrismLauncher"
       },
       {
-        "name": "PolyMC (Original)",
+        "name": "PolyMC",
         "url": "https://polymc.org"
       },
       {
-        "name": "PollyMC (Offline / Ely.by)",
+        "name": "PollyMC",
         "url": "https://github.com/fn2006/PollyMC"
       },
       {
-        "name": "PolyMC-Cracked (NotImBallin)",
+        "name": "PolyMC-Cracked",
         "url": "https://github.com/NotImBallin/PolyMC"
       },
       {
-        "name": "PolyMC Offline (xX-Millenium-Xx)",
-        "url": "https://github.com/xX-Millenium-Xx/PolyMC"
-      },
-      {
-        "name": "Fjord Launcher (Authlib-Injector)",
+        "name": "Fjord Launcher",
         "url": "https://github.com/unmojang/FjordLauncher"
       },
       {
-        "name": "UltimMC (MultiMC Fork)",
+        "name": "UltimMC",
         "url": "https://github.com/UltimMC/Launcher"
       },
       {
-        "name": "ManyMC (ARM64)",
+        "name": "ManyMC",
         "url": "https://github.com/MinecraftMachina/ManyMC"
       },
       {
@@ -63,15 +59,11 @@
         "url": "https://multimc.org"
       },
       {
-        "name": "XMCL (X Minecraft Launcher)",
+        "name": "XMCL",
         "url": "https://xmcl.app"
       },
       {
-        "name": "XMCL GitHub",
-        "url": "https://github.com/Voxelum/x-minecraft-launcher"
-      },
-      {
-        "name": "TLauncher (Official)",
+        "name": "TLauncher",
         "url": "https://tlauncher.org"
       },
       {
@@ -119,15 +111,15 @@
         "url": "https://pojavlauncherteam.github.io"
       },
       {
-        "name": "BakaXL Launcher",
+        "name": "BakaXL",
         "url": "https://bakaxl.com"
       },
       {
-        "name": "Plain Craft Launcher 2 (PCL2)",
+        "name": "PCL2",
         "url": "https://github.com/Hex-Dragon/PCL2"
       },
       {
-        "name": "Fold Craft Launcher (FCL)",
+        "name": "Fold Craft Launcher",
         "url": "https://github.com/FCL-Team/FoldCraftLauncher"
       },
       {
@@ -157,24 +149,140 @@
       {
         "name": "Cosmic Client",
         "url": "https://cosmicclient.com"
+      },
+      {
+        "name": "PvPLounge",
+        "url": "https://pvplounge.com"
+      },
+      {
+        "name": "Tecknix Client",
+        "url": "https://tecknix.com"
+      },
+      {
+        "name": "Ares Client",
+        "url": "https://aresclient.org"
+      },
+      {
+        "name": "Silent Client",
+        "url": "https://silentclient.net"
+      },
+      {
+        "name": "Melon Client",
+        "url": "https://melonclient.com"
+      },
+      {
+        "name": "Soar Client",
+        "url": "https://soarclient.com"
+      },
+      {
+        "name": "5zig Reborn",
+        "url": "https://5zigreborn.eu"
+      },
+      {
+        "name": "Aristois",
+        "url": "https://aristois.net"
+      },
+      {
+        "name": "Meteor Client",
+        "url": "https://meteorclient.com"
+      },
+      {
+        "name": "Wurst Client",
+        "url": "https://wurstclient.net"
+      },
+      {
+        "name": "Impact Client",
+        "url": "https://impactclient.net"
+      },
+      {
+        "name": "Baritone",
+        "url": "https://github.com/cabaletta/baritone"
       }
     ],
     "Вики": [
       {
-        "name": "Minecraft Wiki (EN)",
+        "name": "Minecraft Wiki — English (EN)",
         "url": "https://minecraft.wiki"
       },
       {
-        "name": "Minecraft Wiki (RU)",
+        "name": "Minecraft Wiki — Русский (RU)",
         "url": "https://ru.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Українська (UK)",
+        "url": "https://uk.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Deutsch (DE)",
+        "url": "https://de.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Français (FR)",
+        "url": "https://fr.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Español (ES)",
+        "url": "https://es.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Português (PT)",
+        "url": "https://pt.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Italiano (IT)",
+        "url": "https://it.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Polski (PL)",
+        "url": "https://pl.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — 日本語 (JA)",
+        "url": "https://ja.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — 한국어 (KO)",
+        "url": "https://ko.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — 中文 (ZH)",
+        "url": "https://zh.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — ภาษาไทย (TH)",
+        "url": "https://th.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Türkçe (TR)",
+        "url": "https://tr.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Nederlands (NL)",
+        "url": "https://nl.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Čeština (CS)",
+        "url": "https://cs.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Magyar (HU)",
+        "url": "https://hu.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Ελληνικά (EL)",
+        "url": "https://el.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Tiếng Việt (VI)",
+        "url": "https://vi.minecraft.wiki"
+      },
+      {
+        "name": "Minecraft Wiki — Bahasa Indonesia (ID)",
+        "url": "https://id.minecraft.wiki"
       },
       {
         "name": "MCC Island Wiki",
         "url": "https://mccisland.wiki"
-      },
-      {
-        "name": "MC Championship (MCC) Wiki",
-        "url": "https://fandom.com"
       },
       {
         "name": "Hypixel Wiki",
@@ -183,14 +291,6 @@
       {
         "name": "Wynncraft Wiki",
         "url": "https://wynncraft.wiki.gg"
-      },
-      {
-        "name": "Dream SMP Wiki",
-        "url": "https://fandom.com/wiki/Dream_SMP"
-      },
-      {
-        "name": "2b2t Wiki",
-        "url": "https://2b2t.miraheze.org"
       },
       {
         "name": "Origin Realms Wiki",
@@ -205,6 +305,10 @@
         "url": "https://mineshield.wiki"
       },
       {
+        "name": "Pepeland Wiki",
+        "url": "https://wiki.pepeland.net"
+      },
+      {
         "name": "Technical Minecraft Wiki",
         "url": "https://techmc.wiki"
       },
@@ -217,6 +321,22 @@
         "url": "https://mcpk.wiki"
       },
       {
+        "name": "Fabric Wiki",
+        "url": "https://fabricmc.net/wiki/start"
+      },
+      {
+        "name": "NeoForge Docs",
+        "url": "https://docs.neoforged.net"
+      },
+      {
+        "name": "Forge Docs",
+        "url": "https://docs.minecraftforge.net"
+      },
+      {
+        "name": "PaperMC Docs",
+        "url": "https://docs.papermc.io"
+      },
+      {
         "name": "DigMinecraft",
         "url": "https://digminecraft.com"
       },
@@ -227,11 +347,19 @@
       {
         "name": "Ninjabrain Bot Wiki",
         "url": "https://github.com/Ninjabrain1/Ninjabrain-Bot/wiki"
+      },
+      {
+        "name": "Prism Launcher Wiki",
+        "url": "https://prismlauncher.org/wiki/"
+      },
+      {
+        "name": "wiki.vg (Minecraft Protocol & Dev Wiki)",
+        "url": "https://wiki.vg"
       }
     ],
     "Тир-листы": [
       {
-        "name": "SubTiers (Main Hub)",
+        "name": "SubTiers Hub",
         "url": "https://subtiers.net"
       },
       {
@@ -279,7 +407,7 @@
         "url": "https://subtiers.net/rankings/shieldless_uhc"
       },
       {
-        "name": "MCTiers (Main Hub)",
+        "name": "MCTiers Hub",
         "url": "https://mctiers.com"
       },
       {
@@ -327,6 +455,10 @@
         "url": "https://pvptiers.com"
       },
       {
+        "name": "MyTiers",
+        "url": "https://mytiers.com"
+      },
+      {
         "name": "OGTiers",
         "url": "https://ogtiers.com"
       },
@@ -335,8 +467,16 @@
         "url": "https://clubtiers.com"
       },
       {
-        "name": "CISTiers (CIS PvP)",
+        "name": "CISTiers",
         "url": "https://cistiers.com"
+      },
+      {
+        "name": "Bedwars Tiers",
+        "url": "https://bwtierlist.com"
+      },
+      {
+        "name": "MCPK Tier List",
+        "url": "https://mcpk.wiki/wiki/Tier_List"
       }
     ],
     "Сервера": [
@@ -369,31 +509,51 @@
         "url": "https://wynncraft.com"
       },
       {
-        "name": "2b2t (Anarchy)",
+        "name": "2b2t",
         "url": "https://2b2t.org"
       },
       {
-        "name": "9b9t (Anarchy)",
+        "name": "3b3t",
+        "url": "https://3b3t.org"
+      },
+      {
+        "name": "3b3t Mirror",
+        "url": "https://3b3t.uk"
+      },
+      {
+        "name": "0b0t",
+        "url": "https://0b0t.org"
+      },
+      {
+        "name": "9b9t",
         "url": "https://9b9t.com"
       },
       {
-        "name": "Constantiam (Anarchy)",
+        "name": "Constantiam",
         "url": "https://constantiam.net"
       },
       {
-        "name": "Minemen Club (PvP)",
+        "name": "Oldfag.org",
+        "url": "https://oldfag.org"
+      },
+      {
+        "name": "EndCrystal.me",
+        "url": "https://endcrystal.me"
+      },
+      {
+        "name": "Minemen Club",
         "url": "https://minemen.club"
       },
       {
-        "name": "PvP Legacy (1.9+ Practice)",
+        "name": "PvP Legacy",
         "url": "https://pvplegacy.net"
       },
       {
-        "name": "Lunar Network (PvP)",
+        "name": "Lunar Network",
         "url": "https://lunar.gg"
       },
       {
-        "name": "Hoplite (Battle Royale)",
+        "name": "Hoplite",
         "url": "https://hoplite.gg"
       },
       {
@@ -421,163 +581,221 @@
         "url": "https://mcsrranked.com"
       },
       {
-        "name": "VimeWorld (RU)",
+        "name": "Mineland Network",
+        "url": "https://mineland.net"
+      },
+      {
+        "name": "Gribland",
+        "url": "https://gribland.net"
+      },
+      {
+        "name": "VimeWorld",
         "url": "https://vimeworld.com"
       },
       {
-        "name": "Cristalix (RU)",
+        "name": "Cristalix",
         "url": "https://cristalix.gg"
       },
       {
-        "name": "SwagTime (RU)",
+        "name": "SwagTime",
         "url": "https://swagtime.su"
       },
       {
-        "name": "FunTime (RU)",
+        "name": "FunTime",
         "url": "https://funtime.su"
       },
       {
-        "name": "ReallyWorld (RU)",
+        "name": "ReallyWorld",
         "url": "https://reallyworld.ru"
       },
       {
-        "name": "HolyWorld (RU)",
+        "name": "HolyWorld",
         "url": "https://holyworld.ru"
       },
       {
-        "name": "SpookyTime (RU)",
+        "name": "SpookyTime",
         "url": "https://spookytime.net"
       },
       {
-        "name": "AresMine (RU)",
+        "name": "AresMine",
         "url": "https://aresmine.ru"
       },
       {
-        "name": "MusteryWorld (RU)",
+        "name": "MusteryWorld",
         "url": "https://musteryworld.ru"
       },
       {
-        "name": "SunRise (RU)",
+        "name": "SunRise",
         "url": "https://sunrise.ms"
       },
       {
-        "name": "MST Network (RU)",
+        "name": "MST Network",
         "url": "https://mstnw.net"
       },
       {
-        "name": "JetMine (RU)",
+        "name": "JetMine",
         "url": "https://jetmine.ru"
       },
       {
-        "name": "LonyGrief (RU)",
+        "name": "LonyGrief",
         "url": "https://lonygrief.ru"
       },
       {
-        "name": "NexusGrief (RU)",
+        "name": "NexusGrief",
         "url": "https://nexusgrief.ru"
       },
       {
-        "name": "DexLand (RU)",
+        "name": "DexLand",
         "url": "https://dexland.org"
       },
       {
-        "name": "TeslaCraft (RU)",
+        "name": "TeslaCraft",
         "url": "https://teslacraft.org"
       },
       {
-        "name": "McSkill (RU)",
+        "name": "McSkill",
         "url": "https://mcskill.net"
       },
       {
-        "name": "Excalibur-Craft (RU)",
+        "name": "Excalibur-Craft",
         "url": "https://excalibur-craft.ru"
       },
       {
-        "name": "SimpleMinecraft (RU)",
+        "name": "SimpleMinecraft",
         "url": "https://simpleminecraft.ru"
       },
       {
-        "name": "StreamCraft (RU)",
+        "name": "StreamCraft",
         "url": "https://streamcraft.net"
       },
       {
-        "name": "RedServer (RU)",
+        "name": "RedServer",
         "url": "https://redserver.su"
       },
       {
-        "name": "Kaboom 2.0 (RU)",
+        "name": "Kaboom 2.0",
         "url": "https://kaboom2.ru"
       },
       {
-        "name": "GrandMine (RU)",
+        "name": "GrandMine",
         "url": "https://grandmine.ru"
       },
       {
-        "name": "Borealis (RU)",
+        "name": "Borealis",
         "url": "https://borealis.su"
       },
       {
-        "name": "ShadowCraft (RU)",
+        "name": "ShadowCraft",
         "url": "https://shadowcraft.ru"
       },
       {
-        "name": "GravityCraft (RU)",
+        "name": "GravityCraft",
         "url": "https://gravitycraft.net"
       },
       {
-        "name": "CubixWorld (RU)",
+        "name": "CubixWorld",
         "url": "https://cubixworld.net"
       },
       {
-        "name": "LemonCraft (RU)",
+        "name": "LemonCraft",
         "url": "https://lemoncraft.ru"
       },
       {
-        "name": "SideMC (RU)",
+        "name": "SideMC",
         "url": "https://sidemc.net"
       },
       {
-        "name": "PentaCraft (RU)",
+        "name": "PentaCraft",
         "url": "https://pentacraft.ru"
       },
       {
-        "name": "Hilarious (RU)",
+        "name": "Hilarious",
         "url": "https://hil.su"
       },
       {
-        "name": "Gamai (RU)",
+        "name": "Gamai",
         "url": "https://gamai.ru"
       },
       {
-        "name": "GreenCubes (RU)",
+        "name": "GreenCubes",
         "url": "https://greencubes.org"
       },
       {
-        "name": "Ensemplix (RU)",
+        "name": "Ensemplix",
         "url": "https://ensemplix.ru"
       },
       {
-        "name": "Pepeland (RU SMP)",
+        "name": "Pepeland",
         "url": "https://pepeland.net"
       },
       {
-        "name": "MineShield (RU SMP)",
+        "name": "MineShield",
         "url": "https://mineshield.ru"
       },
       {
-        "name": "SubShield (RU SMP)",
+        "name": "SubShield",
         "url": "https://subshield.ru"
       },
       {
-        "name": "PolitMine (RU)",
+        "name": "PolitMine",
         "url": "https://politmine.ru"
       },
       {
-        "name": "Millida (Мониторинг и голосование)",
+        "name": "SPWorlds",
+        "url": "https://spworlds.ru"
+      },
+      {
+        "name": "FoxyCraft",
+        "url": "https://foxycraft.ru"
+      },
+      {
+        "name": "MineBlaze",
+        "url": "https://mineblaze.net"
+      },
+      {
+        "name": "MasedWorld",
+        "url": "https://masedworld.net"
+      },
+      {
+        "name": "CheatMine",
+        "url": "https://cheatmine.net"
+      },
+      {
+        "name": "BarsMine",
+        "url": "https://barsmine.ru"
+      },
+      {
+        "name": "CloudCraft",
+        "url": "https://cloudcraft.ru"
+      },
+      {
+        "name": "MineScar",
+        "url": "https://minescar.com"
+      },
+      {
+        "name": "ProstoCraft",
+        "url": "https://prostocraft.ru"
+      },
+      {
+        "name": "LastCraft",
+        "url": "https://lastcraft.net"
+      },
+      {
+        "name": "FixMine",
+        "url": "https://fixmine.ru"
+      },
+      {
+        "name": "MineLegacy",
+        "url": "https://minelegacy.ru"
+      }
+    ],
+    "Голосование за сервера": [
+      {
+        "name": "Millida",
         "url": "https://millida.net"
       },
       {
-        "name": "HotMC (Мониторинг)",
+        "name": "HotMC",
         "url": "https://hotmc.ru"
       },
       {
@@ -609,6 +827,18 @@
         "url": "https://mcmonitoring.info"
       },
       {
+        "name": "FairTop",
+        "url": "https://fairtop.in"
+      },
+      {
+        "name": "Want2Vote",
+        "url": "https://want2vote.com"
+      },
+      {
+        "name": "MineServ",
+        "url": "https://mineserv.top"
+      },
+      {
         "name": "Minecraft-MP",
         "url": "https://minecraft-mp.com"
       },
@@ -617,12 +847,12 @@
         "url": "https://minecraftservers.org"
       },
       {
-        "name": "TopG Minecraft Servers",
-        "url": "https://topg.org/minecraft-servers"
-      },
-      {
         "name": "PlanetMinecraft Servers",
         "url": "https://planetminecraft.com/servers/"
+      },
+      {
+        "name": "TopG",
+        "url": "https://topg.org/minecraft-servers"
       },
       {
         "name": "ServerPact",
@@ -641,29 +871,45 @@
         "url": "https://minecraft.buzz"
       },
       {
-        "name": "FindMCServer (Official)",
-        "url": "https://findmcserver.com"
+        "name": "MinecraftList",
+        "url": "https://minecraftlist.org"
+      },
+      {
+        "name": "BestMinecraftServers",
+        "url": "https://bestminecraftservers.org"
+      },
+      {
+        "name": "Minecraft-Server.net",
+        "url": "https://minecraft-server.net"
+      },
+      {
+        "name": "TrackyServer",
+        "url": "https://trackyserver.com/minecraft-server"
       }
     ],
     "Калькуляторы": [
       {
-        "name": "Mouse Sensitivity Converter (DPI / cm360)",
+        "name": "Stronghold Calculator",
+        "url": "https://zipdox.net/t/stronghold_calculator/"
+      },
+      {
+        "name": "Mouse Sensitivity Converter",
         "url": "https://mouse-sensitivity.com"
       },
       {
-        "name": "Toolscreen (GitHub & Global Sens)",
+        "name": "Toolscreen",
         "url": "https://github.com/jojoe77777/Toolscreen"
       },
       {
-        "name": "Jingle Macro (GitHub)",
+        "name": "Jingle Macro",
         "url": "https://github.com/DuncanRuns/Jingle"
       },
       {
-        "name": "MCRTracker (MCSR Ranked Stats)",
+        "name": "MCRTracker",
         "url": "https://mcrtracker.com"
       },
       {
-        "name": "PaceMan.gg (Live Pace Tracker)",
+        "name": "PaceMan.gg",
         "url": "https://paceman.gg"
       },
       {
@@ -671,27 +917,27 @@
         "url": "https://mcsrranked.com/leaderboard"
       },
       {
-        "name": "Plancke.io (Hypixel Stats)",
+        "name": "Plancke.io",
         "url": "https://plancke.io/hypixel/player/stats/"
       },
       {
-        "name": "SkyCrypt (Hypixel SkyBlock Stats)",
+        "name": "SkyCrypt",
         "url": "https://sky.shiiyu.moe"
       },
       {
-        "name": "25karma (Hypixel Stats)",
+        "name": "25karma",
         "url": "https://25karma.xyz"
       },
       {
-        "name": "Laby.net (Ники и плащи)",
+        "name": "Laby.net",
         "url": "https://laby.net"
       },
       {
-        "name": "Crafty.gg (Профили и серверы)",
+        "name": "Crafty.gg",
         "url": "https://crafty.gg"
       },
       {
-        "name": "Chunkbase (Seed Map & Slimes)",
+        "name": "Chunkbase",
         "url": "https://chunkbase.com"
       },
       {
@@ -699,88 +945,112 @@
         "url": "https://mcseedmap.net"
       },
       {
-        "name": "Cubiomes Viewer (Поиск сидов)",
+        "name": "Cubiomes Viewer",
         "url": "https://github.com/Cubitect/cubiomes-viewer"
       },
       {
-        "name": "Nether Portal Calculator (Координаты X/Z)",
+        "name": "Nether Portal Calculator",
         "url": "https://maximumfx.nl/portal/en/"
       },
       {
-        "name": "Minecraft Circle Generator (Круги и овалы)",
+        "name": "Pixel Circle Generator",
         "url": "https://donatstudios.com/PixelCircleGenerator"
       },
       {
-        "name": "Plotz Modeller (Сферы, торы, маяки 3D)",
+        "name": "Plotz Modeller",
         "url": "https://plotz.co.uk"
       },
       {
-        "name": "Enchantment Order Tool (Без 'Слишком дорого!')",
+        "name": "Enchantment Order Tool",
         "url": "https://iamcal.github.io/enchant-order/"
       },
       {
-        "name": "Minecraft XP & Levels Calculator",
+        "name": "Minecraft XP Calculator",
         "url": "https://minecraft.tools/en/xp.php"
       },
       {
-        "name": "MCStacker (Генератор команд)",
+        "name": "MCStacker",
         "url": "https://mcstacker.net"
       },
       {
-        "name": "GamerGeeks (Команды, зелья, фейерверки)",
+        "name": "GamerGeeks",
         "url": "https://gamergeeks.net"
       },
       {
-        "name": "Minecraft.tools (Команды, книги, баннеры, MOTD)",
+        "name": "Minecraft.tools",
         "url": "https://minecraft.tools"
       },
       {
-        "name": "Misode (Генераторы датапаков и JSON)",
+        "name": "Misode JSON Generators",
         "url": "https://misode.github.io"
       },
       {
-        "name": "Command Science (Генератор команд)",
+        "name": "Command Science",
         "url": "https://command.science"
       },
       {
-        "name": "DigMinecraft Command Generators",
+        "name": "DigMinecraft Generators",
         "url": "https://digminecraft.com/generators/index.php"
       },
       {
-        "name": "Minecraft JSON Tellraw Generator",
+        "name": "Minecraft JSON Tellraw",
         "url": "https://minecraftjson.com"
       },
       {
-        "name": "Haselkern Armor Stand Poser",
+        "name": "Armor Stand Poser",
         "url": "https://haselkern.com/Minecraft-ArmorStand/"
       },
       {
-        "name": "SkinMC Banner & Totem Generators",
+        "name": "SkinMC Banner Generator",
         "url": "https://skinmc.net/banner"
       },
       {
-        "name": "MineSkin (Генератор голов)",
+        "name": "MineSkin",
         "url": "https://mineskin.org"
       },
       {
-        "name": "MapartCraft (Pixel Art Converter)",
+        "name": "MapartCraft",
         "url": "https://rebane2001.com/mapartcraft/"
       },
       {
-        "name": "Minecraft Color & Gradient Text Generator",
+        "name": "RGB Gradient Generator",
         "url": "https://birdflop.com"
       },
       {
-        "name": "Server.properties & Start.bat Generator",
+        "name": "Flags.sh Start.bat",
         "url": "https://flags.sh"
       },
       {
-        "name": "mclo.gs (Log Analyzer)",
+        "name": "mclo.gs Log Analyzer",
         "url": "https://mclo.gs"
       },
       {
         "name": "Spark Profiler",
         "url": "https://spark.lucko.me"
+      },
+      {
+        "name": "Chunker (Java <-> Bedrock World Converter)",
+        "url": "https://chunker.app"
+      },
+      {
+        "name": "MOTD.gg (Server MOTD Generator)",
+        "url": "https://motd.gg"
+      },
+      {
+        "name": "MCTools.org (Server Utilities)",
+        "url": "https://mctools.org"
+      },
+      {
+        "name": "Minecraft.tools Title Generator",
+        "url": "https://minecraft.tools/en/title.php"
+      },
+      {
+        "name": "MCSrvStat.us (Server Status API)",
+        "url": "https://mcsrvstat.us"
+      },
+      {
+        "name": "MCStatus.io (Server Status Checker)",
+        "url": "https://mcstatus.io"
       }
     ],
     "Скачивания": [
@@ -855,15 +1125,27 @@
       {
         "name": "Blockbench (Скачать)",
         "url": "https://blockbench.net/downloads"
+      },
+      {
+        "name": "Adoptium Temurin Java",
+        "url": "https://adoptium.net"
+      },
+      {
+        "name": "Azul Zulu Java",
+        "url": "https://azul.com/downloads/?package=jdk#zulu"
+      },
+      {
+        "name": "GraalVM Java",
+        "url": "https://graalvm.org/downloads/"
       }
     ],
-    "Официальные сайты майнкрафта": [
+    "Официальные сайты и Draftout": [
       {
         "name": "Minecraft.net (Главная)",
         "url": "https://minecraft.net"
       },
       {
-        "name": "Minecraft Classic (Браузерная версия)",
+        "name": "Minecraft Classic (Браузер)",
         "url": "https://classic.minecraft.net"
       },
       {
@@ -871,11 +1153,11 @@
         "url": "https://feedback.minecraft.net"
       },
       {
-        "name": "Mojira Bug Tracker (Баг-трекер)",
-        "url": "https://bugs.mojang.com"
+        "name": "Mojira Bug Tracker",
+        "url": "https://mojang.com"
       },
       {
-        "name": "Crowdin Minecraft (Перевод игры)",
+        "name": "Crowdin Minecraft (Перевод)",
         "url": "https://crowdin.com/project/minecraft"
       },
       {
@@ -883,20 +1165,28 @@
         "url": "https://help.minecraft.net"
       },
       {
-        "name": "Official Minecraft Shop (Мерч)",
+        "name": "Official Minecraft Shop",
         "url": "https://shop.minecraft.net"
       },
       {
-        "name": "Speedrun.com (Minecraft Java)",
+        "name": "Speedrun.com (Java)",
         "url": "https://speedrun.com/mc"
       },
       {
-        "name": "Speedrun.com (Category Extensions)",
+        "name": "Speedrun.com (Extensions)",
         "url": "https://speedrun.com/mcce"
       },
       {
-        "name": "Draftout Official",
-        "url": "https://draftout.net"
+        "name": "Draftout (Ranked 1v1 Lockout)",
+        "url": "https://draftoutmc.com"
+      },
+      {
+        "name": "Draftout Wiki: Goal Index",
+        "url": "https://draftoutmc.com/wiki/goals"
+      },
+      {
+        "name": "Learn Draftout (Hub & Practice)",
+        "url": "https://learndraftout.com"
       },
       {
         "name": "Minecraft Speedrunning Docs",
@@ -909,6 +1199,284 @@
       {
         "name": "NerkinShop (Мерч Неркина)",
         "url": "https://nerkinshop.ru"
+      },
+      {
+        "name": "Minecraft Speedrunning Tools",
+        "url": "https://minecraftspeedrunning.com/public-resources/tools"
+      },
+      {
+        "name": "MCSR.gg (Speedrun Hub)",
+        "url": "https://mcsr.gg"
+      },
+      {
+        "name": "MCSR Ranked Web",
+        "url": "https://ranked.mcsr.gg"
+      }
+    ],
+    "Ядра серверов и форумы": [
+      {
+        "name": "Reddit: r/Minecraft",
+        "url": "https://reddit.com/r/Minecraft/"
+      },
+      {
+        "name": "Reddit: r/feedthebeast",
+        "url": "https://reddit.com/r/feedthebeast/"
+      },
+      {
+        "name": "Reddit: r/technicalminecraft",
+        "url": "https://reddit.com/r/technicalminecraft/"
+      },
+      {
+        "name": "Reddit: r/MinecraftCommands",
+        "url": "https://reddit.com/r/MinecraftCommands/"
+      },
+      {
+        "name": "Reddit: r/MinecraftSpeedrun",
+        "url": "https://reddit.com/r/MinecraftSpeedrun/"
+      },
+      {
+        "name": "Minecraft Forum (Главная)",
+        "url": "https://minecraftforum.net"
+      },
+      {
+        "name": "RuBukkit (RU Серверы и плагины)",
+        "url": "https://rubukkit.org"
+      },
+      {
+        "name": "SpigotMC Forums",
+        "url": "https://spigotmc.org/forums/"
+      },
+      {
+        "name": "PaperMC Forums",
+        "url": "https://forums.papermc.io"
+      },
+      {
+        "name": "PurpurMC (Ядро сервера)",
+        "url": "https://purpurmc.org"
+      },
+      {
+        "name": "Pufferfish (Оптимизированное ядро)",
+        "url": "https://pufferfish.host/downloads"
+      },
+      {
+        "name": "Folia (Многопоточное ядро)",
+        "url": "https://papermc.io/software/folia"
+      },
+      {
+        "name": "LeafMC (Высокопроизводительное ядро)",
+        "url": "https://leafmc.one"
+      },
+      {
+        "name": "MohistMC (Forge + Bukkit)",
+        "url": "https://mohistmc.com"
+      },
+      {
+        "name": "Arclight (Forge/NeoForge + Bukkit)",
+        "url": "https://github.com/IzzelAliz/Arclight"
+      },
+      {
+        "name": "Magma Foundation (Forge + Paper)",
+        "url": "https://magmafoundation.org"
+      },
+      {
+        "name": "SpongePowered (SpongeForge)",
+        "url": "https://spongepowered.org"
+      },
+      {
+        "name": "Velocity Proxy (PaperMC)",
+        "url": "https://papermc.io/software/velocity"
+      },
+      {
+        "name": "Waterfall Proxy (Archive)",
+        "url": "https://papermc.io/software/waterfall"
+      },
+      {
+        "name": "GeyserMC (Bedrock + Java)",
+        "url": "https://geysermc.org"
+      },
+      {
+        "name": "Floodgate (Вход без Java)",
+        "url": "https://geysermc.org/wiki/floodgate/"
+      },
+      {
+        "name": "Blockbench Plugins",
+        "url": "https://blockbench.net/plugins"
+      },
+      {
+        "name": "Tynker Minecraft Skins & Mods",
+        "url": "https://tynker.com/minecraft/"
+      },
+      {
+        "name": "MCSR Practice Maps",
+        "url": "https://minecraftspeedrunning.com/public-resources/maps"
+      },
+      {
+        "name": "Amidst (Поиск сидов)",
+        "url": "https://github.com/toolbox4minecraft/amidst"
+      },
+      {
+        "name": "Fabric Maven Repository",
+        "url": "https://maven.fabricmc.net"
+      },
+      {
+        "name": "Forge Maven Repository",
+        "url": "https://maven.minecraftforge.net"
+      },
+      {
+        "name": "NeoForged Maven Repository",
+        "url": "https://maven.neoforged.net"
+      },
+      {
+        "name": "JitPack Maven",
+        "url": "https://jitpack.io"
+      },
+      {
+        "name": "Modrinth API Docs",
+        "url": "https://modrinth.com"
+      },
+      {
+        "name": "CurseForge for Developers",
+        "url": "https://curseforge.com"
+      },
+      {
+        "name": "Open Redstone Engineers (ORE)",
+        "url": "https://openredstone.org"
+      },
+      {
+        "name": "Modrinth Plugin: Essentialsx",
+        "url": "https://modrinth.com/plugin/essentialsx"
+      },
+      {
+        "name": "Modrinth Plugin: Luckperms",
+        "url": "https://modrinth.com/plugin/luckperms"
+      },
+      {
+        "name": "Modrinth Plugin: Vault",
+        "url": "https://modrinth.com/plugin/vault"
+      },
+      {
+        "name": "Modrinth Plugin: Worldguard",
+        "url": "https://modrinth.com/plugin/worldguard"
+      },
+      {
+        "name": "Modrinth Plugin: Worldedit",
+        "url": "https://modrinth.com/plugin/worldedit"
+      },
+      {
+        "name": "Modrinth Plugin: Coreprotect",
+        "url": "https://modrinth.com/plugin/coreprotect"
+      },
+      {
+        "name": "Modrinth Plugin: Viaversion",
+        "url": "https://modrinth.com/plugin/viaversion"
+      },
+      {
+        "name": "Modrinth Plugin: Viabackwards",
+        "url": "https://modrinth.com/plugin/viabackwards"
+      },
+      {
+        "name": "Modrinth Plugin: Viarewind",
+        "url": "https://modrinth.com/plugin/viarewind"
+      },
+      {
+        "name": "Modrinth Plugin: Placeholderapi",
+        "url": "https://modrinth.com/plugin/placeholderapi"
+      },
+      {
+        "name": "Modrinth Plugin: Citizens",
+        "url": "https://modrinth.com/plugin/citizens"
+      },
+      {
+        "name": "Modrinth Plugin: Multiverse Core",
+        "url": "https://modrinth.com/plugin/multiverse-core"
+      },
+      {
+        "name": "Modrinth Plugin: Discordsrv",
+        "url": "https://modrinth.com/plugin/discordsrv"
+      },
+      {
+        "name": "Modrinth Plugin: Geyser",
+        "url": "https://modrinth.com/plugin/geyser"
+      },
+      {
+        "name": "Modrinth Plugin: Floodgate",
+        "url": "https://modrinth.com/plugin/floodgate"
+      },
+      {
+        "name": "Modrinth Plugin: Skinsrestorer",
+        "url": "https://modrinth.com/plugin/skinsrestorer"
+      },
+      {
+        "name": "Modrinth Plugin: Authmereloaded",
+        "url": "https://modrinth.com/plugin/authmereloaded"
+      },
+      {
+        "name": "Modrinth Plugin: Tab Was Taken",
+        "url": "https://modrinth.com/plugin/tab-was-taken"
+      },
+      {
+        "name": "Modrinth Plugin: Decentholograms",
+        "url": "https://modrinth.com/plugin/decentholograms"
+      },
+      {
+        "name": "Modrinth Plugin: Fastasyncworldedit",
+        "url": "https://modrinth.com/plugin/fastasyncworldedit"
+      },
+      {
+        "name": "Modrinth Plugin: Chunky",
+        "url": "https://modrinth.com/plugin/chunky"
+      },
+      {
+        "name": "Modrinth Plugin: Spark",
+        "url": "https://modrinth.com/plugin/spark"
+      },
+      {
+        "name": "Modrinth Plugin: Plan",
+        "url": "https://modrinth.com/plugin/plan"
+      },
+      {
+        "name": "Modrinth Plugin: Dynmap",
+        "url": "https://modrinth.com/plugin/dynmap"
+      },
+      {
+        "name": "Modrinth Plugin: Bluemap",
+        "url": "https://modrinth.com/plugin/bluemap"
+      },
+      {
+        "name": "Modrinth Plugin: Squaremap",
+        "url": "https://modrinth.com/plugin/squaremap"
+      },
+      {
+        "name": "Modrinth Plugin: Jobs",
+        "url": "https://modrinth.com/plugin/jobs"
+      },
+      {
+        "name": "Modrinth Plugin: Quickshop Hikari",
+        "url": "https://modrinth.com/plugin/quickshop-hikari"
+      },
+      {
+        "name": "Modrinth Plugin: Chestshop",
+        "url": "https://modrinth.com/plugin/chestshop"
+      },
+      {
+        "name": "Modrinth Plugin: Auctionhouse",
+        "url": "https://modrinth.com/plugin/auctionhouse"
+      },
+      {
+        "name": "Modrinth Plugin: Cmi",
+        "url": "https://modrinth.com/plugin/cmi"
+      },
+      {
+        "name": "Modrinth Plugin: Deluxemenus",
+        "url": "https://modrinth.com/plugin/deluxemenus"
+      },
+      {
+        "name": "Modrinth Plugin: Itemsadder",
+        "url": "https://modrinth.com/plugin/itemsadder"
+      },
+      {
+        "name": "Modrinth Plugin: Oraxen",
+        "url": "https://modrinth.com/plugin/oraxen"
       }
     ],
     "Платформы для покупки": [
@@ -949,7 +1517,7 @@
         "url": "https://store.hypixel.net"
       },
       {
-        "name": "Badlion Store (Косметика)",
+        "name": "Badlion Store",
         "url": "https://store.badlion.net"
       },
       {
@@ -975,176 +1543,40 @@
       {
         "name": "PebbleHost",
         "url": "https://pebblehost.com"
+      },
+      {
+        "name": "Hosting-Minecraft (RU)",
+        "url": "https://hosting-minecraft.pro"
+      },
+      {
+        "name": "McHost (RU Хостинг)",
+        "url": "https://mchost.ru"
+      },
+      {
+        "name": "MyArena (RU Хостинг)",
+        "url": "https://myarena.ru"
       }
     ],
-    "Сайты с скачиваниями": [
+    "Датапаки, карты и скины": [
       {
-        "name": "Modrinth (Моды, Шейдеры, Паки)",
-        "url": "https://modrinth.com"
-      },
-      {
-        "name": "Modrinth Shaders (Шейдеры)",
-        "url": "https://modrinth.com/shaders"
-      },
-      {
-        "name": "Modrinth Plugins (Плагины)",
-        "url": "https://modrinth.com/plugins"
-      },
-      {
-        "name": "CurseForge (Моды, Сборки, Миры)",
-        "url": "https://curseforge.com/minecraft"
-      },
-      {
-        "name": "CurseForge Bedrock (Аддоны и миры)",
-        "url": "https://curseforge.com/minecraft-bedrock"
-      },
-      {
-        "name": "ModGrade (Проверка и каталог модов)",
-        "url": "https://modgrade.com"
-      },
-      {
-        "name": "ModBay (Каталог модов и аддонов)",
-        "url": "https://modbay.org"
-      },
-      {
-        "name": "MCreator (Конструктор модов)",
-        "url": "https://mcreator.net"
-      },
-      {
-        "name": "MCArchive (Архив старых модов Alpha/Beta)",
-        "url": "https://mcarchive.net"
-      },
-      {
-        "name": "Omniarchive (Архив старых версий)",
-        "url": "https://omniarchive.uk"
-      },
-      {
-        "name": "BetaCraft (Архив Alpha/Beta)",
-        "url": "https://betacraft.uk"
-      },
-      {
-        "name": "Planet Minecraft (Карты, Скины, Текстуры)",
+        "name": "Planet Minecraft",
         "url": "https://planetminecraft.com"
       },
       {
-        "name": "Planet Minecraft Data Packs (Датапаки)",
+        "name": "Planet Minecraft Data Packs",
         "url": "https://planetminecraft.com/data-packs/"
+      },
+      {
+        "name": "Planet Minecraft Skins",
+        "url": "https://planetminecraft.com/skins/"
       },
       {
         "name": "Smithed (Каталог датапаков)",
         "url": "https://smithed.net"
       },
       {
-        "name": "Vanilla Tweaks (Конструктор паков)",
+        "name": "Vanilla Tweaks (Конструктор)",
         "url": "https://vanillatweaks.net"
-      },
-      {
-        "name": "Feed The Beast (FTB Модпаки)",
-        "url": "https://feed-the-beast.com/modpacks"
-      },
-      {
-        "name": "Technic Platform (Сборки модов)",
-        "url": "https://technicpack.net/modpacks"
-      },
-      {
-        "name": "Minecraft Forum (Архив модов и карт)",
-        "url": "https://minecraftforum.net/forums/mapping-and-modding-java-edition"
-      },
-      {
-        "name": "McMod.cn (Крупнейшая база модов)",
-        "url": "https://mcmod.cn"
-      },
-      {
-        "name": "MinecraftSix (Каталог модов и карт)",
-        "url": "https://minecraftsix.com"
-      },
-      {
-        "name": "Minecraft-France (FR Моды и карты)",
-        "url": "https://minecraft-france.fr"
-      },
-      {
-        "name": "9Minecraft (Каталог модов и карт)",
-        "url": "https://9minecraft.net"
-      },
-      {
-        "name": "MCPEDL (Каталог Bedrock и аддонов)",
-        "url": "https://mcpedl.com"
-      },
-      {
-        "name": "Minecraft Club (RU 85 000+ модов)",
-        "url": "https://minecraft-club.ru"
-      },
-      {
-        "name": "Minecraft-Inside (RU Моды, карты, скины)",
-        "url": "https://minecraft-inside.ru"
-      },
-      {
-        "name": "Ru-Minecraft (RU Моды и текстуры)",
-        "url": "https://ru-minecraft.ru"
-      },
-      {
-        "name": "Mincrafts.net (RU Каталог модов)",
-        "url": "https://mincrafts.net"
-      },
-      {
-        "name": "Mine-Craft.ru (RU Моды и сборки)",
-        "url": "https://mine-craft.ru"
-      },
-      {
-        "name": "Bendercraft (RU Моды)",
-        "url": "https://bendercraft.ru"
-      },
-      {
-        "name": "Geroncraft (RU Моды и сборки)",
-        "url": "https://geroncraft.ru"
-      },
-      {
-        "name": "Minecraft-Mod.ru (RU Моды)",
-        "url": "https://minecraft-mod.ru"
-      },
-      {
-        "name": "Minecraft10.net (RU Каталог)",
-        "url": "https://minecraft10.net"
-      },
-      {
-        "name": "Minecraft-Book.ru (RU Моды и карты)",
-        "url": "https://minecraft-book.ru"
-      },
-      {
-        "name": "McPeHub (Bedrock и Java ресурсы)",
-        "url": "https://mcpehub.org"
-      },
-      {
-        "name": "ModBase (Каталог модов)",
-        "url": "https://modbase.ru"
-      },
-      {
-        "name": "MineZone (RU Портал)",
-        "url": "https://minezone.pro"
-      },
-      {
-        "name": "10Minecraft (RU Моды и текстуры)",
-        "url": "https://10minecraft.ru"
-      },
-      {
-        "name": "TLauncher Mods Catalog",
-        "url": "https://tlauncher.org/ru/mods/"
-      },
-      {
-        "name": "ResourcePack.net (Текстурпаки и шейдеры)",
-        "url": "https://resourcepack.net"
-      },
-      {
-        "name": "ShaderLabs (База шейдеров)",
-        "url": "https://shaderlabs.org"
-      },
-      {
-        "name": "ShaderPacks.net (Шейдеры)",
-        "url": "https://shaderpacks.net"
-      },
-      {
-        "name": "Texture-Packs.com (Текстурпаки)",
-        "url": "https://texture-packs.com"
       },
       {
         "name": "MinecraftMaps (Каталог карт)",
@@ -1155,7 +1587,7 @@
         "url": "https://ctmrepository.com"
       },
       {
-        "name": "Minecraft-Heads (Декоративные головы)",
+        "name": "Minecraft-Heads (Головы)",
         "url": "https://minecraft-heads.com"
       },
       {
@@ -1167,16 +1599,478 @@
         "url": "https://minecraftskins.com"
       },
       {
+        "name": "MinecraftSkins.net",
+        "url": "https://minecraftskins.net"
+      },
+      {
         "name": "Nova Skin (Редактор скинов)",
         "url": "https://minecraft.novaskin.me"
       },
       {
-        "name": "SkinMC (Скины, плащи, серверы)",
+        "name": "SkinMC (Скины и плащи)",
         "url": "https://skinmc.net"
       },
       {
         "name": "MSkins (Скины Minecraft)",
         "url": "https://mskins.net"
+      },
+      {
+        "name": "ResourcePack.net",
+        "url": "https://resourcepack.net"
+      },
+      {
+        "name": "ShaderLabs (База шейдеров)",
+        "url": "https://shaderlabs.org"
+      },
+      {
+        "name": "ShaderPacks.net",
+        "url": "https://shaderpacks.net"
+      },
+      {
+        "name": "Texture-Packs.com",
+        "url": "https://texture-packs.com"
+      },
+      {
+        "name": "Abfielder Litematica Schematics",
+        "url": "https://abfielder.com"
+      },
+      {
+        "name": "Minecraft-Schematics.com",
+        "url": "https://minecraft-schematics.com"
+      },
+      {
+        "name": "NeedCoolerShoes (Skin & Banner Editor)",
+        "url": "https://needcoolershoes.com"
+      },
+      {
+        "name": "Minotar (Skin & Head Render API)",
+        "url": "https://minotar.net"
+      },
+      {
+        "name": "Crafatar (Avatar Render API)",
+        "url": "https://crafatar.com"
+      },
+      {
+        "name": "MC-Heads (3D Skin & Head API)",
+        "url": "https://mc-heads.net"
+      },
+      {
+        "name": "Modrinth Resource Pack: Faithful 32X",
+        "url": "https://modrinth.com/resourcepack/faithful-32x"
+      },
+      {
+        "name": "Modrinth Resource Pack: Faithful 64X",
+        "url": "https://modrinth.com/resourcepack/faithful-64x"
+      },
+      {
+        "name": "Modrinth Resource Pack: Fresh Animations",
+        "url": "https://modrinth.com/resourcepack/fresh-animations"
+      },
+      {
+        "name": "Modrinth Resource Pack: Stay True",
+        "url": "https://modrinth.com/resourcepack/stay-true"
+      },
+      {
+        "name": "Modrinth Resource Pack: Bare Bones",
+        "url": "https://modrinth.com/resourcepack/bare-bones"
+      },
+      {
+        "name": "Modrinth Resource Pack: Patrix 32X",
+        "url": "https://modrinth.com/resourcepack/patrix-32x"
+      },
+      {
+        "name": "Modrinth Resource Pack: Reimagined",
+        "url": "https://modrinth.com/resourcepack/reimagined"
+      },
+      {
+        "name": "Modrinth Resource Pack: Xalis Enchanted Books",
+        "url": "https://modrinth.com/resourcepack/xalis-enchanted-books"
+      },
+      {
+        "name": "Modrinth Resource Pack: Visual Enchantments",
+        "url": "https://modrinth.com/resourcepack/visual-enchantments"
+      },
+      {
+        "name": "Modrinth Resource Pack: Low Fire",
+        "url": "https://modrinth.com/resourcepack/low-fire"
+      },
+      {
+        "name": "Modrinth Resource Pack: Clear Glass",
+        "url": "https://modrinth.com/resourcepack/clear-glass"
+      },
+      {
+        "name": "Modrinth Resource Pack: Bushy Leaves",
+        "url": "https://modrinth.com/resourcepack/bushy-leaves"
+      },
+      {
+        "name": "Modrinth Resource Pack: Better Leaves",
+        "url": "https://modrinth.com/resourcepack/better-leaves"
+      },
+      {
+        "name": "Modrinth Resource Pack: 3D Crops",
+        "url": "https://modrinth.com/resourcepack/3d-crops"
+      },
+      {
+        "name": "Modrinth Resource Pack: 3D Mushrooms",
+        "url": "https://modrinth.com/resourcepack/3d-mushrooms"
+      },
+      {
+        "name": "Modrinth Resource Pack: Classic 3D",
+        "url": "https://modrinth.com/resourcepack/classic-3d"
+      },
+      {
+        "name": "Modrinth Resource Pack: Whimscape",
+        "url": "https://modrinth.com/resourcepack/whimscape"
+      },
+      {
+        "name": "Modrinth Resource Pack: Mizunos 16 Craft",
+        "url": "https://modrinth.com/resourcepack/mizunos-16-craft"
+      },
+      {
+        "name": "Modrinth Resource Pack: Jicklus",
+        "url": "https://modrinth.com/resourcepack/jicklus"
+      },
+      {
+        "name": "Modrinth Resource Pack: Excalibur",
+        "url": "https://modrinth.com/resourcepack/excalibur"
+      },
+      {
+        "name": "Modrinth Resource Pack: Conquest",
+        "url": "https://modrinth.com/resourcepack/conquest"
+      },
+      {
+        "name": "Modrinth Resource Pack: John Smith Legacy",
+        "url": "https://modrinth.com/resourcepack/john-smith-legacy"
+      },
+      {
+        "name": "Modrinth Resource Pack: Sphax Purebdcraft",
+        "url": "https://modrinth.com/resourcepack/sphax-purebdcraft"
+      },
+      {
+        "name": "Modrinth Resource Pack: Dokucraft",
+        "url": "https://modrinth.com/resourcepack/dokucraft"
+      },
+      {
+        "name": "Modrinth Resource Pack: Soartex Fanver",
+        "url": "https://modrinth.com/resourcepack/soartex-fanver"
+      },
+      {
+        "name": "Modrinth Resource Pack: Chroma Hills",
+        "url": "https://modrinth.com/resourcepack/chroma-hills"
+      },
+      {
+        "name": "Modrinth Resource Pack: Lb Photo Realism",
+        "url": "https://modrinth.com/resourcepack/lb-photo-realism"
+      },
+      {
+        "name": "Modrinth Resource Pack: Napp",
+        "url": "https://modrinth.com/resourcepack/napp"
+      },
+      {
+        "name": "Modrinth Resource Pack: Stratum",
+        "url": "https://modrinth.com/resourcepack/stratum"
+      },
+      {
+        "name": "Modrinth Resource Pack: Umsoea",
+        "url": "https://modrinth.com/resourcepack/umsoea"
+      },
+      {
+        "name": "Modrinth Resource Pack: Default Dark Mode",
+        "url": "https://modrinth.com/resourcepack/default-dark-mode"
+      },
+      {
+        "name": "Modrinth Resource Pack: Unique Dark",
+        "url": "https://modrinth.com/resourcepack/unique-dark"
+      },
+      {
+        "name": "Modrinth Resource Pack: Mandala Gui",
+        "url": "https://modrinth.com/resourcepack/mandala-gui"
+      },
+      {
+        "name": "Modrinth Resource Pack: Colourful Containers",
+        "url": "https://modrinth.com/resourcepack/colourful-containers"
+      },
+      {
+        "name": "Modrinth Resource Pack: Iconic Textures",
+        "url": "https://modrinth.com/resourcepack/iconic-textures"
+      },
+      {
+        "name": "Modrinth Resource Pack: Emissive Ores",
+        "url": "https://modrinth.com/resourcepack/emissive-ores"
+      },
+      {
+        "name": "Modrinth Resource Pack: Visible Ores",
+        "url": "https://modrinth.com/resourcepack/visible-ores"
+      },
+      {
+        "name": "Modrinth Resource Pack: Round Trees",
+        "url": "https://modrinth.com/resourcepack/round-trees"
+      },
+      {
+        "name": "Modrinth Resource Pack: Fancy Crops",
+        "url": "https://modrinth.com/resourcepack/fancy-crops"
+      },
+      {
+        "name": "Modrinth Resource Pack: Fresh Moves",
+        "url": "https://modrinth.com/resourcepack/fresh-moves"
+      },
+      {
+        "name": "Modrinth Data Pack: Terralith",
+        "url": "https://modrinth.com/datapack/terralith"
+      },
+      {
+        "name": "Modrinth Data Pack: Incendium",
+        "url": "https://modrinth.com/datapack/incendium"
+      },
+      {
+        "name": "Modrinth Data Pack: Nullscape",
+        "url": "https://modrinth.com/datapack/nullscape"
+      },
+      {
+        "name": "Modrinth Data Pack: Structory",
+        "url": "https://modrinth.com/datapack/structory"
+      },
+      {
+        "name": "Modrinth Data Pack: Structory Towers",
+        "url": "https://modrinth.com/datapack/structory-towers"
+      },
+      {
+        "name": "Modrinth Data Pack: Towns And Towers",
+        "url": "https://modrinth.com/datapack/towns-and-towers"
+      },
+      {
+        "name": "Modrinth Data Pack: Dungeons And Taverns",
+        "url": "https://modrinth.com/datapack/dungeons-and-taverns"
+      },
+      {
+        "name": "Modrinth Data Pack: Blazeandcaves Advancements Pack",
+        "url": "https://modrinth.com/datapack/blazeandcaves-advancements-pack"
+      },
+      {
+        "name": "Modrinth Data Pack: Timber",
+        "url": "https://modrinth.com/datapack/timber"
+      },
+      {
+        "name": "Modrinth Data Pack: Veinminer",
+        "url": "https://modrinth.com/datapack/veinminer"
+      },
+      {
+        "name": "Modrinth Data Pack: Gravestones",
+        "url": "https://modrinth.com/datapack/gravestones"
+      },
+      {
+        "name": "Modrinth Data Pack: More Mob Heads",
+        "url": "https://modrinth.com/datapack/more-mob-heads"
+      },
+      {
+        "name": "Modrinth Data Pack: Player Head Drops",
+        "url": "https://modrinth.com/datapack/player-head-drops"
+      },
+      {
+        "name": "Modrinth Data Pack: Armor Statues",
+        "url": "https://modrinth.com/datapack/armor-statues"
+      },
+      {
+        "name": "Modrinth Data Pack: Wandering Trades",
+        "url": "https://modrinth.com/datapack/wandering-trades"
+      },
+      {
+        "name": "Modrinth Data Pack: Anti Enderman Grief",
+        "url": "https://modrinth.com/datapack/anti-enderman-grief"
+      },
+      {
+        "name": "Modrinth Data Pack: Multiplayer Sleep",
+        "url": "https://modrinth.com/datapack/multiplayer-sleep"
+      },
+      {
+        "name": "Modrinth Data Pack: Coordinates Hud",
+        "url": "https://modrinth.com/datapack/coordinates-hud"
+      },
+      {
+        "name": "Modrinth Data Pack: Durability Ping",
+        "url": "https://modrinth.com/datapack/durability-ping"
+      },
+      {
+        "name": "Modrinth Data Pack: Fast Leaf Decay",
+        "url": "https://modrinth.com/datapack/fast-leaf-decay"
+      },
+      {
+        "name": "Modrinth Data Pack: Double Shulker Shells",
+        "url": "https://modrinth.com/datapack/double-shulker-shells"
+      },
+      {
+        "name": "Modrinth Data Pack: Dragon Drops",
+        "url": "https://modrinth.com/datapack/dragon-drops"
+      },
+      {
+        "name": "Modrinth Data Pack: Silky Spawners",
+        "url": "https://modrinth.com/datapack/silky-spawners"
+      },
+      {
+        "name": "Modrinth Data Pack: Uncraftables",
+        "url": "https://modrinth.com/datapack/uncraftables"
+      },
+      {
+        "name": "Modrinth Data Pack: Custom Villager Shops",
+        "url": "https://modrinth.com/datapack/custom-villager-shops"
+      },
+      {
+        "name": "Modrinth Data Pack: Homes",
+        "url": "https://modrinth.com/datapack/homes"
+      },
+      {
+        "name": "Modrinth Data Pack: Tpa",
+        "url": "https://modrinth.com/datapack/tpa"
+      },
+      {
+        "name": "Modrinth Data Pack: Back",
+        "url": "https://modrinth.com/datapack/back"
+      }
+    ],
+    "Сайты с скачиваниями": [
+      {
+        "name": "Modrinth Shaders",
+        "url": "https://modrinth.com/shaders"
+      },
+      {
+        "name": "Modrinth Plugins",
+        "url": "https://modrinth.com/plugins"
+      },
+      {
+        "name": "Modrinth Resource Packs",
+        "url": "https://modrinth.com/resourcepacks"
+      },
+      {
+        "name": "Modrinth Data Packs",
+        "url": "https://modrinth.com/datapacks"
+      },
+      {
+        "name": "Modrinth Modpacks",
+        "url": "https://modrinth.com/modpacks"
+      },
+      {
+        "name": "CurseForge (Моды, Сборки, Миры)",
+        "url": "https://curseforge.com/minecraft"
+      },
+      {
+        "name": "CurseForge Bedrock",
+        "url": "https://curseforge.com/minecraft-bedrock"
+      },
+      {
+        "name": "Draftout Mod (Minecraft Club RU)",
+        "url": "https://minecraft-club.ru/mods/draftout"
+      },
+      {
+        "name": "ModGrade",
+        "url": "https://modgrade.com"
+      },
+      {
+        "name": "ModBay",
+        "url": "https://modbay.org"
+      },
+      {
+        "name": "MCreator",
+        "url": "https://mcreator.net"
+      },
+      {
+        "name": "MCArchive (Alpha/Beta моды)",
+        "url": "https://mcarchive.net"
+      },
+      {
+        "name": "Omniarchive (Старые версии)",
+        "url": "https://omniarchive.uk"
+      },
+      {
+        "name": "BetaCraft (Alpha/Beta)",
+        "url": "https://betacraft.uk"
+      },
+      {
+        "name": "Feed The Beast (FTB)",
+        "url": "https://feed-the-beast.com/modpacks"
+      },
+      {
+        "name": "Technic Platform",
+        "url": "https://technicpack.net/modpacks"
+      },
+      {
+        "name": "McMod.cn (База модов)",
+        "url": "https://mcmod.cn"
+      },
+      {
+        "name": "MinecraftSix",
+        "url": "https://minecraftsix.com"
+      },
+      {
+        "name": "Minecraft-France",
+        "url": "https://minecraft-france.fr"
+      },
+      {
+        "name": "9Minecraft",
+        "url": "https://9minecraft.net"
+      },
+      {
+        "name": "MCPEDL (Bedrock)",
+        "url": "https://mcpedl.com"
+      },
+      {
+        "name": "Minecraft Club (RU 85 000+ модов)",
+        "url": "https://minecraft-club.ru"
+      },
+      {
+        "name": "Minecraft-Inside (RU)",
+        "url": "https://minecraft-inside.ru"
+      },
+      {
+        "name": "Ru-Minecraft (RU)",
+        "url": "https://ru-minecraft.ru"
+      },
+      {
+        "name": "Mincrafts.net (RU)",
+        "url": "https://mincrafts.net"
+      },
+      {
+        "name": "Mine-Craft.ru (RU)",
+        "url": "https://mine-craft.ru"
+      },
+      {
+        "name": "Bendercraft (RU)",
+        "url": "https://bendercraft.ru"
+      },
+      {
+        "name": "Geroncraft (RU)",
+        "url": "https://geroncraft.ru"
+      },
+      {
+        "name": "Minecraft-Mod.ru (RU)",
+        "url": "https://minecraft-mod.ru"
+      },
+      {
+        "name": "Minecraft10.net (RU)",
+        "url": "https://minecraft10.net"
+      },
+      {
+        "name": "Minecraft-Book.ru (RU)",
+        "url": "https://minecraft-book.ru"
+      },
+      {
+        "name": "McPeHub",
+        "url": "https://mcpehub.org"
+      },
+      {
+        "name": "ModBase (RU)",
+        "url": "https://modbase.ru"
+      },
+      {
+        "name": "MineZone (RU)",
+        "url": "https://minezone.pro"
+      },
+      {
+        "name": "10Minecraft (RU)",
+        "url": "https://10minecraft.ru"
+      },
+      {
+        "name": "TLauncher Mods Catalog",
+        "url": "https://tlauncher.org/ru/mods/"
       },
       {
         "name": "Hangar (Плагины PaperMC)",
@@ -1201,6 +2095,1806 @@
       {
         "name": "Sponge Ore (Плагины Sponge)",
         "url": "https://ore.spongepowered.org"
+      },
+      {
+        "name": "Modrinth Mod: Sodium",
+        "url": "https://modrinth.com/mod/sodium"
+      },
+      {
+        "name": "Modrinth Mod: Lithium",
+        "url": "https://modrinth.com/mod/lithium"
+      },
+      {
+        "name": "Modrinth Mod: Iris",
+        "url": "https://modrinth.com/mod/iris"
+      },
+      {
+        "name": "Modrinth Mod: Phosphor",
+        "url": "https://modrinth.com/mod/phosphor"
+      },
+      {
+        "name": "Modrinth Mod: Starlight",
+        "url": "https://modrinth.com/mod/starlight"
+      },
+      {
+        "name": "Modrinth Mod: Ferrite Core",
+        "url": "https://modrinth.com/mod/ferrite-core"
+      },
+      {
+        "name": "Modrinth Mod: Modernfix",
+        "url": "https://modrinth.com/mod/modernfix"
+      },
+      {
+        "name": "Modrinth Mod: Immediatelyfast",
+        "url": "https://modrinth.com/mod/immediatelyfast"
+      },
+      {
+        "name": "Modrinth Mod: Entityculling",
+        "url": "https://modrinth.com/mod/entityculling"
+      },
+      {
+        "name": "Modrinth Mod: Modmenu",
+        "url": "https://modrinth.com/mod/modmenu"
+      },
+      {
+        "name": "Modrinth Mod: Fabric Api",
+        "url": "https://modrinth.com/mod/fabric-api"
+      },
+      {
+        "name": "Modrinth Mod: Cloth Config",
+        "url": "https://modrinth.com/mod/cloth-config"
+      },
+      {
+        "name": "Modrinth Mod: Architectury Api",
+        "url": "https://modrinth.com/mod/architectury-api"
+      },
+      {
+        "name": "Modrinth Mod: Jei",
+        "url": "https://modrinth.com/mod/jei"
+      },
+      {
+        "name": "Modrinth Mod: Rei",
+        "url": "https://modrinth.com/mod/rei"
+      },
+      {
+        "name": "Modrinth Mod: Emi",
+        "url": "https://modrinth.com/mod/emi"
+      },
+      {
+        "name": "Modrinth Mod: Jade",
+        "url": "https://modrinth.com/mod/jade"
+      },
+      {
+        "name": "Modrinth Mod: Wthit",
+        "url": "https://modrinth.com/mod/wthit"
+      },
+      {
+        "name": "Modrinth Mod: Xaeros Minimap",
+        "url": "https://modrinth.com/mod/xaeros-minimap"
+      },
+      {
+        "name": "Modrinth Mod: Xaeros World Map",
+        "url": "https://modrinth.com/mod/xaeros-world-map"
+      },
+      {
+        "name": "Modrinth Mod: Journeymap",
+        "url": "https://modrinth.com/mod/journeymap"
+      },
+      {
+        "name": "Modrinth Mod: Appleskin",
+        "url": "https://modrinth.com/mod/appleskin"
+      },
+      {
+        "name": "Modrinth Mod: Mouse Tweaks",
+        "url": "https://modrinth.com/mod/mouse-tweaks"
+      },
+      {
+        "name": "Modrinth Mod: Inventory Profiles Next",
+        "url": "https://modrinth.com/mod/inventory-profiles-next"
+      },
+      {
+        "name": "Modrinth Mod: Litematica",
+        "url": "https://modrinth.com/mod/litematica"
+      },
+      {
+        "name": "Modrinth Mod: Tweakeroo",
+        "url": "https://modrinth.com/mod/tweakeroo"
+      },
+      {
+        "name": "Modrinth Mod: Minihud",
+        "url": "https://modrinth.com/mod/minihud"
+      },
+      {
+        "name": "Modrinth Mod: Malilib",
+        "url": "https://modrinth.com/mod/malilib"
+      },
+      {
+        "name": "Modrinth Mod: Item Scroller",
+        "url": "https://modrinth.com/mod/item-scroller"
+      },
+      {
+        "name": "Modrinth Mod: Carpet",
+        "url": "https://modrinth.com/mod/carpet"
+      },
+      {
+        "name": "Modrinth Mod: Carpet Extra",
+        "url": "https://modrinth.com/mod/carpet-extra"
+      },
+      {
+        "name": "Modrinth Mod: Worldedit",
+        "url": "https://modrinth.com/mod/worldedit"
+      },
+      {
+        "name": "Modrinth Mod: Axiom",
+        "url": "https://modrinth.com/mod/axiom"
+      },
+      {
+        "name": "Modrinth Mod: Create",
+        "url": "https://modrinth.com/mod/create"
+      },
+      {
+        "name": "Modrinth Mod: Botania",
+        "url": "https://modrinth.com/mod/botania"
+      },
+      {
+        "name": "Modrinth Mod: Mekanism",
+        "url": "https://modrinth.com/mod/mekanism"
+      },
+      {
+        "name": "Modrinth Mod: Thermal Expansion",
+        "url": "https://modrinth.com/mod/thermal-expansion"
+      },
+      {
+        "name": "Modrinth Mod: Applied Energistics 2",
+        "url": "https://modrinth.com/mod/applied-energistics-2"
+      },
+      {
+        "name": "Modrinth Mod: Refined Storage",
+        "url": "https://modrinth.com/mod/refined-storage"
+      },
+      {
+        "name": "Modrinth Mod: Twilight Forest",
+        "url": "https://modrinth.com/mod/twilight-forest"
+      },
+      {
+        "name": "Modrinth Mod: Aether",
+        "url": "https://modrinth.com/mod/aether"
+      },
+      {
+        "name": "Modrinth Mod: Biomes O Plenty",
+        "url": "https://modrinth.com/mod/biomes-o-plenty"
+      },
+      {
+        "name": "Modrinth Mod: Terralith",
+        "url": "https://modrinth.com/mod/terralith"
+      },
+      {
+        "name": "Modrinth Mod: Incendium",
+        "url": "https://modrinth.com/mod/incendium"
+      },
+      {
+        "name": "Modrinth Mod: Nullscape",
+        "url": "https://modrinth.com/mod/nullscape"
+      },
+      {
+        "name": "Modrinth Mod: Farmers Delight",
+        "url": "https://modrinth.com/mod/farmers-delight"
+      },
+      {
+        "name": "Modrinth Mod: Alexs Mobs",
+        "url": "https://modrinth.com/mod/alexs-mobs"
+      },
+      {
+        "name": "Modrinth Mod: Ice And Fire",
+        "url": "https://modrinth.com/mod/ice-and-fire"
+      },
+      {
+        "name": "Modrinth Mod: Quark",
+        "url": "https://modrinth.com/mod/quark"
+      },
+      {
+        "name": "Modrinth Mod: Supplementaries",
+        "url": "https://modrinth.com/mod/supplementaries"
+      },
+      {
+        "name": "Modrinth Mod: Immersive Engineering",
+        "url": "https://modrinth.com/mod/immersive-engineering"
+      },
+      {
+        "name": "Modrinth Mod: Tinkers Construct",
+        "url": "https://modrinth.com/mod/tinkers-construct"
+      },
+      {
+        "name": "Modrinth Mod: Blood Magic",
+        "url": "https://modrinth.com/mod/blood-magic"
+      },
+      {
+        "name": "Modrinth Mod: Thaumcraft",
+        "url": "https://modrinth.com/mod/thaumcraft"
+      },
+      {
+        "name": "Modrinth Mod: Industrial Craft",
+        "url": "https://modrinth.com/mod/industrial-craft"
+      },
+      {
+        "name": "Modrinth Mod: Buildcraft",
+        "url": "https://modrinth.com/mod/buildcraft"
+      },
+      {
+        "name": "Modrinth Mod: Forestry",
+        "url": "https://modrinth.com/mod/forestry"
+      },
+      {
+        "name": "Modrinth Mod: Ender Io",
+        "url": "https://modrinth.com/mod/ender-io"
+      },
+      {
+        "name": "Modrinth Mod: Draconic Evolution",
+        "url": "https://modrinth.com/mod/draconic-evolution"
+      },
+      {
+        "name": "Modrinth Mod: Projecte",
+        "url": "https://modrinth.com/mod/projecte"
+      },
+      {
+        "name": "Modrinth Mod: Mystical Agriculture",
+        "url": "https://modrinth.com/mod/mystical-agriculture"
+      },
+      {
+        "name": "Modrinth Mod: Productive Bees",
+        "url": "https://modrinth.com/mod/productive-bees"
+      },
+      {
+        "name": "Modrinth Mod: Ars Nouveau",
+        "url": "https://modrinth.com/mod/ars-nouveau"
+      },
+      {
+        "name": "Modrinth Mod: Cobblemon",
+        "url": "https://modrinth.com/mod/cobblemon"
+      },
+      {
+        "name": "Modrinth Mod: Pixelmon",
+        "url": "https://modrinth.com/mod/pixelmon"
+      },
+      {
+        "name": "Modrinth Mod: Voicechat",
+        "url": "https://modrinth.com/mod/voicechat"
+      },
+      {
+        "name": "Modrinth Mod: Plasmo Voice",
+        "url": "https://modrinth.com/mod/plasmo-voice"
+      },
+      {
+        "name": "Modrinth Mod: Distant Horizons",
+        "url": "https://modrinth.com/mod/distant-horizons"
+      },
+      {
+        "name": "Modrinth Mod: Bobby",
+        "url": "https://modrinth.com/mod/bobby"
+      },
+      {
+        "name": "Modrinth Mod: Chunky",
+        "url": "https://modrinth.com/mod/chunky"
+      },
+      {
+        "name": "Modrinth Mod: Spark",
+        "url": "https://modrinth.com/mod/spark"
+      },
+      {
+        "name": "Modrinth Mod: Krypton",
+        "url": "https://modrinth.com/mod/krypton"
+      },
+      {
+        "name": "Modrinth Mod: Lazydfu",
+        "url": "https://modrinth.com/mod/lazydfu"
+      },
+      {
+        "name": "Modrinth Mod: Dynamic Fps",
+        "url": "https://modrinth.com/mod/dynamic-fps"
+      },
+      {
+        "name": "Modrinth Mod: Entity Texture Features",
+        "url": "https://modrinth.com/mod/entity-texture-features"
+      },
+      {
+        "name": "Modrinth Mod: Entity Model Features",
+        "url": "https://modrinth.com/mod/entity-model-features"
+      },
+      {
+        "name": "Modrinth Mod: Continuity",
+        "url": "https://modrinth.com/mod/continuity"
+      },
+      {
+        "name": "Modrinth Mod: Indium",
+        "url": "https://modrinth.com/mod/indium"
+      },
+      {
+        "name": "Modrinth Mod: Reeses Sodium Options",
+        "url": "https://modrinth.com/mod/reeses-sodium-options"
+      },
+      {
+        "name": "Modrinth Mod: Sodium Extra",
+        "url": "https://modrinth.com/mod/sodium-extra"
+      },
+      {
+        "name": "Modrinth Mod: Zoomify",
+        "url": "https://modrinth.com/mod/zoomify"
+      },
+      {
+        "name": "Modrinth Mod: Ok Zoomer",
+        "url": "https://modrinth.com/mod/ok-zoomer"
+      },
+      {
+        "name": "Modrinth Mod: Logical Zoom",
+        "url": "https://modrinth.com/mod/logical-zoom"
+      },
+      {
+        "name": "Modrinth Mod: Wi Zoom",
+        "url": "https://modrinth.com/mod/wi-zoom"
+      },
+      {
+        "name": "Modrinth Mod: Freecam",
+        "url": "https://modrinth.com/mod/freecam"
+      },
+      {
+        "name": "Modrinth Mod: Replaymod",
+        "url": "https://modrinth.com/mod/replaymod"
+      },
+      {
+        "name": "Modrinth Mod: Flashback",
+        "url": "https://modrinth.com/mod/flashback"
+      },
+      {
+        "name": "Modrinth Mod: Iris Flywheel Compat",
+        "url": "https://modrinth.com/mod/iris-flywheel-compat"
+      },
+      {
+        "name": "Modrinth Mod: Sound Physics Remastered",
+        "url": "https://modrinth.com/mod/sound-physics-remastered"
+      },
+      {
+        "name": "Modrinth Mod: Presence Footsteps",
+        "url": "https://modrinth.com/mod/presence-footsteps"
+      },
+      {
+        "name": "Modrinth Mod: Ambient Sounds",
+        "url": "https://modrinth.com/mod/ambient-sounds"
+      },
+      {
+        "name": "Modrinth Mod: Visuality",
+        "url": "https://modrinth.com/mod/visuality"
+      },
+      {
+        "name": "Modrinth Mod: Falling Leaves",
+        "url": "https://modrinth.com/mod/falling-leaves"
+      },
+      {
+        "name": "Modrinth Mod: Eating Animation",
+        "url": "https://modrinth.com/mod/eating-animation"
+      },
+      {
+        "name": "Modrinth Mod: 3D Skin Layers",
+        "url": "https://modrinth.com/mod/3d-skin-layers"
+      },
+      {
+        "name": "Modrinth Mod: Not Enough Animations",
+        "url": "https://modrinth.com/mod/not-enough-animations"
+      },
+      {
+        "name": "Modrinth Mod: First Person Model",
+        "url": "https://modrinth.com/mod/first-person-model"
+      },
+      {
+        "name": "Modrinth Mod: Betterf3",
+        "url": "https://modrinth.com/mod/betterf3"
+      },
+      {
+        "name": "Modrinth Mod: Controlling",
+        "url": "https://modrinth.com/mod/controlling"
+      },
+      {
+        "name": "Modrinth Mod: Searchables",
+        "url": "https://modrinth.com/mod/searchables"
+      },
+      {
+        "name": "Modrinth Mod: Shulkerboxtooltip",
+        "url": "https://modrinth.com/mod/shulkerboxtooltip"
+      },
+      {
+        "name": "Modrinth Mod: Durability Tooltip",
+        "url": "https://modrinth.com/mod/durability-tooltip"
+      },
+      {
+        "name": "Modrinth Mod: Light Overlay",
+        "url": "https://modrinth.com/mod/light-overlay"
+      },
+      {
+        "name": "Modrinth Mod: Lambdynamiclights",
+        "url": "https://modrinth.com/mod/lambdynamiclights"
+      },
+      {
+        "name": "Modrinth Mod: Cit Resewn",
+        "url": "https://modrinth.com/mod/cit-resewn"
+      },
+      {
+        "name": "Modrinth Mod: Animatica",
+        "url": "https://modrinth.com/mod/animatica"
+      },
+      {
+        "name": "Modrinth Mod: Puzzle",
+        "url": "https://modrinth.com/mod/puzzle"
+      },
+      {
+        "name": "Modrinth Mod: Fabricskyboxes",
+        "url": "https://modrinth.com/mod/fabricskyboxes"
+      },
+      {
+        "name": "Modrinth Mod: Moreculling",
+        "url": "https://modrinth.com/mod/moreculling"
+      },
+      {
+        "name": "Modrinth Mod: C2Me Fabric",
+        "url": "https://modrinth.com/mod/c2me-fabric"
+      },
+      {
+        "name": "Modrinth Mod: Noisium",
+        "url": "https://modrinth.com/mod/noisium"
+      },
+      {
+        "name": "Modrinth Mod: Servercore",
+        "url": "https://modrinth.com/mod/servercore"
+      },
+      {
+        "name": "Modrinth Mod: Alternate Current",
+        "url": "https://modrinth.com/mod/alternate-current"
+      },
+      {
+        "name": "Modrinth Mod: Vmp Fabric",
+        "url": "https://modrinth.com/mod/vmp-fabric"
+      },
+      {
+        "name": "Modrinth Mod: Threadtweak",
+        "url": "https://modrinth.com/mod/threadtweak"
+      },
+      {
+        "name": "Modrinth Mod: Debugify",
+        "url": "https://modrinth.com/mod/debugify"
+      },
+      {
+        "name": "Modrinth Mod: Memoryleakfix",
+        "url": "https://modrinth.com/mod/memoryleakfix"
+      },
+      {
+        "name": "Modrinth Mod: Fastload",
+        "url": "https://modrinth.com/mod/fastload"
+      },
+      {
+        "name": "Modrinth Mod: Ksyxis",
+        "url": "https://modrinth.com/mod/ksyxis"
+      },
+      {
+        "name": "Modrinth Mod: Language Reload",
+        "url": "https://modrinth.com/mod/language-reload"
+      },
+      {
+        "name": "Modrinth Mod: No Chat Reports",
+        "url": "https://modrinth.com/mod/no-chat-reports"
+      },
+      {
+        "name": "Modrinth Mod: Auth Me",
+        "url": "https://modrinth.com/mod/auth-me"
+      },
+      {
+        "name": "Modrinth Mod: Ias",
+        "url": "https://modrinth.com/mod/ias"
+      },
+      {
+        "name": "Modrinth Mod: Essential",
+        "url": "https://modrinth.com/mod/essential"
+      },
+      {
+        "name": "Modrinth Mod: Seedqueue",
+        "url": "https://modrinth.com/mod/seedqueue"
+      },
+      {
+        "name": "Modrinth Mod: Standardsettings",
+        "url": "https://modrinth.com/mod/standardsettings"
+      },
+      {
+        "name": "Modrinth Mod: Speedrunigt",
+        "url": "https://modrinth.com/mod/speedrunigt"
+      },
+      {
+        "name": "Modrinth Mod: Atum",
+        "url": "https://modrinth.com/mod/atum"
+      },
+      {
+        "name": "Modrinth Mod: Antiresourcereload",
+        "url": "https://modrinth.com/mod/antiresourcereload"
+      },
+      {
+        "name": "Modrinth Mod: Worldpreview",
+        "url": "https://modrinth.com/mod/worldpreview"
+      },
+      {
+        "name": "Modrinth Mod: Viafabric",
+        "url": "https://modrinth.com/mod/viafabric"
+      },
+      {
+        "name": "Modrinth Mod: Viafabricplus",
+        "url": "https://modrinth.com/mod/viafabricplus"
+      },
+      {
+        "name": "Modrinth Mod: Waystones",
+        "url": "https://modrinth.com/mod/waystones"
+      },
+      {
+        "name": "Modrinth Mod: E4Mc",
+        "url": "https://modrinth.com/mod/e4mc"
+      },
+      {
+        "name": "Modrinth Mod: World Host",
+        "url": "https://modrinth.com/mod/world-host"
+      },
+      {
+        "name": "Modrinth Mod: Origins",
+        "url": "https://modrinth.com/mod/origins"
+      },
+      {
+        "name": "Modrinth Mod: Pehkui",
+        "url": "https://modrinth.com/mod/pehkui"
+      },
+      {
+        "name": "Modrinth Mod: Balm",
+        "url": "https://modrinth.com/mod/balm"
+      },
+      {
+        "name": "Modrinth Mod: Bookshelf",
+        "url": "https://modrinth.com/mod/bookshelf"
+      },
+      {
+        "name": "Modrinth Mod: Curios",
+        "url": "https://modrinth.com/mod/curios"
+      },
+      {
+        "name": "Modrinth Mod: Trinkets",
+        "url": "https://modrinth.com/mod/trinkets"
+      },
+      {
+        "name": "Modrinth Mod: Geckolib",
+        "url": "https://modrinth.com/mod/geckolib"
+      },
+      {
+        "name": "Modrinth Mod: Patchouli",
+        "url": "https://modrinth.com/mod/patchouli"
+      },
+      {
+        "name": "Modrinth Mod: Citadel",
+        "url": "https://modrinth.com/mod/citadel"
+      },
+      {
+        "name": "Modrinth Mod: Flywheel",
+        "url": "https://modrinth.com/mod/flywheel"
+      },
+      {
+        "name": "Modrinth Mod: Botarium",
+        "url": "https://modrinth.com/mod/botarium"
+      },
+      {
+        "name": "Modrinth Mod: Cardinal Components Api",
+        "url": "https://modrinth.com/mod/cardinal-components-api"
+      },
+      {
+        "name": "Modrinth Mod: Yacl",
+        "url": "https://modrinth.com/mod/yacl"
+      },
+      {
+        "name": "Modrinth Mod: Midnightlib",
+        "url": "https://modrinth.com/mod/midnightlib"
+      },
+      {
+        "name": "Modrinth Mod: Owo Lib",
+        "url": "https://modrinth.com/mod/owo-lib"
+      },
+      {
+        "name": "Modrinth Mod: Cicada",
+        "url": "https://modrinth.com/mod/cicada"
+      },
+      {
+        "name": "Modrinth Mod: Collective",
+        "url": "https://modrinth.com/mod/collective"
+      },
+      {
+        "name": "Modrinth Mod: Architectury",
+        "url": "https://modrinth.com/mod/architectury"
+      },
+      {
+        "name": "Modrinth Mod: Kotlin For Forge",
+        "url": "https://modrinth.com/mod/kotlin-for-forge"
+      },
+      {
+        "name": "Modrinth Mod: Fabric Language Kotlin",
+        "url": "https://modrinth.com/mod/fabric-language-kotlin"
+      },
+      {
+        "name": "Modrinth Mod: Placebo",
+        "url": "https://modrinth.com/mod/placebo"
+      },
+      {
+        "name": "Modrinth Mod: Moonlight",
+        "url": "https://modrinth.com/mod/moonlight"
+      },
+      {
+        "name": "Modrinth Mod: Selene",
+        "url": "https://modrinth.com/mod/selene"
+      },
+      {
+        "name": "Modrinth Mod: Blueprint",
+        "url": "https://modrinth.com/mod/blueprint"
+      },
+      {
+        "name": "Modrinth Mod: Valhelsia Core",
+        "url": "https://modrinth.com/mod/valhelsia-core"
+      },
+      {
+        "name": "Modrinth Mod: Structure Gel Api",
+        "url": "https://modrinth.com/mod/structure-gel-api"
+      },
+      {
+        "name": "Modrinth Mod: Azurelib",
+        "url": "https://modrinth.com/mod/azurelib"
+      },
+      {
+        "name": "Modrinth Mod: Smartbrainlib",
+        "url": "https://modrinth.com/mod/smartbrainlib"
+      },
+      {
+        "name": "Modrinth Mod: Resourceful Lib",
+        "url": "https://modrinth.com/mod/resourceful-lib"
+      },
+      {
+        "name": "Modrinth Mod: Resourceful Config",
+        "url": "https://modrinth.com/mod/resourceful-config"
+      },
+      {
+        "name": "Modrinth Mod: Supermartijn642Corelib",
+        "url": "https://modrinth.com/mod/supermartijn642corelib"
+      },
+      {
+        "name": "Modrinth Mod: Supermartijn642Configlib",
+        "url": "https://modrinth.com/mod/supermartijn642configlib"
+      },
+      {
+        "name": "Modrinth Mod: Konkrete",
+        "url": "https://modrinth.com/mod/konkrete"
+      },
+      {
+        "name": "Modrinth Mod: Fancymenu",
+        "url": "https://modrinth.com/mod/fancymenu"
+      },
+      {
+        "name": "Modrinth Mod: Drippyloadingscreen",
+        "url": "https://modrinth.com/mod/drippyloadingscreen"
+      },
+      {
+        "name": "Modrinth Mod: Auudio",
+        "url": "https://modrinth.com/mod/auudio"
+      },
+      {
+        "name": "Modrinth Mod: Panoramica",
+        "url": "https://modrinth.com/mod/panoramica"
+      },
+      {
+        "name": "Modrinth Mod: Notenoughcrashes",
+        "url": "https://modrinth.com/mod/notenoughcrashes"
+      },
+      {
+        "name": "Modrinth Mod: Crash Assistant",
+        "url": "https://modrinth.com/mod/crash-assistant"
+      },
+      {
+        "name": "Modrinth Mod: Observable",
+        "url": "https://modrinth.com/mod/observable"
+      },
+      {
+        "name": "Modrinth Mod: Spark Fabric",
+        "url": "https://modrinth.com/mod/spark-fabric"
+      },
+      {
+        "name": "Modrinth Mod: Neruina",
+        "url": "https://modrinth.com/mod/neruina"
+      },
+      {
+        "name": "Modrinth Mod: Packet Fixer",
+        "url": "https://modrinth.com/mod/packet-fixer"
+      },
+      {
+        "name": "Modrinth Mod: Connectivity",
+        "url": "https://modrinth.com/mod/connectivity"
+      },
+      {
+        "name": "Modrinth Mod: Clumps",
+        "url": "https://modrinth.com/mod/clumps"
+      },
+      {
+        "name": "Modrinth Mod: Fastworkbench",
+        "url": "https://modrinth.com/mod/fastworkbench"
+      },
+      {
+        "name": "Modrinth Mod: Fastfurnace",
+        "url": "https://modrinth.com/mod/fastfurnace"
+      },
+      {
+        "name": "Modrinth Mod: Ai Improvements",
+        "url": "https://modrinth.com/mod/ai-improvements"
+      },
+      {
+        "name": "Modrinth Mod: Badpackets",
+        "url": "https://modrinth.com/mod/badpackets"
+      },
+      {
+        "name": "Modrinth Mod: Ftb Library",
+        "url": "https://modrinth.com/mod/ftb-library"
+      },
+      {
+        "name": "Modrinth Mod: Ftb Chunks",
+        "url": "https://modrinth.com/mod/ftb-chunks"
+      },
+      {
+        "name": "Modrinth Mod: Ftb Quests",
+        "url": "https://modrinth.com/mod/ftb-quests"
+      },
+      {
+        "name": "Modrinth Mod: Ftb Teams",
+        "url": "https://modrinth.com/mod/ftb-teams"
+      },
+      {
+        "name": "Modrinth Mod: Ftb Ultimine",
+        "url": "https://modrinth.com/mod/ftb-ultimine"
+      },
+      {
+        "name": "Modrinth Mod: Polymorph",
+        "url": "https://modrinth.com/mod/polymorph"
+      },
+      {
+        "name": "Modrinth Mod: Lootr",
+        "url": "https://modrinth.com/mod/lootr"
+      },
+      {
+        "name": "Modrinth Mod: Sophisticated Backpacks",
+        "url": "https://modrinth.com/mod/sophisticated-backpacks"
+      },
+      {
+        "name": "Modrinth Mod: Sophisticated Storage",
+        "url": "https://modrinth.com/mod/sophisticated-storage"
+      },
+      {
+        "name": "Modrinth Mod: Storage Drawers",
+        "url": "https://modrinth.com/mod/storage-drawers"
+      },
+      {
+        "name": "Modrinth Mod: Functional Storage",
+        "url": "https://modrinth.com/mod/functional-storage"
+      },
+      {
+        "name": "Modrinth Mod: Toms Storage",
+        "url": "https://modrinth.com/mod/toms-storage"
+      },
+      {
+        "name": "Modrinth Mod: Iron Chests",
+        "url": "https://modrinth.com/mod/iron-chests"
+      },
+      {
+        "name": "Modrinth Mod: Travelers Backpack",
+        "url": "https://modrinth.com/mod/travelers-backpack"
+      },
+      {
+        "name": "Modrinth Mod: Comforts",
+        "url": "https://modrinth.com/mod/comforts"
+      },
+      {
+        "name": "Modrinth Mod: Natures Compass",
+        "url": "https://modrinth.com/mod/natures-compass"
+      },
+      {
+        "name": "Modrinth Mod: Explorers Compass",
+        "url": "https://modrinth.com/mod/explorers-compass"
+      },
+      {
+        "name": "Modrinth Mod: Waystones Fabric",
+        "url": "https://modrinth.com/mod/waystones-fabric"
+      },
+      {
+        "name": "Modrinth Mod: Xp Tome",
+        "url": "https://modrinth.com/mod/xp-tome"
+      },
+      {
+        "name": "Modrinth Mod: Enchantment Descriptions",
+        "url": "https://modrinth.com/mod/enchantment-descriptions"
+      },
+      {
+        "name": "Modrinth Mod: Attributefix",
+        "url": "https://modrinth.com/mod/attributefix"
+      },
+      {
+        "name": "Modrinth Mod: Max Health Fix",
+        "url": "https://modrinth.com/mod/max-health-fix"
+      },
+      {
+        "name": "Modrinth Mod: Just Enough Resources Jer",
+        "url": "https://modrinth.com/mod/just-enough-resources-jer"
+      },
+      {
+        "name": "Modrinth Mod: Just Enough Professions Jep",
+        "url": "https://modrinth.com/mod/just-enough-professions-jep"
+      },
+      {
+        "name": "Modrinth Mod: Controlling Fabric",
+        "url": "https://modrinth.com/mod/controlling-fabric"
+      },
+      {
+        "name": "Modrinth Mod: Toast Control",
+        "url": "https://modrinth.com/mod/toast-control"
+      },
+      {
+        "name": "Modrinth Mod: No Telemetry",
+        "url": "https://modrinth.com/mod/no-telemetry"
+      },
+      {
+        "name": "Modrinth Mod: Model Gap Fix",
+        "url": "https://modrinth.com/mod/model-gap-fix"
+      },
+      {
+        "name": "Modrinth Mod: Smooth Boot",
+        "url": "https://modrinth.com/mod/smooth-boot"
+      },
+      {
+        "name": "Modrinth Mod: Lazy Language Loader",
+        "url": "https://modrinth.com/mod/lazy-language-loader"
+      },
+      {
+        "name": "Modrinth Mod: Farsight",
+        "url": "https://modrinth.com/mod/farsight"
+      },
+      {
+        "name": "Modrinth Mod: Let Me Despawn",
+        "url": "https://modrinth.com/mod/let-me-despawn"
+      },
+      {
+        "name": "Modrinth Mod: Does Potato Tick",
+        "url": "https://modrinth.com/mod/does-potato-tick"
+      },
+      {
+        "name": "Modrinth Mod: Radium",
+        "url": "https://modrinth.com/mod/radium"
+      },
+      {
+        "name": "Modrinth Mod: Canary",
+        "url": "https://modrinth.com/mod/canary"
+      },
+      {
+        "name": "Modrinth Mod: Pluto",
+        "url": "https://modrinth.com/mod/pluto"
+      },
+      {
+        "name": "Modrinth Mod: Saturn",
+        "url": "https://modrinth.com/mod/saturn"
+      },
+      {
+        "name": "Modrinth Mod: Xenon",
+        "url": "https://modrinth.com/mod/xenon"
+      },
+      {
+        "name": "Modrinth Mod: Embeddium",
+        "url": "https://modrinth.com/mod/embeddium"
+      },
+      {
+        "name": "Modrinth Mod: Oculus",
+        "url": "https://modrinth.com/mod/oculus"
+      },
+      {
+        "name": "Modrinth Mod: Rubidium",
+        "url": "https://modrinth.com/mod/rubidium"
+      },
+      {
+        "name": "Modrinth Mod: Textrues Embeddium Options",
+        "url": "https://modrinth.com/mod/textrues-embeddium-options"
+      },
+      {
+        "name": "Modrinth Mod: Embeddium Extra",
+        "url": "https://modrinth.com/mod/embeddium-extra"
+      },
+      {
+        "name": "Modrinth Mod: Magnesium",
+        "url": "https://modrinth.com/mod/magnesium"
+      },
+      {
+        "name": "Modrinth Mod: Chlorine",
+        "url": "https://modrinth.com/mod/chlorine"
+      },
+      {
+        "name": "Modrinth Mod: Sulfuric",
+        "url": "https://modrinth.com/mod/sulfuric"
+      },
+      {
+        "name": "Modrinth Mod: Helium",
+        "url": "https://modrinth.com/mod/helium"
+      },
+      {
+        "name": "Modrinth Mod: Roadrunner",
+        "url": "https://modrinth.com/mod/roadrunner"
+      },
+      {
+        "name": "Modrinth Mod: Lazy Dfu Forge",
+        "url": "https://modrinth.com/mod/lazy-dfu-forge"
+      },
+      {
+        "name": "Modrinth Mod: Alexs Caves",
+        "url": "https://modrinth.com/mod/alexs-caves"
+      },
+      {
+        "name": "Modrinth Mod: Aquaculture",
+        "url": "https://modrinth.com/mod/aquaculture"
+      },
+      {
+        "name": "Modrinth Mod: Artifacts",
+        "url": "https://modrinth.com/mod/artifacts"
+      },
+      {
+        "name": "Modrinth Mod: Better Advancements",
+        "url": "https://modrinth.com/mod/better-advancements"
+      },
+      {
+        "name": "Modrinth Mod: Better Combat",
+        "url": "https://modrinth.com/mod/better-combat"
+      },
+      {
+        "name": "Modrinth Mod: Better End",
+        "url": "https://modrinth.com/mod/better-end"
+      },
+      {
+        "name": "Modrinth Mod: Better Nether",
+        "url": "https://modrinth.com/mod/better-nether"
+      },
+      {
+        "name": "Modrinth Mod: Bclib",
+        "url": "https://modrinth.com/mod/bclib"
+      },
+      {
+        "name": "Modrinth Mod: Carry On",
+        "url": "https://modrinth.com/mod/carry-on"
+      },
+      {
+        "name": "Modrinth Mod: Cataclysm",
+        "url": "https://modrinth.com/mod/cataclysm"
+      },
+      {
+        "name": "Modrinth Mod: Chipped",
+        "url": "https://modrinth.com/mod/chipped"
+      },
+      {
+        "name": "Modrinth Mod: Chunk Pregenerator",
+        "url": "https://modrinth.com/mod/chunk-pregenerator"
+      },
+      {
+        "name": "Modrinth Mod: Corpse",
+        "url": "https://modrinth.com/mod/corpse"
+      },
+      {
+        "name": "Modrinth Mod: Cosmetic Armor Reworked",
+        "url": "https://modrinth.com/mod/cosmetic-armor-reworked"
+      },
+      {
+        "name": "Modrinth Mod: Crafttweaker",
+        "url": "https://modrinth.com/mod/crafttweaker"
+      },
+      {
+        "name": "Modrinth Mod: Create Deco",
+        "url": "https://modrinth.com/mod/create-deco"
+      },
+      {
+        "name": "Modrinth Mod: Create Enchantment Industry",
+        "url": "https://modrinth.com/mod/create-enchantment-industry"
+      },
+      {
+        "name": "Modrinth Mod: Create Steam N Rails",
+        "url": "https://modrinth.com/mod/create-steam-n-rails"
+      },
+      {
+        "name": "Modrinth Mod: Croptopia",
+        "url": "https://modrinth.com/mod/croptopia"
+      },
+      {
+        "name": "Modrinth Mod: Ctov",
+        "url": "https://modrinth.com/mod/ctov"
+      },
+      {
+        "name": "Modrinth Mod: Dark Loading Screen",
+        "url": "https://modrinth.com/mod/dark-loading-screen"
+      },
+      {
+        "name": "Modrinth Mod: Decorative Blocks",
+        "url": "https://modrinth.com/mod/decorative-blocks"
+      },
+      {
+        "name": "Modrinth Mod: Deeperdarker",
+        "url": "https://modrinth.com/mod/deeperdarker"
+      },
+      {
+        "name": "Modrinth Mod: Dungeons Arise",
+        "url": "https://modrinth.com/mod/dungeons-arise"
+      },
+      {
+        "name": "Modrinth Mod: Easy Villagers",
+        "url": "https://modrinth.com/mod/easy-villagers"
+      },
+      {
+        "name": "Modrinth Mod: Elytra Slot",
+        "url": "https://modrinth.com/mod/elytra-slot"
+      },
+      {
+        "name": "Modrinth Mod: Endrem",
+        "url": "https://modrinth.com/mod/endrem"
+      },
+      {
+        "name": "Modrinth Mod: Expanded Delight",
+        "url": "https://modrinth.com/mod/expanded-delight"
+      },
+      {
+        "name": "Modrinth Mod: Explorify",
+        "url": "https://modrinth.com/mod/explorify"
+      },
+      {
+        "name": "Modrinth Mod: Extra Origins",
+        "url": "https://modrinth.com/mod/extra-origins"
+      },
+      {
+        "name": "Modrinth Mod: Fallingtree",
+        "url": "https://modrinth.com/mod/fallingtree"
+      },
+      {
+        "name": "Modrinth Mod: Fast Ip Ping",
+        "url": "https://modrinth.com/mod/fast-ip-ping"
+      },
+      {
+        "name": "Modrinth Mod: Feywild",
+        "url": "https://modrinth.com/mod/feywild"
+      },
+      {
+        "name": "Modrinth Mod: Firstperson",
+        "url": "https://modrinth.com/mod/firstperson"
+      },
+      {
+        "name": "Modrinth Mod: Fps Reducer",
+        "url": "https://modrinth.com/mod/fps-reducer"
+      },
+      {
+        "name": "Modrinth Mod: Friends And Foes",
+        "url": "https://modrinth.com/mod/friends-and-foes"
+      },
+      {
+        "name": "Modrinth Mod: Ftb Essentials",
+        "url": "https://modrinth.com/mod/ftb-essentials"
+      },
+      {
+        "name": "Modrinth Mod: Galosphere",
+        "url": "https://modrinth.com/mod/galosphere"
+      },
+      {
+        "name": "Modrinth Mod: Goblin Traders",
+        "url": "https://modrinth.com/mod/goblin-traders"
+      },
+      {
+        "name": "Modrinth Mod: Guard Villagers",
+        "url": "https://modrinth.com/mod/guard-villagers"
+      },
+      {
+        "name": "Modrinth Mod: Handcrafted",
+        "url": "https://modrinth.com/mod/handcrafted"
+      },
+      {
+        "name": "Modrinth Mod: Hearth And Home",
+        "url": "https://modrinth.com/mod/hearth-and-home"
+      },
+      {
+        "name": "Modrinth Mod: Iceberg",
+        "url": "https://modrinth.com/mod/iceberg"
+      },
+      {
+        "name": "Modrinth Mod: Illager Invasion",
+        "url": "https://modrinth.com/mod/illager-invasion"
+      },
+      {
+        "name": "Modrinth Mod: Immersive Aircraft",
+        "url": "https://modrinth.com/mod/immersive-aircraft"
+      },
+      {
+        "name": "Modrinth Mod: Immersive Armors",
+        "url": "https://modrinth.com/mod/immersive-armors"
+      },
+      {
+        "name": "Modrinth Mod: Immersive Melodies",
+        "url": "https://modrinth.com/mod/immersive-melodies"
+      },
+      {
+        "name": "Modrinth Mod: Immersive Paintings",
+        "url": "https://modrinth.com/mod/immersive-paintings"
+      },
+      {
+        "name": "Modrinth Mod: Inventory Hud Plus",
+        "url": "https://modrinth.com/mod/inventory-hud-plus"
+      },
+      {
+        "name": "Modrinth Mod: Item Borders",
+        "url": "https://modrinth.com/mod/item-borders"
+      },
+      {
+        "name": "Modrinth Mod: Jade Addons",
+        "url": "https://modrinth.com/mod/jade-addons"
+      },
+      {
+        "name": "Modrinth Mod: Just Enough Breeding",
+        "url": "https://modrinth.com/mod/just-enough-breeding"
+      },
+      {
+        "name": "Modrinth Mod: Kubejs",
+        "url": "https://modrinth.com/mod/kubejs"
+      },
+      {
+        "name": "Modrinth Mod: Legendary Tooltips",
+        "url": "https://modrinth.com/mod/legendary-tooltips"
+      },
+      {
+        "name": "Modrinth Mod: Let S Do Api",
+        "url": "https://modrinth.com/mod/let-s-do-api"
+      },
+      {
+        "name": "Modrinth Mod: Let S Do Bakery",
+        "url": "https://modrinth.com/mod/let-s-do-bakery"
+      },
+      {
+        "name": "Modrinth Mod: Let S Do Brewery",
+        "url": "https://modrinth.com/mod/let-s-do-brewery"
+      },
+      {
+        "name": "Modrinth Mod: Let S Do Vinery",
+        "url": "https://modrinth.com/mod/let-s-do-vinery"
+      },
+      {
+        "name": "Modrinth Mod: Libipn",
+        "url": "https://modrinth.com/mod/libipn"
+      },
+      {
+        "name": "Modrinth Mod: Litematica Printer",
+        "url": "https://modrinth.com/mod/litematica-printer"
+      },
+      {
+        "name": "Modrinth Mod: Loot Beams",
+        "url": "https://modrinth.com/mod/loot-beams"
+      },
+      {
+        "name": "Modrinth Mod: Macaws Bridges",
+        "url": "https://modrinth.com/mod/macaws-bridges"
+      },
+      {
+        "name": "Modrinth Mod: Macaws Doors",
+        "url": "https://modrinth.com/mod/macaws-doors"
+      },
+      {
+        "name": "Modrinth Mod: Macaws Furniture",
+        "url": "https://modrinth.com/mod/macaws-furniture"
+      },
+      {
+        "name": "Modrinth Mod: Macaws Lights And Lamps",
+        "url": "https://modrinth.com/mod/macaws-lights-and-lamps"
+      },
+      {
+        "name": "Modrinth Mod: Macaws Paths And Pavings",
+        "url": "https://modrinth.com/mod/macaws-paths-and-pavings"
+      },
+      {
+        "name": "Modrinth Mod: Macaws Roofs",
+        "url": "https://modrinth.com/mod/macaws-roofs"
+      },
+      {
+        "name": "Modrinth Mod: Macaws Trapdoors",
+        "url": "https://modrinth.com/mod/macaws-trapdoors"
+      },
+      {
+        "name": "Modrinth Mod: Macaws Windows",
+        "url": "https://modrinth.com/mod/macaws-windows"
+      },
+      {
+        "name": "Modrinth Mod: Medieval Buildings",
+        "url": "https://modrinth.com/mod/medieval-buildings"
+      },
+      {
+        "name": "Modrinth Mod: Modelfix",
+        "url": "https://modrinth.com/mod/modelfix"
+      },
+      {
+        "name": "Modrinth Mod: Modern Industrialization",
+        "url": "https://modrinth.com/mod/modern-industrialization"
+      },
+      {
+        "name": "Modrinth Mod: More Mob Variants",
+        "url": "https://modrinth.com/mod/more-mob-variants"
+      },
+      {
+        "name": "Modrinth Mod: More Villagers",
+        "url": "https://modrinth.com/mod/more-villagers"
+      },
+      {
+        "name": "Modrinth Mod: Naturalist",
+        "url": "https://modrinth.com/mod/naturalist"
+      },
+      {
+        "name": "Modrinth Mod: Natures Spirit",
+        "url": "https://modrinth.com/mod/natures-spirit"
+      },
+      {
+        "name": "Modrinth Mod: Necronomicon",
+        "url": "https://modrinth.com/mod/necronomicon"
+      },
+      {
+        "name": "Modrinth Mod: Netherportalfix",
+        "url": "https://modrinth.com/mod/netherportalfix"
+      },
+      {
+        "name": "Modrinth Mod: Not Enough Crashes",
+        "url": "https://modrinth.com/mod/not-enough-crashes"
+      },
+      {
+        "name": "Modrinth Mod: Numismatic Overhaul",
+        "url": "https://modrinth.com/mod/numismatic-overhaul"
+      },
+      {
+        "name": "Modrinth Mod: Nyfs Spiders",
+        "url": "https://modrinth.com/mod/nyfs-spiders"
+      },
+      {
+        "name": "Modrinth Mod: Octolib",
+        "url": "https://modrinth.com/mod/octolib"
+      },
+      {
+        "name": "Modrinth Mod: Open Parties And Claims",
+        "url": "https://modrinth.com/mod/open-parties-and-claims"
+      },
+      {
+        "name": "Modrinth Mod: Origins Classes",
+        "url": "https://modrinth.com/mod/origins-classes"
+      },
+      {
+        "name": "Modrinth Mod: Overloaded Armor Bar",
+        "url": "https://modrinth.com/mod/overloaded-armor-bar"
+      },
+      {
+        "name": "Modrinth Mod: Packed Up",
+        "url": "https://modrinth.com/mod/packed-up"
+      },
+      {
+        "name": "Modrinth Mod: Paladins And Priests",
+        "url": "https://modrinth.com/mod/paladins-and-priests"
+      },
+      {
+        "name": "Modrinth Mod: Parcool",
+        "url": "https://modrinth.com/mod/parcool"
+      },
+      {
+        "name": "Modrinth Mod: Physics Mod",
+        "url": "https://modrinth.com/mod/physics-mod"
+      },
+      {
+        "name": "Modrinth Mod: Player Animator",
+        "url": "https://modrinth.com/mod/player-animator"
+      },
+      {
+        "name": "Modrinth Mod: Powah",
+        "url": "https://modrinth.com/mod/powah"
+      },
+      {
+        "name": "Modrinth Mod: Prism Lib",
+        "url": "https://modrinth.com/mod/prism-lib"
+      },
+      {
+        "name": "Modrinth Mod: Promenade",
+        "url": "https://modrinth.com/mod/promenade"
+      },
+      {
+        "name": "Modrinth Mod: Puzzles Lib",
+        "url": "https://modrinth.com/mod/puzzles-lib"
+      },
+      {
+        "name": "Modrinth Mod: Quark Oddities",
+        "url": "https://modrinth.com/mod/quark-oddities"
+      },
+      {
+        "name": "Modrinth Mod: Reborn Core",
+        "url": "https://modrinth.com/mod/reborn-core"
+      },
+      {
+        "name": "Modrinth Mod: Regions Unexplored",
+        "url": "https://modrinth.com/mod/regions-unexplored"
+      },
+      {
+        "name": "Modrinth Mod: Repurposed Structures",
+        "url": "https://modrinth.com/mod/repurposed-structures"
+      },
+      {
+        "name": "Modrinth Mod: Rhino",
+        "url": "https://modrinth.com/mod/rhino"
+      },
+      {
+        "name": "Modrinth Mod: Rightclickharvest",
+        "url": "https://modrinth.com/mod/rightclickharvest"
+      },
+      {
+        "name": "Modrinth Mod: Ring Of Repair",
+        "url": "https://modrinth.com/mod/ring-of-repair"
+      },
+      {
+        "name": "Modrinth Mod: Rotten Creatures",
+        "url": "https://modrinth.com/mod/rotten-creatures"
+      },
+      {
+        "name": "Modrinth Mod: Runes",
+        "url": "https://modrinth.com/mod/runes"
+      },
+      {
+        "name": "Modrinth Mod: Serene Seasons",
+        "url": "https://modrinth.com/mod/serene-seasons"
+      },
+      {
+        "name": "Modrinth Mod: Server Country Flags",
+        "url": "https://modrinth.com/mod/server-country-flags"
+      },
+      {
+        "name": "Modrinth Mod: Shield Expansion",
+        "url": "https://modrinth.com/mod/shield-expansion"
+      },
+      {
+        "name": "Modrinth Mod: Shoppy",
+        "url": "https://modrinth.com/mod/shoppy"
+      },
+      {
+        "name": "Modrinth Mod: Shoulder Surfing Reloaded",
+        "url": "https://modrinth.com/mod/shoulder-surfing-reloaded"
+      },
+      {
+        "name": "Modrinth Mod: Sky Villages",
+        "url": "https://modrinth.com/mod/sky-villages"
+      },
+      {
+        "name": "Modrinth Mod: Small Ships",
+        "url": "https://modrinth.com/mod/small-ships"
+      },
+      {
+        "name": "Modrinth Mod: Smart Completion",
+        "url": "https://modrinth.com/mod/smart-completion"
+      },
+      {
+        "name": "Modrinth Mod: Snow Real Magic",
+        "url": "https://modrinth.com/mod/snow-real-magic"
+      },
+      {
+        "name": "Modrinth Mod: Sol Carrot",
+        "url": "https://modrinth.com/mod/sol-carrot"
+      },
+      {
+        "name": "Modrinth Mod: Spell Engine",
+        "url": "https://modrinth.com/mod/spell-engine"
+      },
+      {
+        "name": "Modrinth Mod: Spell Power",
+        "url": "https://modrinth.com/mod/spell-power"
+      },
+      {
+        "name": "Modrinth Mod: Starter Kit",
+        "url": "https://modrinth.com/mod/starter-kit"
+      },
+      {
+        "name": "Modrinth Mod: Structory",
+        "url": "https://modrinth.com/mod/structory"
+      },
+      {
+        "name": "Modrinth Mod: Structory Towers",
+        "url": "https://modrinth.com/mod/structory-towers"
+      },
+      {
+        "name": "Modrinth Mod: Supplementaries Squared",
+        "url": "https://modrinth.com/mod/supplementaries-squared"
+      },
+      {
+        "name": "Modrinth Mod: Tectonic",
+        "url": "https://modrinth.com/mod/tectonic"
+      },
+      {
+        "name": "Modrinth Mod: Terrablender",
+        "url": "https://modrinth.com/mod/terrablender"
+      },
+      {
+        "name": "Modrinth Mod: The Bumblezone",
+        "url": "https://modrinth.com/mod/the-bumblezone"
+      },
+      {
+        "name": "Modrinth Mod: The Graveyard",
+        "url": "https://modrinth.com/mod/the-graveyard"
+      },
+      {
+        "name": "Modrinth Mod: The Lost Cities",
+        "url": "https://modrinth.com/mod/the-lost-cities"
+      },
+      {
+        "name": "Modrinth Mod: Thermal Foundation",
+        "url": "https://modrinth.com/mod/thermal-foundation"
+      },
+      {
+        "name": "Modrinth Mod: Things",
+        "url": "https://modrinth.com/mod/things"
+      },
+      {
+        "name": "Modrinth Mod: Tiab",
+        "url": "https://modrinth.com/mod/tiab"
+      },
+      {
+        "name": "Modrinth Mod: Towns And Towers",
+        "url": "https://modrinth.com/mod/towns-and-towers"
+      },
+      {
+        "name": "Modrinth Mod: Trading Post",
+        "url": "https://modrinth.com/mod/trading-post"
+      },
+      {
+        "name": "Modrinth Mod: Trash Cans",
+        "url": "https://modrinth.com/mod/trash-cans"
+      },
+      {
+        "name": "Modrinth Mod: Trashslot",
+        "url": "https://modrinth.com/mod/trashslot"
+      },
+      {
+        "name": "Modrinth Mod: Tree Harvester",
+        "url": "https://modrinth.com/mod/tree-harvester"
+      },
+      {
+        "name": "Modrinth Mod: Universal Enchants",
+        "url": "https://modrinth.com/mod/universal-enchants"
+      },
+      {
+        "name": "Modrinth Mod: Useful Backpacks",
+        "url": "https://modrinth.com/mod/useful-backpacks"
+      },
+      {
+        "name": "Modrinth Mod: Variant Crafting Tables",
+        "url": "https://modrinth.com/mod/variant-crafting-tables"
+      },
+      {
+        "name": "Modrinth Mod: Vein Mining",
+        "url": "https://modrinth.com/mod/vein-mining"
+      },
+      {
+        "name": "Modrinth Mod: Villager Names",
+        "url": "https://modrinth.com/mod/villager-names"
+      },
+      {
+        "name": "Modrinth Mod: Villagersplus",
+        "url": "https://modrinth.com/mod/villagersplus"
+      },
+      {
+        "name": "Modrinth Mod: Visual Workbench",
+        "url": "https://modrinth.com/mod/visual-workbench"
+      },
+      {
+        "name": "Modrinth Mod: Void Totem",
+        "url": "https://modrinth.com/mod/void-totem"
+      },
+      {
+        "name": "Modrinth Mod: Wabi Sabi Structures",
+        "url": "https://modrinth.com/mod/wabi-sabi-structures"
+      },
+      {
+        "name": "Modrinth Mod: Wall Jump",
+        "url": "https://modrinth.com/mod/wall-jump"
+      },
+      {
+        "name": "Modrinth Mod: Wands",
+        "url": "https://modrinth.com/mod/wands"
+      },
+      {
+        "name": "Modrinth Mod: Weapon Master",
+        "url": "https://modrinth.com/mod/weapon-master"
+      },
+      {
+        "name": "Modrinth Mod: Whisperwoods",
+        "url": "https://modrinth.com/mod/whisperwoods"
+      },
+      {
+        "name": "Modrinth Mod: Wilder Wild",
+        "url": "https://modrinth.com/mod/wilder-wild"
+      },
+      {
+        "name": "Modrinth Mod: Wizards",
+        "url": "https://modrinth.com/mod/wizards"
+      },
+      {
+        "name": "Modrinth Mod: Wthit Plugins",
+        "url": "https://modrinth.com/mod/wthit-plugins"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Api",
+        "url": "https://modrinth.com/mod/yungs-api"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better Desert Temples",
+        "url": "https://modrinth.com/mod/yungs-better-desert-temples"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better Dungeons",
+        "url": "https://modrinth.com/mod/yungs-better-dungeons"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better End Island",
+        "url": "https://modrinth.com/mod/yungs-better-end-island"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better Fortresses",
+        "url": "https://modrinth.com/mod/yungs-better-fortresses"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better Jungle Temples",
+        "url": "https://modrinth.com/mod/yungs-better-jungle-temples"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better Mineshafts",
+        "url": "https://modrinth.com/mod/yungs-better-mineshafts"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better Nether Fortresses",
+        "url": "https://modrinth.com/mod/yungs-better-nether-fortresses"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better Ocean Monuments",
+        "url": "https://modrinth.com/mod/yungs-better-ocean-monuments"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better Strongholds",
+        "url": "https://modrinth.com/mod/yungs-better-strongholds"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Better Witch Huts",
+        "url": "https://modrinth.com/mod/yungs-better-witch-huts"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Bridges",
+        "url": "https://modrinth.com/mod/yungs-bridges"
+      },
+      {
+        "name": "Modrinth Mod: Yungs Extras",
+        "url": "https://modrinth.com/mod/yungs-extras"
+      },
+      {
+        "name": "Modrinth Shader: Complementary Reimagined",
+        "url": "https://modrinth.com/shader/complementary-reimagined"
+      },
+      {
+        "name": "Modrinth Shader: Complementary Unbound",
+        "url": "https://modrinth.com/shader/complementary-unbound"
+      },
+      {
+        "name": "Modrinth Shader: Bsl Shaders",
+        "url": "https://modrinth.com/shader/bsl-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Sildurs Vibrant Shaders",
+        "url": "https://modrinth.com/shader/sildurs-vibrant-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Seus Renewed",
+        "url": "https://modrinth.com/shader/seus-renewed"
+      },
+      {
+        "name": "Modrinth Shader: Chocapic13 Shaders",
+        "url": "https://modrinth.com/shader/chocapic13-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Make Up Ultra Fast",
+        "url": "https://modrinth.com/shader/make-up-ultra-fast"
+      },
+      {
+        "name": "Modrinth Shader: Nostalgia Shader",
+        "url": "https://modrinth.com/shader/nostalgia-shader"
+      },
+      {
+        "name": "Modrinth Shader: Bliss Shader",
+        "url": "https://modrinth.com/shader/bliss-shader"
+      },
+      {
+        "name": "Modrinth Shader: Rethinking Voxels",
+        "url": "https://modrinth.com/shader/rethinking-voxels"
+      },
+      {
+        "name": "Modrinth Shader: Iterationt",
+        "url": "https://modrinth.com/shader/iterationt"
+      },
+      {
+        "name": "Modrinth Shader: Photon Shader",
+        "url": "https://modrinth.com/shader/photon-shader"
+      },
+      {
+        "name": "Modrinth Shader: Solas Shader",
+        "url": "https://modrinth.com/shader/solas-shader"
+      },
+      {
+        "name": "Modrinth Shader: Insanity Shader",
+        "url": "https://modrinth.com/shader/insanity-shader"
+      },
+      {
+        "name": "Modrinth Shader: Spooklementary",
+        "url": "https://modrinth.com/shader/spooklementary"
+      },
+      {
+        "name": "Modrinth Shader: Astralex",
+        "url": "https://modrinth.com/shader/astralex"
+      },
+      {
+        "name": "Modrinth Shader: Kuda Shaders",
+        "url": "https://modrinth.com/shader/kuda-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Continuum Shaders",
+        "url": "https://modrinth.com/shader/continuum-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Projectluma",
+        "url": "https://modrinth.com/shader/projectluma"
+      },
+      {
+        "name": "Modrinth Shader: Tea Shaders",
+        "url": "https://modrinth.com/shader/tea-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Vanilla Plus Shader",
+        "url": "https://modrinth.com/shader/vanilla-plus-shader"
+      },
+      {
+        "name": "Modrinth Shader: Super Duper Vanilla",
+        "url": "https://modrinth.com/shader/super-duper-vanilla"
+      },
+      {
+        "name": "Modrinth Shader: Mellow",
+        "url": "https://modrinth.com/shader/mellow"
+      },
+      {
+        "name": "Modrinth Shader: Miniature Shader",
+        "url": "https://modrinth.com/shader/miniature-shader"
+      },
+      {
+        "name": "Modrinth Shader: Pastel Shaders",
+        "url": "https://modrinth.com/shader/pastel-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Builders Qol Shaders",
+        "url": "https://modrinth.com/shader/builders-qol-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Sildurs Enhanced Default",
+        "url": "https://modrinth.com/shader/sildurs-enhanced-default"
+      },
+      {
+        "name": "Modrinth Shader: Oceano Shaders",
+        "url": "https://modrinth.com/shader/oceano-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Werrus Shaders",
+        "url": "https://modrinth.com/shader/werrus-shaders"
+      },
+      {
+        "name": "Modrinth Shader: Lagless Shaders",
+        "url": "https://modrinth.com/shader/lagless-shaders"
+      },
+      {
+        "name": "Modrinth Modpack: Fabulously Optimized",
+        "url": "https://modrinth.com/modpack/fabulously-optimized"
+      },
+      {
+        "name": "Modrinth Modpack: Simply Optimized",
+        "url": "https://modrinth.com/modpack/simply-optimized"
+      },
+      {
+        "name": "Modrinth Modpack: Additive",
+        "url": "https://modrinth.com/modpack/additive"
+      },
+      {
+        "name": "Modrinth Modpack: Sop",
+        "url": "https://modrinth.com/modpack/sop"
+      },
+      {
+        "name": "Modrinth Modpack: Adrenaline",
+        "url": "https://modrinth.com/modpack/adrenaline"
+      },
+      {
+        "name": "Modrinth Modpack: Prominence 2 Rpg",
+        "url": "https://modrinth.com/modpack/prominence-2-rpg"
+      },
+      {
+        "name": "Modrinth Modpack: Better Mc Fabric",
+        "url": "https://modrinth.com/modpack/better-mc-fabric"
+      },
+      {
+        "name": "Modrinth Modpack: Better Mc Forge",
+        "url": "https://modrinth.com/modpack/better-mc-forge"
+      },
+      {
+        "name": "Modrinth Modpack: All The Mods 9",
+        "url": "https://modrinth.com/modpack/all-the-mods-9"
+      },
+      {
+        "name": "Modrinth Modpack: All The Mods 10",
+        "url": "https://modrinth.com/modpack/all-the-mods-10"
+      },
+      {
+        "name": "Modrinth Modpack: Rlcraft",
+        "url": "https://modrinth.com/modpack/rlcraft"
+      },
+      {
+        "name": "Modrinth Modpack: Dawncraft",
+        "url": "https://modrinth.com/modpack/dawncraft"
+      },
+      {
+        "name": "Modrinth Modpack: Create Astral",
+        "url": "https://modrinth.com/modpack/create-astral"
+      },
+      {
+        "name": "Modrinth Modpack: Create Above And Beyond",
+        "url": "https://modrinth.com/modpack/create-above-and-beyond"
+      },
+      {
+        "name": "Modrinth Modpack: Skyfactory 4",
+        "url": "https://modrinth.com/modpack/skyfactory-4"
+      },
+      {
+        "name": "Modrinth Modpack: Stoneblock 3",
+        "url": "https://modrinth.com/modpack/stoneblock-3"
+      },
+      {
+        "name": "Modrinth Modpack: Enigmatica 9",
+        "url": "https://modrinth.com/modpack/enigmatica-9"
+      },
+      {
+        "name": "Modrinth Modpack: Valhelsia 6",
+        "url": "https://modrinth.com/modpack/valhelsia-6"
+      },
+      {
+        "name": "Modrinth Modpack: Vault Hunters 3Rd Edition",
+        "url": "https://modrinth.com/modpack/vault-hunters-3rd-edition"
+      },
+      {
+        "name": "Modrinth Modpack: Cobblemon Official Modpack",
+        "url": "https://modrinth.com/modpack/cobblemon-official-modpack"
+      },
+      {
+        "name": "Modrinth Modpack: Pixelmon Modpack",
+        "url": "https://modrinth.com/modpack/pixelmon-modpack"
+      },
+      {
+        "name": "Modrinth Modpack: Deceasedcraft",
+        "url": "https://modrinth.com/modpack/deceasedcraft"
+      },
+      {
+        "name": "Modrinth Modpack: Fear Nightfall",
+        "url": "https://modrinth.com/modpack/fear-nightfall"
+      },
+      {
+        "name": "Modrinth Modpack: Medieval Mc",
+        "url": "https://modrinth.com/modpack/medieval-mc"
+      },
+      {
+        "name": "Modrinth Modpack: Rad 2",
+        "url": "https://modrinth.com/modpack/rad-2"
+      },
+      {
+        "name": "Modrinth Modpack: Sevtech Ages",
+        "url": "https://modrinth.com/modpack/sevtech-ages"
       }
     ]
   }
