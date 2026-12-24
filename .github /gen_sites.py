@@ -591,18 +591,7 @@ def push(cat, obj):
 for cat, entries in RAW_DATA.items():
     for name, base, path in entries:
         push(cat, item(name, base, path))
-for slug in MOD_SLUGS:
-push("Сайты с скачиваниями", item(f"Modrinth Mod: {slug.replace('-', ' ').title()}", "modrinth.com", f"/mod/{slug}"))
-for slug in SHADER_SLUGS:
-push("Сайты с скачиваниями", item(f"Modrinth Shader: {slug.replace('-', ' ').title()}", "modrinth.com", f"/shader/{slug}"))
-for slug in RESOURCEPACK_SLUGS:
-push("Датапаки, карты и скины", item(f"Modrinth Resource Pack: {slug.replace('-', ' ').title()}", "modrinth.com", f"/resourcepack/{slug}"))
-for slug in DATAPACK_SLUGS:
-push("Датапаки, карты и скины", item(f"Modrinth Data Pack: {slug.replace('-', ' ').title()}", "modrinth.com", f"/datapack/{slug}"))
-for slug in MODPACK_SLUGS:
-push("Сайты с скачиваниями", item(f"Modrinth Modpack: {slug.replace('-', ' ').title()}", "modrinth.com", f"/modpack/{slug}"))
-for slug in PLUGIN_SLUGS:
-push("Ядра серверов и форумы", item(f"Modrinth Plugin: {slug.replace('-', ' ').title()}", "modrinth.com", f"/plugin/{slug}"))
+ f"/plugin/{slug}"))
 os.makedirs("sites", exist_ok=True)
 with open("sites/index.json", "w", encoding="utf-8") as f:
 json.dump({"total": count, "categories": final_categories}, f, ensure_ascii=False, indent=2)
@@ -610,6 +599,8 @@ print(f"Generated {count} unique sites in {len(final_categories)} categories!")
 
 
     
+
+
 
 
 
