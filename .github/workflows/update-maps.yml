@@ -1,12 +1,15 @@
 name: Build All Loaders and BetaCraft Versions
 
 on:
+  schedule:
+    - cron: '0 */6 * * *'
   workflow_dispatch:
   push:
+    branches: [ main ]
     paths:
       - '.github/gen_meta.py'
-      - '.github/gen_sites.py'
-
+      - '.github /gen_sites.py'
+  
 permissions:
   contents: write
 
