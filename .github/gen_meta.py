@@ -175,7 +175,33 @@ for uid, lname, lver, req_mc, murl in extra_loaders:
         "versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]
     })
     add_package(uid, lname, idx_sha)
+    # Babric (BTA — Better than Adventure!)
+try:
+        bta_meta = fetch_json("https://babric.glass")
+    bta_vers = []
+    for v in bta_meta:
+        ver_str = v.get("version")
+        if not ver_str:
+            continue
+        v_obj = {
+            "formatVersion": 1,
+            "name": "Babric (BTA)",
+            "uid": "babric.bta",
+            "version": ver_str,
+            "releaseTime": "2024-01-01T00:00:00+00:00",
+            "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+            "libraries": [
+                {"name": v.get("maven", f"babric:fabric-loader:{ver_str}"), "url": "https://glass-launcher.net"}
+            ]
+        }
+        sha = write_json(f"babric.bta/{ver_str}.json", v_obj)
+        bta_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "sha256": sha, "recommended": len(bta_vers) == 0})
+    if bta_vers:
+        idx_sha = write_json("babric.bta/index.json", {"formatVersion": 1, "name": "Babric (BTA)", "uid": "babric.bta", "versions": bta_vers})
+        add_package("babric.bta", "Babric (BTA)", idx_sha)
+    print("Babric BTA error:", e)
 print("All done cleanly!")
+
 
 
 
