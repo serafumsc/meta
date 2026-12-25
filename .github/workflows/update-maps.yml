@@ -30,5 +30,10 @@ jobs:
           git config user.email "bot@example.com"
           git add .
           git diff --staged --quiet || git commit -m "feat: update loaders, BetaCraft versions and sites catalog"
+                    git commit -m "feat: update loaders, BetaCraft versions and sites catalog" || exit 0
+          git pull --rebase origin main
+          git push
+
+          
           git push
 
