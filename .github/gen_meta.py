@@ -86,7 +86,97 @@ if os.path.isdir("worlds/files"):
         })
 
 write_json(d_path, d_data)
+import urllib.error
+
+def fetch_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+def add_package(uid, name, sha):
+    idx = json.load(open("index.json", "r", encoding="utf-8"))
+    pkgs = [p for p in idx.get("packages", []) if p.get("uid") != uid]
+    pkgs.append({"name": name, "uid": uid, "sha256": sha})
+    idx["packages"] = pkgs
+    write_json("index.json", idx)
+
+# 1. Актуальный Fabric Intermediary (чинит ошибку 1.21.8 и новых версий)
+try:
+    inter_list = fetch_json("https://fabricmc.net")
+    i_vers = []
+    for item in inter_list:
+        ver_str = item.get("version")
+        if not ver_str:
+            continue
+        v_obj = {
+            "formatVersion": 1,
+            "name": "Intermediary Mappings",
+            "uid": "net.fabricmc.intermediary",
+            "version": ver_str,
+            "releaseTime": "2025-01-01T00:00:00+00:00",
+            "requires": [{"equals": ver_str, "uid": "net.minecraft"}],
+            "libraries": [
+                {"name": item.get("maven", f"net.fabricmc:intermediary:{ver_str}"), "url": "https://fabricmc.net"}
+            ],
+            "+tweakers": ["net.fabricmc.loader.launch.knot.KnotTweaker"]
+        }
+        sha = write_json(f"net.fabricmc.intermediary/{ver_str}.json", v_obj)
+        i_vers.append({
+            "version": ver_str,
+            "releaseTime": "2025-01-01T00:00:00+00:00",
+            "requires": [{"equals": ver_str, "uid": "net.minecraft"}],
+            "sha256": sha,
+            "recommended": True
+        })
+    if i_vers:
+        idx_sha = write_json("net.fabricmc.intermediary/index.json", {
+            "formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "versions": i_vers
+        })
+        add_package("net.fabricmc.intermediary", "Intermediary Mappings", idx_sha)
+except Exception as e:
+    print("Intermediary error:", e)
+
+# 2. Babric (Beta 1.7.3)
+try:
+    babric_meta = fetch_json("https://babric.glass")
+    b_vers = []
+    for v in babric_meta:
+        ver_str = v.get("version")
+        if not ver_str:
+            continue
+        v_obj = {
+            "formatVersion": 1, "name": "Babric", "uid": "babric.loader", "version": ver_str,
+            "releaseTime": "2023-01-01T00:00:00+00:00",
+            "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}],
+            "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+            "libraries": [{"name": v.get("maven", f"babric:fabric-loader:{ver_str}"), "url": "https://glass-launcher.net"}]
+        }
+        sha = write_json(f"babric.loader/{ver_str}.json", v_obj)
+        b_vers.append({"version": ver_str, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}], "sha256": sha, "recommended": len(b_vers) == 0})
+    if b_vers:
+        idx_sha = write_json("babric.loader/index.json", {"formatVersion": 1, "name": "Babric", "uid": "babric.loader", "versions": b_vers})
+        add_package("babric.loader", "Babric", idx_sha)
+except Exception as e:
+    print("Babric error:", e)
+
+# 3. StationAPI, ModLoader, Rift, NilLoader
+extra_loaders = [
+    ("net.modificationstation.stationapi", "StationAPI", "2.0-alpha.3", "b1.7.3", "https://glass-launcher.net"),
+    ("com.risugami.modloader", "ModLoader", "b1.7.3", "b1.7.3", "https://mcarchive.net"),
+    ("org.dimdev.rift", "Rift", "1.0.4-77", "1.13.2", "https://jitpack.io"),
+    ("com.unascribed.nilloader", "NilLoader", "1.3.6", None, "https://sleeping.town")
+]
+for uid, lname, lver, req_mc, murl in extra_loaders:
+    reqs = [{"equals": req_mc, "uid": "net.minecraft"}] if req_mc else []
+    v_obj = {"formatVersion": 1, "name": lname, "uid": uid, "version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs}
+    sha = write_json(f"{uid}/{lver}.json", v_obj)
+    idx_sha = write_json(f"{uid}/index.json", {
+        "formatVersion": 1, "name": lname, "uid": uid,
+        "versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]
+    })
+    add_package(uid, lname, idx_sha)
 print("All done cleanly!")
+
 
 
 
