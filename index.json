@@ -97,19 +97,9 @@
       "sha256": "f10ea775e24e5630f5c5ea0f97aea64c812a17829b946a453801fe9ee786f02d"
     },
     {
-      "name": "NilLoader",
-      "uid": "com.unascribed.nilloader",
-      "sha256": "c6b6453714418de7bf80b359e25decc8ec1b5692b784a522df01bb6b611c9076"
-    },
-    {
       "name": "FoxLoader",
       "uid": "com.fox2code.foxloader",
       "sha256": "8a8ac0da6b262c140cc22fc5d079d9f56f3660b289b3011d7e3d3929d212c31a"
-    },
-    {
-      "name": "Rift",
-      "uid": "org.dimdev.rift",
-      "sha256": "e1d23f6550e9a606807a60e20f3f90d7d4b20e57a6e2bd297407422983b0adc6"
     },
     {
       "name": "Meddle",
@@ -125,6 +115,26 @@
       "name": "Tools",
       "uid": "tools",
       "sha256": "4562c489dee8814473f2a190ba4d5582eba649fcbcaecbc84ba22a6d146e089e"
+    },
+    {
+      "name": "StationAPI",
+      "uid": "net.modificationstation.stationapi",
+      "sha256": "e1db706eb58b863ab05e382c8db7504236338f4c836abb64038b21a0a89f987f"
+    },
+    {
+      "name": "ModLoader",
+      "uid": "com.risugami.modloader",
+      "sha256": "40558004541c14e11234843b757bd6386aa267eab614b742dabfac17e35dd6c2"
+    },
+    {
+      "name": "Rift",
+      "uid": "org.dimdev.rift",
+      "sha256": "f200e5686862ca8f8b5d9debcc9a8ac18f53fb24278542016465a8dcb924ad06"
+    },
+    {
+      "name": "NilLoader",
+      "uid": "com.unascribed.nilloader",
+      "sha256": "16247ef9c6b656879c343348ce1267da5550e93209793a62be843b6a61cc28a4"
     }
   ]
 }

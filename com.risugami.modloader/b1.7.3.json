@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "name": "ModLoader",
+  "uid": "com.risugami.modloader",
+  "version": "b1.7.3",
+  "releaseTime": "2023-01-01T00:00:00+00:00",
+  "requires": [
+    {
+      "equals": "b1.7.3",
+      "uid": "net.minecraft"
+    }
+  ]
+}

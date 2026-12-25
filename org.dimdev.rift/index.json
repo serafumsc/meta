@@ -5,17 +5,15 @@
   "versions": [
     {
       "version": "1.0.4-77",
-      "type": "release",
-      "recommended": true,
-      "releaseTime": "2019-06-01T00:00:00+00:00",
-      "sha256": "53aa8fbee60e48178fdaee93dbb12384a58d1594d909f14b8f2e30670ede7e65"
-    },
-    {
-      "version": "1.0.4-66",
-      "type": "release",
-      "recommended": false,
-      "releaseTime": "2018-10-01T00:00:00+00:00",
-      "sha256": "03a5d38f5183d0c73616cd0de8476117cea8c6e6b7091b4941dd5a8515bbe17c"
+      "releaseTime": "2023-01-01T00:00:00+00:00",
+      "requires": [
+        {
+          "equals": "1.13.2",
+          "uid": "net.minecraft"
+        }
+      ],
+      "sha256": "2e059292aa31df6042f36c25bcc8f2e0b21a961deeca650e0b1b0cb2f53151a2",
+      "recommended": true
     }
   ]
 }

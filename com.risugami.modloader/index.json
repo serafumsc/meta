@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "name": "ModLoader",
+  "uid": "com.risugami.modloader",
+  "versions": [
+    {
+      "version": "b1.7.3",
+      "releaseTime": "2023-01-01T00:00:00+00:00",
+      "requires": [
+        {
+          "equals": "b1.7.3",
+          "uid": "net.minecraft"
+        }
+      ],
+      "sha256": "538483b3af791b58283d6992810d0330915ff20585283a40d0c325652d4f5ef5",
+      "recommended": true
+    }
+  ]
+}

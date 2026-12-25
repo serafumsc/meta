@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "name": "StationAPI",
+  "uid": "net.modificationstation.stationapi",
+  "versions": [
+    {
+      "version": "2.0-alpha.3",
+      "releaseTime": "2023-01-01T00:00:00+00:00",
+      "requires": [
+        {
+          "equals": "b1.7.3",
+          "uid": "net.minecraft"
+        }
+      ],
+      "sha256": "ab437ba32ce0a6248d11c5e76612264cca346fd9c90d414d991a9d40ed5a54af",
+      "recommended": true
+    }
+  ]
+}
