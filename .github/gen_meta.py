@@ -172,16 +172,18 @@ except Exception as e:
 
 # 5. Quilt, Legacy Fabric, OrnitheMC
 meta_apis = [
-("org.quiltmc.quilt-loader", "Quilt Loader", f"{H}meta.quiltmc.org{s}v3{s}versions{s}loader", f"{H}maven.quiltmc.org{s}repository{s}release{s}", "org.quiltmc.loader.impl.launch.knot.KnotClient"),
-("net.legacyfabric.fabric-loader", "Legacy Fabric Loader", f"{H}meta.legacyfabric.net{s}v2{s}versions{s}loader", f"{H}maven.legacyfabric.net{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient"),
-("net.ornithemc.osl", "OrnitheMC", f"{H}meta.ornithemc.net{s}v3{s}versions{s}loader", f"{H}maven.ornithemc.net{s}releases{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient")
+    ("org.quiltmc.quilt-loader", "Quilt Loader", f"{H}meta.quiltmc.org{s}v3{s}versions{s}loader", f"{H}maven.quiltmc.org{s}repository{s}release{s}", "org.quiltmc.loader.impl.launch.knot.KnotClient"),
+    ("net.legacyfabric.fabric-loader", "Legacy Fabric Loader", f"{H}meta.legacyfabric.net{s}v2{s}versions{s}loader", f"{H}maven.legacyfabric.net{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient"),
+    ("net.ornithemc.osl", "OrnitheMC", f"{H}meta.ornithemc.net{s}v3{s}versions{s}loader", f"{H}maven.ornithemc.net{s}releases{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient"),
+]
 for uid, name, api_url, maven_url, main_cls in meta_apis:
     try:
         items = fetch_json(api_url)
         vers = []
         for i, it in enumerate(items):
             ver_str = it.get("version")
-            if not ver_str: continue
+            if not ver_str:
+                continue
             v_obj = {
                 "formatVersion": 1, "name": name, "uid": uid, "version": ver_str,
                 "releaseTime": "2025-01-01T00:00:00+00:00", "mainClass": main_cls,
