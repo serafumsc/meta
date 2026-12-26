@@ -196,8 +196,9 @@ for uid, name, api_url, maven_url, main_cls in meta_apis:
             add_package(uid, name, idx_sha)
     except Exception as e:
         print(f"Sync error {name}:", e)
-   try:
+try:
     babric_meta = fetch_json(f"{H}meta.babric.glass{s}v2{s}versions{s}loader")
+    
     for uid, bname, reqs in [
         ("babric.fabric-loader", "Babric", [{"equals": "b1.7.3", "uid": "net.minecraft"}]),
         ("babric.bta", "Babric (BTA)", [])
