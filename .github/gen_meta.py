@@ -105,7 +105,7 @@ if os.path.exists(d_path):
 
 # 3. Автообновление всех версий Minecraft из базы Mojang
 try:
-    manifest = fetch_json(f"{H}https://mojang.com{s}mc{s}game{s}version_manifest_v2.json")
+    manifest = fetch_json(f"{H}mojang.com{s}mc{s}game{s}version_manifest_v2.json")
     mc_idx_path = "net.minecraft/index.json"
     existing_mc = json.load(open(mc_idx_path, "r", encoding="utf-8")).get("versions", []) if os.path.exists(mc_idx_path) else []
     mc_map = {v["version"]: v for v in existing_mc}
