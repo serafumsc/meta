@@ -66,9 +66,7 @@ d_path = "worlds/discord.json"
 if os.path.exists(d_path):
     d_data = json.load(open(d_path, "r", encoding="utf-8"))
     srv = "Minecraft Parkour Central"
-   b_raw = f"https://raw.githubusercontent.com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
-
-    def verif(t):
+    b_raw = f"https://githubusercontent.com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
         low = t.lower()
         if "pandora" in low: return "mundell1"
         if "unnerfed" in low and "gcxv" in low: return "Hulk1050"
