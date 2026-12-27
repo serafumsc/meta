@@ -62,11 +62,12 @@ if tools_list:
     add_package("tools", "Tools", t_sha)
 
 # 2. Паркур-карты
+# 2. Паркур-карты
 d_path = "worlds/discord.json"
 if os.path.exists(d_path):
     d_data = json.load(open(d_path, "r", encoding="utf-8"))
     srv = "Minecraft Parkour Central"
-    b_raw = f"https://githubusercontent.com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
+    b_raw = "https://raw." + f"githubusercontent.com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
 
     def verif(t):
         low = t.lower()
@@ -81,28 +82,43 @@ if os.path.exists(d_path):
         if "bonus 11" in low:
             return "Tyresekyle & greypk"
         return "LinkCraft Staff"
+
+    for w in d_data.get("worlds", []):
+        if w.get("category") in ("RankUP", "Linkcraft", srv) or w.get("author") == "Fuzzbearplush":
+            ttl = w.get("title", "")
+            cu = b_raw + urllib.parse.quote(ttl + ".zip")
             w.update({
-                "category": srv, "author": "Fuzzbearplush", "verified_by": verif(ttl),
+                "category": srv,
+                "author": "Fuzzbearplush",
+                "verified_by": verif(ttl),
                 "tags": ["Parkour", "RankUP", "Linkcraft"],
                 "description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({ttl}).",
-                "url": cu, "versions": [{"label": "1.8.9", "url": cu}]
+                "url": cu,
+                "versions": [{"label": "1.8.9", "url": cu}]
             })
 
     ex_urls = {w.get("url", "") for w in d_data.get("worlds", [])}
     if os.path.isdir("worlds/files"):
         for fn in sorted(os.listdir("worlds/files")):
-            if not fn.endswith(".zip") or fn.startswith("discord_"): continue
+            if not fn.endswith(".zip") or fn.startswith("discord_"):
+                continue
             u = b_raw + urllib.parse.quote(fn)
-            if u in ex_urls: continue
+            if u in ex_urls:
+                continue
             ttl = fn[:-4]
             d_data["worlds"].append({
-                "title": ttl, "author": "Fuzzbearplush", "verified_by": verif(ttl),
-                "mc_version": "1.8.9", "category": srv, "tags": ["Parkour", "RankUP", "Linkcraft"],
+                "title": ttl,
+                "author": "Fuzzbearplush",
+                "verified_by": verif(ttl),
+                "mc_version": "1.8.9",
+                "category": srv,
+                "tags": ["Parkour", "RankUP", "Linkcraft"],
                 "description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({ttl}).",
-                "url": u, "versions": [{"label": "1.8.9", "url": u}]
+                "url": u,
+                "versions": [{"label": "1.8.9", "url": u}]
             })
     write_json(d_path, d_data)
-
+    
 # 3. Автообновление всех версий Minecraft из базы Mojang
 try:
     manifest = fetch_json("https://piston-meta.mojang.com")
