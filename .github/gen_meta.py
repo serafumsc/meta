@@ -208,8 +208,7 @@ try:
 except Exception as e:
     print("Fabric sync error:", e)
 
-7. Babric и доп. загрузчики
-
+# 7. Babric и доп. загрузчики
 try:
 babric_meta = fetch_json(f"{H}meta.babric.glass{s}v2{s}versions{s}loader")
 for uid, bname, reqs in [
