@@ -209,35 +209,40 @@ except Exception as e:
     print("Fabric sync error:", e)
 
 # 7. Babric и доп. загрузчики
+babric_versions = []
 try:
-    babric_meta = fetch_json(f"{H}meta.babric.glass{s}v2{s}versions{s}loader")
-    for uid, bname, reqs in [
-        ("babric.fabric-loader", "Babric", [{"equals": "b1.7.3", "uid": "net.minecraft"}]),
-        ("babric.bta", "Babric (BTA)", [])
-    ]:
-        b_vers = []
-        for i, v in enumerate(babric_meta):
-            ver_str = v.get("version")
-            if not ver_str:
-                continue
-            v_obj = {
-                "formatVersion": 1,
-                "name": bname,
-                "uid": uid,
-                "version": ver_str,
-                "releaseTime": "2024-01-01T00:00:00+00:00",
-                "requires": reqs,
-                "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-                "libraries": [{"name": v.get("maven", f"babric:fabric-loader:{ver_str}"), "url": f"{H}maven.glass-launcher.net{s}babric{s}"}]
-            }
-            sha = write_json(f"{uid}/{ver_str}.json", v_obj)
-            b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
-        if b_vers:
-            idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
-            add_package(uid, bname, idx_sha)
+    babric_meta = fetch_json("https://meta.babric." + f"glass{s}v2{s}versions{s}loader")
+    babric_versions = [(v.get("version"), v.get("maven")) for v in babric_meta if v.get("version")]
 except Exception as e:
-    print("Babric sync error:", e)
+    print("Babric API fallback:", e)
 
+if not babric_versions:
+    babric_versions = [
+        ("0.16.10", "babric:fabric-loader:0.16.10"),
+        ("0.15.11", "babric:fabric-loader:0.15.11"),
+    ]
+
+for uid, bname, reqs in [
+    ("babric.fabric-loader", "Babric", [{"equals": "b1.7.3", "uid": "net.minecraft"}]),
+    ("babric.bta", "Babric (BTA)", [])
+]:
+    b_vers = []
+    for i, (ver_str, mvn) in enumerate(babric_versions):
+        v_obj = {
+            "formatVersion": 1,
+            "name": bname,
+            "uid": uid,
+            "version": ver_str,
+            "releaseTime": "2024-01-01T00:00:00+00:00",
+            "requires": reqs,
+            "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+            "libraries": [{"name": mvn or f"babric:fabric-loader:{ver_str}", "url": "https://maven.glass-" + f"launcher.net{s}babric{s}"}]
+        }
+        sha = write_json(f"{uid}/{ver_str}.json", v_obj)
+        b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
+    if b_vers:
+        idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
+        add_package(uid, bname, idx_sha)
 extra_loaders = [
     ("net.modificationstation.stationapi", "StationAPI", "2.0-alpha.3", "b1.7.3"),
     ("com.risugami.modloader", "ModLoader", "b1.7.3", "b1.7.3"),
@@ -257,5 +262,9 @@ for uid, lname, lver, req_mc in extra_loaders:
     add_package(uid, lname, idx_sha)
 
 print("All done cleanly!")
+
+
+
+
 
 
