@@ -24,10 +24,10 @@ def add_package(uid, name, sha):
     write_json("index.json", idx)
 
 def get_rel(repo, ext, tag=None):
-    u = f"{H}https://github.com{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
+    u = f"https://github.com{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
     h = {"User-Agent": "Mozilla/5.0"}
     t = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-
+    if t:
         h["Authorization"] = f"Bearer {t}"
     rel = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=20).read().decode("utf-8"))
     for a in rel.get("assets", []):
