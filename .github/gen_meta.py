@@ -67,18 +67,20 @@ if os.path.exists(d_path):
     d_data = json.load(open(d_path, "r", encoding="utf-8"))
     srv = "Minecraft Parkour Central"
     b_raw = f"https://githubusercontent.com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
-        low = t.lower()
-        if "pandora" in low: return "mundell1"
-        if "unnerfed" in low and "gcxv" in low: return "Hulk1050"
-        if "gallopcraft" in low or "evil" in low: return "Tyresekyle"
-        if "arcade" in low: return "natepk"
-        if "bonus 11" in low: return "Tyresekyle & greypk"
-        return "LinkCraft Staff"
 
-    for w in d_data.get("worlds", []):
-        if w.get("category") in ("RankUP", "Linkcraft", srv) or w.get("author") == "Fuzzbearplush":
-            ttl = w.get("title", "")
-            cu = b_raw + urllib.parse.quote(ttl + ".zip")
+    def verif(t):
+        low = t.lower()
+        if "pandora" in low:
+            return "mundell1"
+        if "unnerfed" in low and "gcxv" in low:
+            return "Hulk1050"
+        if "gallopcraft" in low or "evil" in low:
+            return "Tyresekyle"
+        if "arcade" in low:
+            return "natepk"
+        if "bonus 11" in low:
+            return "Tyresekyle & greypk"
+        return "LinkCraft Staff"
             w.update({
                 "category": srv, "author": "Fuzzbearplush", "verified_by": verif(ttl),
                 "tags": ["Parkour", "RankUP", "Linkcraft"],
