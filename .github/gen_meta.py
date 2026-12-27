@@ -24,7 +24,7 @@ def add_package(uid, name, sha):
     write_json("index.json", idx)
 
 def get_rel(repo, ext, tag=None):
-    u = f"{H}https://github.com{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
+   u = f"api.https://github.com{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
     h = {"User-Agent": "Mozilla/5.0"}
     t = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if t:
@@ -66,7 +66,7 @@ d_path = "worlds/discord.json"
 if os.path.exists(d_path):
     d_data = json.load(open(d_path, "r", encoding="utf-8"))
     srv = "Minecraft Parkour Central"
-    b_raw = f"{H}https://githubusercontent.com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
+   b_raw = f"https://raw.githubusercontent.com{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
 
     def verif(t):
         low = t.lower()
@@ -105,7 +105,7 @@ if os.path.exists(d_path):
 
 # 3. Автообновление всех версий Minecraft из базы Mojang
 try:
-    manifest = fetch_json(f"{H}mojang.com{s}mc{s}game{s}version_manifest_v2.json")
+    manifest = fetch_json("https://piston-meta.mojang.com")
     mc_idx_path = "net.minecraft/index.json"
     existing_mc = json.load(open(mc_idx_path, "r", encoding="utf-8")).get("versions", []) if os.path.exists(mc_idx_path) else []
     mc_map = {v["version"]: v for v in existing_mc}
@@ -129,6 +129,19 @@ try:
         add_package("net.minecraft", "Minecraft", mc_sha)
 except Exception as e:
     print("Minecraft sync error:", e)
+
+# 3.1 Названия обновлений из официальных патчноутов Mojang
+try:
+    notes = fetch_json(f"https://launchercontent.mojang.com{s}javaPatchNotes.json")
+    upd_map = {}
+    for entry in notes.get("entries", []):
+        ver = entry.get("version", "").strip()
+        title = entry.get("title", "").strip()
+        if ver and title:
+            upd_map[ver] = title
+    write_json("net.minecraft/updates.json", {"formatVersion": 1, "updates": upd_map})
+except Exception as e:
+    print("Patch notes titles sync error:", e)
 
 # 4. Fabric Loader и Intermediary
 try:
@@ -164,78 +177,116 @@ try:
         }
         sha = write_json(f"net.fabricmc.intermediary/{ver_str}.json", v_obj)
         i_vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"equals": ver_str, "uid": "net.minecraft"}], "sha256": sha, "recommended": True})
-    if i_vers:
-        idx_sha = write_json("net.fabricmc.intermediary/index.json", {"formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "versions": i_vers})
-        add_package("net.fabricmc.intermediary", "Intermediary Mappings", idx_sha)
+if i_vers:
+idx_sha = write_json("net.fabricmc.intermediary/index.json", {"formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "versions": i_vers})
+add_package("net.fabricmc.intermediary", "Intermediary Mappings", idx_sha)
 except Exception as e:
-    print("Fabric sync error:", e)
-
-# 5. Quilt, Legacy Fabric, OrnitheMC
+print("Fabric sync error:", e)
 meta_apis = [
-    ("org.quiltmc.quilt-loader", "Quilt Loader", f"{H}meta.quiltmc.org{s}v3{s}versions{s}loader", f"{H}maven.quiltmc.org{s}repository{s}release{s}", "org.quiltmc.loader.impl.launch.knot.KnotClient"),
-    ("net.legacyfabric.fabric-loader", "Legacy Fabric Loader", f"{H}meta.legacyfabric.net{s}v2{s}versions{s}loader", f"{H}maven.legacyfabric.net{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient"),
-    ("net.ornithemc.osl", "OrnitheMC", f"{H}meta.ornithemc.net{s}v3{s}versions{s}loader", f"{H}maven.ornithemc.net{s}releases{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient"),
+("org.quiltmc.quilt-loader", "Quilt Loader", f"{H}meta.quiltmc.org{s}v3{s}versions{s}loader", f"{H}maven.quiltmc.org{s}repository{s}release{s}", "org.quiltmc.loader.impl.launch.knot.KnotClient"),
+("net.legacyfabric.fabric-loader", "Legacy Fabric Loader", f"{H}meta.legacyfabric.net{s}v2{s}versions{s}loader", f"{H}maven.legacyfabric.net{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient"),
+("net.ornithemc.osl", "OrnitheMC", f"{H}meta.ornithemc.net{s}v3{s}versions{s}loader", f"{H}maven.ornithemc.net{s}releases{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient"),
 ]
 for uid, name, api_url, maven_url, main_cls in meta_apis:
-    try:
-        items = fetch_json(api_url)
-        vers = []
-        for i, it in enumerate(items):
-            ver_str = it.get("version")
-            if not ver_str:
-                continue
-            v_obj = {
-                "formatVersion": 1, "name": name, "uid": uid, "version": ver_str,
-                "releaseTime": "2025-01-01T00:00:00+00:00", "mainClass": main_cls,
-                "libraries": [{"name": it.get("maven", ""), "url": maven_url}] if it.get("maven") else []
-            }
-            sha = write_json(f"{uid}/{ver_str}.json", v_obj)
-            vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "sha256": sha, "recommended": i == 0})
-        if vers:
-            idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": name, "uid": uid, "versions": vers})
-            add_package(uid, name, idx_sha)
-    except Exception as e:
-        print(f"Sync error {name}:", e)
 try:
-    babric_meta = fetch_json(f"{H}meta.babric.glass{s}v2{s}versions{s}loader")
-    
-    for uid, bname, reqs in [
-        ("babric.fabric-loader", "Babric", [{"equals": "b1.7.3", "uid": "net.minecraft"}]),
-        ("babric.bta", "Babric (BTA)", [])
-    ]:
-        b_vers = []
-        for i, v in enumerate(babric_meta):
-            ver_str = v.get("version")
-            if not ver_str: continue
-            v_obj = {
-                "formatVersion": 1, "name": bname, "uid": uid, "version": ver_str,
-                "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs,
-                "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-                "libraries": [{"name": v.get("maven", f"babric:fabric-loader:{ver_str}"), "url": f"{H}maven.glass-launcher.net{s}babric{s}"}]
-            }
-            sha = write_json(f"{uid}/{ver_str}.json", v_obj)
-            b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
-        if b_vers:
-            idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
-            add_package(uid, bname, idx_sha)
+items = fetch_json(api_url)
+vers = []
+for i, it in enumerate(items):
+ver_str = it.get("version")
+if not ver_str:
+continue
+v_obj = {
+"formatVersion": 1, "name": name, "uid": uid, "version": ver_str,
+"releaseTime": "2025-01-01T00:00:00+00:00", "mainClass": main_cls,
+"libraries": [{"name": it.get("maven", ""), "url": maven_url}] if it.get("maven") else []
+}
+sha = write_json(f"{uid}/{ver_str}.json", v_obj)
+vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "sha256": sha, "recommended": i == 0})
+if vers:
+idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": name, "uid": uid, "versions": vers})
+add_package(uid, name, idx_sha)
 except Exception as e:
-    print("Babric sync error:", e)
+print(f"Sync error {name}:", e)
+try:
+nf_data = fetch_json(f"{H}maven.neoforged.net{s}api{s}maven{s}versions{s}releases{s}net{s}neoforged{s}neoforge")
+nf_vers = []
+for i, ver_str in enumerate(reversed(nf_data.get("versions", []))):
+parts = ver_str.split(".")
+mc_ver = f"1.{parts[0]}.{parts[1]}" if len(parts) >= 2 and parts[1] != "0" else (f"1.{parts[0]}" if parts else "")
+reqs = [{"equals": mc_ver, "uid": "net.minecraft"}] if mc_ver else []
+v_obj = {
+"formatVersion": 1, "name": "NeoForge", "uid": "net.neoforged", "version": ver_str,
+"releaseTime": "2025-01-01T00:00:00+00:00", "requires": reqs
+}
+sha = write_json(f"net.neoforged/{ver_str}.json", v_obj)
+nf_vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
+if nf_vers:
+idx_sha = write_json("net.neoforged/index.json", {"formatVersion": 1, "name": "NeoForge", "uid": "net.neoforged", "versions": nf_vers})
+add_package("net.neoforged", "NeoForge", idx_sha)
+except Exception as e:
+print("NeoForge sync error:", e)
+try:
+fg_promos = fetch_json(f"{H}files.minecraftforge.net{s}net{s}minecraftforge{s}forge{s}promotions_slim.json").get("promos", {})
+fg_vers = []
+seen_fg = set()
+for key, fg_ver in sorted(fg_promos.items(), reverse=True):
+mc_ver = key.split("-")[0]
+full_ver = f"{mc_ver}-{fg_ver}" if "-" not in fg_ver else fg_ver
+if full_ver in seen_fg:
+continue
+seen_fg.add(full_ver)
+reqs = [{"equals": mc_ver, "uid": "net.minecraft"}]
+v_obj = {
+"formatVersion": 1, "name": "Forge", "uid": "net.minecraftforge", "version": fg_ver,
+"releaseTime": "2025-01-01T00:00:00+00:00", "requires": reqs
+}
+sha = write_json(f"net.minecraftforge/{fg_ver}.json", v_obj)
+fg_vers.append({"version": fg_ver, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": key.endswith("-recommended")})
+if fg_vers:
+idx_sha = write_json("net.minecraftforge/index.json", {"formatVersion": 1, "name": "Forge", "uid": "net.minecraftforge", "versions": fg_vers})
+add_package("net.minecraftforge", "Forge", idx_sha)
+except Exception as e:
+print("Forge sync error:", e)
 
+7. Babric и доп. загрузчики
+
+try:
+babric_meta = fetch_json(f"{H}meta.babric.glass{s}v2{s}versions{s}loader")
+for uid, bname, reqs in [
+("babric.fabric-loader", "Babric", [{"equals": "b1.7.3", "uid": "net.minecraft"}]),
+("babric.bta", "Babric (BTA)", [])
+]:
+b_vers = []
+for i, v in enumerate(babric_meta):
+ver_str = v.get("version")
+if not ver_str: continue
+v_obj = {
+"formatVersion": 1, "name": bname, "uid": uid, "version": ver_str,
+"releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs,
+"mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+"libraries": [{"name": v.get("maven", f"babric:fabric-loader:{ver_str}"), "url": f"{H}maven.glass-launcher.net{s}babric{s}"}]
+}
+sha = write_json(f"{uid}/{ver_str}.json", v_obj)
+b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
+if b_vers:
+idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
+add_package(uid, bname, idx_sha)
+except Exception as e:
+print("Babric sync error:", e)
 extra_loaders = [
-    ("net.modificationstation.stationapi", "StationAPI", "2.0-alpha.3", "b1.7.3"),
-    ("com.risugami.modloader", "ModLoader", "b1.7.3", "b1.7.3"),
-    ("org.dimdev.rift", "Rift", "1.0.4-77", "1.13.2"),
-    ("com.unascribed.nilloader", "NilLoader", "1.3.6", None)
+("net.modificationstation.stationapi", "StationAPI", "2.0-alpha.3", "b1.7.3"),
+("com.risugami.modloader", "ModLoader", "b1.7.3", "b1.7.3"),
+("org.dimdev.rift", "Rift", "1.0.4-77", "1.13.2"),
+("com.unascribed.nilloader", "NilLoader", "1.3.6", None)
 ]
 for uid, lname, lver, req_mc in extra_loaders:
-    reqs = [{"equals": req_mc, "uid": "net.minecraft"}] if req_mc else []
-    v_obj = {"formatVersion": 1, "name": lname, "uid": uid, "version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs}
-    sha = write_json(f"{uid}/{lver}.json", v_obj)
-    idx_sha = write_json(f"{uid}/index.json", {
-        "formatVersion": 1, "name": lname, "uid": uid,
-        "versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]
-    })
-    add_package(uid, lname, idx_sha)
-
+reqs = [{"equals": req_mc, "uid": "net.minecraft"}] if req_mc else []
+v_obj = {"formatVersion": 1, "name": lname, "uid": uid, "version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs}
+sha = write_json(f"{uid}/{lver}.json", v_obj)
+idx_sha = write_json(f"{uid}/index.json", {
+"formatVersion": 1, "name": lname, "uid": uid,
+"versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]
+})
+add_package(uid, lname, idx_sha)
 print("All done cleanly!")
 
