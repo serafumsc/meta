@@ -210,42 +210,52 @@ except Exception as e:
 
 # 7. Babric и доп. загрузчики
 try:
-babric_meta = fetch_json(f"{H}meta.babric.glass{s}v2{s}versions{s}loader")
-for uid, bname, reqs in [
-("babric.fabric-loader", "Babric", [{"equals": "b1.7.3", "uid": "net.minecraft"}]),
-("babric.bta", "Babric (BTA)", [])
-]:
-b_vers = []
-for i, v in enumerate(babric_meta):
-ver_str = v.get("version")
-if not ver_str: continue
-v_obj = {
-"formatVersion": 1, "name": bname, "uid": uid, "version": ver_str,
-"releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs,
-"mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-"libraries": [{"name": v.get("maven", f"babric:fabric-loader:{ver_str}"), "url": f"{H}maven.glass-launcher.net{s}babric{s}"}]
-}
-sha = write_json(f"{uid}/{ver_str}.json", v_obj)
-b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
-if b_vers:
-idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
-add_package(uid, bname, idx_sha)
+    babric_meta = fetch_json(f"{H}meta.babric.glass{s}v2{s}versions{s}loader")
+    for uid, bname, reqs in [
+        ("babric.fabric-loader", "Babric", [{"equals": "b1.7.3", "uid": "net.minecraft"}]),
+        ("babric.bta", "Babric (BTA)", [])
+    ]:
+        b_vers = []
+        for i, v in enumerate(babric_meta):
+            ver_str = v.get("version")
+            if not ver_str:
+                continue
+            v_obj = {
+                "formatVersion": 1,
+                "name": bname,
+                "uid": uid,
+                "version": ver_str,
+                "releaseTime": "2024-01-01T00:00:00+00:00",
+                "requires": reqs,
+                "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+                "libraries": [{"name": v.get("maven", f"babric:fabric-loader:{ver_str}"), "url": f"{H}maven.glass-launcher.net{s}babric{s}"}]
+            }
+            sha = write_json(f"{uid}/{ver_str}.json", v_obj)
+            b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
+        if b_vers:
+            idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
+            add_package(uid, bname, idx_sha)
 except Exception as e:
-print("Babric sync error:", e)
+    print("Babric sync error:", e)
+
 extra_loaders = [
-("net.modificationstation.stationapi", "StationAPI", "2.0-alpha.3", "b1.7.3"),
-("com.risugami.modloader", "ModLoader", "b1.7.3", "b1.7.3"),
-("org.dimdev.rift", "Rift", "1.0.4-77", "1.13.2"),
-("com.unascribed.nilloader", "NilLoader", "1.3.6", None)
+    ("net.modificationstation.stationapi", "StationAPI", "2.0-alpha.3", "b1.7.3"),
+    ("com.risugami.modloader", "ModLoader", "b1.7.3", "b1.7.3"),
+    ("org.dimdev.rift", "Rift", "1.0.4-77", "1.13.2"),
+    ("com.unascribed.nilloader", "NilLoader", "1.3.6", None)
 ]
 for uid, lname, lver, req_mc in extra_loaders:
-reqs = [{"equals": req_mc, "uid": "net.minecraft"}] if req_mc else []
-v_obj = {"formatVersion": 1, "name": lname, "uid": uid, "version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs}
-sha = write_json(f"{uid}/{lver}.json", v_obj)
-idx_sha = write_json(f"{uid}/index.json", {
-"formatVersion": 1, "name": lname, "uid": uid,
-"versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]
-})
-add_package(uid, lname, idx_sha)
+    reqs = [{"equals": req_mc, "uid": "net.minecraft"}] if req_mc else []
+    v_obj = {"formatVersion": 1, "name": lname, "uid": uid, "version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs}
+    sha = write_json(f"{uid}/{lver}.json", v_obj)
+    idx_sha = write_json(f"{uid}/index.json", {
+        "formatVersion": 1,
+        "name": lname,
+        "uid": uid,
+        "versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]
+    })
+    add_package(uid, lname, idx_sha)
+
 print("All done cleanly!")
+
 
