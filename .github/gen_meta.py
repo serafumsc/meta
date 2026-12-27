@@ -160,14 +160,19 @@ except Exception as e:
     print("Patch notes titles sync error:", e)
 
 # 4. Fabric Loader и Intermediary
+# 4. Fabric Loader и Intermediary
 try:
     f_loaders = fetch_json(f"{H}meta.fabricmc.net{s}v2{s}versions{s}loader")
     fl_vers = []
     for i, item in enumerate(f_loaders):
         ver_str = item.get("version")
-        if not ver_str: continue
+        if not ver_str:
+            continue
         v_obj = {
-            "formatVersion": 1, "name": "Fabric Loader", "uid": "net.fabricmc.fabric-loader", "version": ver_str,
+            "formatVersion": 1,
+            "name": "Fabric Loader",
+            "uid": "net.fabricmc.fabric-loader",
+            "version": ver_str,
             "releaseTime": "2025-01-01T00:00:00+00:00",
             "requires": [{"uid": "net.fabricmc.intermediary"}],
             "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
@@ -183,86 +188,25 @@ try:
     i_vers = []
     for item in inter_list:
         ver_str = item.get("version")
-        if not ver_str: continue
+        if not ver_str:
+            continue
         v_obj = {
-            "formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "version": ver_str,
+            "formatVersion": 1,
+            "name": "Intermediary Mappings",
+            "uid": "net.fabricmc.intermediary",
+            "version": ver_str,
             "releaseTime": "2025-01-01T00:00:00+00:00",
             "requires": [{"equals": ver_str, "uid": "net.minecraft"}],
             "libraries": [{"name": item.get("maven", f"net.fabricmc:intermediary:{ver_str}"), "url": f"{H}maven.fabricmc.net{s}"}],
             "+tweakers": ["net.fabricmc.loader.launch.knot.KnotTweaker"]
         }
-                sha = write_json(f"net.fabricmc.intermediary/{ver_str}.json", v_obj)
+        sha = write_json(f"net.fabricmc.intermediary/{ver_str}.json", v_obj)
         i_vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"equals": ver_str, "uid": "net.minecraft"}], "sha256": sha, "recommended": True})
     if i_vers:
         idx_sha = write_json("net.fabricmc.intermediary/index.json", {"formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "versions": i_vers})
         add_package("net.fabricmc.intermediary", "Intermediary Mappings", idx_sha)
 except Exception as e:
     print("Fabric sync error:", e)
-meta_apis = [
-("org.quiltmc.quilt-loader", "Quilt Loader", f"{H}meta.quiltmc.org{s}v3{s}versions{s}loader", f"{H}maven.quiltmc.org{s}repository{s}release{s}", "org.quiltmc.loader.impl.launch.knot.KnotClient"),
-("net.legacyfabric.fabric-loader", "Legacy Fabric Loader", f"{H}meta.legacyfabric.net{s}v2{s}versions{s}loader", f"{H}maven.legacyfabric.net{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient"),
-("net.ornithemc.osl", "OrnitheMC", f"{H}meta.ornithemc.net{s}v3{s}versions{s}loader", f"{H}maven.ornithemc.net{s}releases{s}", "net.fabricmc.loader.impl.launch.knot.KnotClient"),
-]
-for uid, name, api_url, maven_url, main_cls in meta_apis:
-try:
-items = fetch_json(api_url)
-vers = []
-for i, it in enumerate(items):
-ver_str = it.get("version")
-if not ver_str:
-continue
-v_obj = {
-"formatVersion": 1, "name": name, "uid": uid, "version": ver_str,
-"releaseTime": "2025-01-01T00:00:00+00:00", "mainClass": main_cls,
-"libraries": [{"name": it.get("maven", ""), "url": maven_url}] if it.get("maven") else []
-}
-sha = write_json(f"{uid}/{ver_str}.json", v_obj)
-vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "sha256": sha, "recommended": i == 0})
-if vers:
-idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": name, "uid": uid, "versions": vers})
-add_package(uid, name, idx_sha)
-except Exception as e:
-print(f"Sync error {name}:", e)
-try:
-nf_data = fetch_json(f"{H}maven.neoforged.net{s}api{s}maven{s}versions{s}releases{s}net{s}neoforged{s}neoforge")
-nf_vers = []
-for i, ver_str in enumerate(reversed(nf_data.get("versions", []))):
-parts = ver_str.split(".")
-mc_ver = f"1.{parts[0]}.{parts[1]}" if len(parts) >= 2 and parts[1] != "0" else (f"1.{parts[0]}" if parts else "")
-reqs = [{"equals": mc_ver, "uid": "net.minecraft"}] if mc_ver else []
-v_obj = {
-"formatVersion": 1, "name": "NeoForge", "uid": "net.neoforged", "version": ver_str,
-"releaseTime": "2025-01-01T00:00:00+00:00", "requires": reqs
-}
-sha = write_json(f"net.neoforged/{ver_str}.json", v_obj)
-nf_vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
-if nf_vers:
-idx_sha = write_json("net.neoforged/index.json", {"formatVersion": 1, "name": "NeoForge", "uid": "net.neoforged", "versions": nf_vers})
-add_package("net.neoforged", "NeoForge", idx_sha)
-except Exception as e:
-print("NeoForge sync error:", e)
-try:
-fg_promos = fetch_json(f"{H}files.minecraftforge.net{s}net{s}minecraftforge{s}forge{s}promotions_slim.json").get("promos", {})
-fg_vers = []
-seen_fg = set()
-for key, fg_ver in sorted(fg_promos.items(), reverse=True):
-mc_ver = key.split("-")[0]
-full_ver = f"{mc_ver}-{fg_ver}" if "-" not in fg_ver else fg_ver
-if full_ver in seen_fg:
-continue
-seen_fg.add(full_ver)
-reqs = [{"equals": mc_ver, "uid": "net.minecraft"}]
-v_obj = {
-"formatVersion": 1, "name": "Forge", "uid": "net.minecraftforge", "version": fg_ver,
-"releaseTime": "2025-01-01T00:00:00+00:00", "requires": reqs
-}
-sha = write_json(f"net.minecraftforge/{fg_ver}.json", v_obj)
-fg_vers.append({"version": fg_ver, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": key.endswith("-recommended")})
-if fg_vers:
-idx_sha = write_json("net.minecraftforge/index.json", {"formatVersion": 1, "name": "Forge", "uid": "net.minecraftforge", "versions": fg_vers})
-add_package("net.minecraftforge", "Forge", idx_sha)
-except Exception as e:
-print("Forge sync error:", e)
 
 7. Babric и доп. загрузчики
 
