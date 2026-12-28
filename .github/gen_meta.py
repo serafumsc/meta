@@ -255,9 +255,9 @@ if all_mc:
 		}
 		sha = write_json(f"net.fabricmc.intermediary/{ver_str}.json", v_obj)
 		i_vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"equals": ver_str, "uid": "net.minecraft"}], "sha256": sha, "recommended": True})
-	if i_vers:
-		idx_sha = write_json("net.fabricmc.intermediary/index.json", {"formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "versions": i_vers})
-		add_package("net.fabricmc.intermediary", "Intermediary Mappings", idx_sha)
+		if i_vers:
+			idx_sha = write_json("net.fabricmc.intermediary/index.json", {"formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "versions": i_vers})
+			add_package("net.fabricmc.intermediary", "Intermediary Mappings", idx_sha)
 except Exception as e:
 	print("Fabric sync error:", e)
 
