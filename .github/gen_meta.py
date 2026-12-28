@@ -199,14 +199,6 @@ try:
 except Exception as e:
     print("Patch notes error:", e)
 
-for b_inter_uid in ["babric.intermediary", "babric/intermediary"]:
-    bi_sha = write_json(f"{b_inter_uid}/b1.7.3.json", {
-        "formatVersion": 1, "name": "Babric Intermediary", "uid": b_inter_uid, "version": "b1.7.3",
-        "releaseTime": "2024-01-01T00:00:00+00:00", "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}],
-        "libraries": [{"name": "babric:intermediary:b1.7.3", "url": BABRIC_MAVEN}],
-        "+tweakers": ["net.fabricmc.loader.launch.knot.KnotTweaker"]
-    })
-    bi_idx_sha = write_json(f"{b_inter_uid}/index.json", {
         try:
     lw2_url = f"{PRISM_META}{s}v1{s}org.lwjgl{s}2.9.4-nightly-20150209.json"
     lw2_data = fetch_json(lw2_url)
