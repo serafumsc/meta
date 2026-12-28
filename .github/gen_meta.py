@@ -37,23 +37,28 @@ def sync_prism_component(uid, display_name, full_sync=True):
 	base_url = f"{PRISM_META}{s}v1{s}{uid}"
 	try:
 		idx_data = fetch_json(f"{base_url}{s}index.json")
-		versions = idx_data.get("versions", [])
-		if full_sync:
-			for v in versions:
-				ver = v.get("version")
-				if not ver:
+		valid_versions = []
+		for v in idx_data.get("versions", []):
+			ver = v.get("version")
+			if not ver:
+				continue
+			target_file = f"{uid}/{ver}.json"
+			if full_sync and not os.path.exists(target_file):
+				try:
+					v_data = fetch_json(f"{base_url}{s}{urllib.parse.quote(ver)}.json")
+					sha = write_json(target_file, v_data)
+					v["sha256"] = sha
+				except Exception as ve:
+					print(f"Skip {uid} {ver}:", ve)
 					continue
-				target_file = f"{uid}/{ver}.json"
-				if not os.path.exists(target_file):
-					try:
-						v_data = fetch_json(f"{base_url}{s}{urllib.parse.quote(ver)}.json")
-						sha = write_json(target_file, v_data)
-						v["sha256"] = sha
-					except Exception as ve:
-						print(f"Skip {uid} {ver}:", ve)
+			if os.path.exists(target_file):
+				with open(target_file, "rb") as tf:
+					v["sha256"] = hashlib.sha256(tf.read()).hexdigest()
+				valid_versions.append(v)
+		idx_data["versions"] = valid_versions
 		idx_sha = write_json(f"{uid}/index.json", idx_data)
 		add_package(uid, idx_data.get("name", display_name), idx_sha)
-		print(f"Synced {uid}: {len(versions)} versions")
+		print(f"Synced {uid}: {len(valid_versions)} versions")
 		return idx_data
 	except Exception as e:
 		print(f"Prism component sync error ({uid}):", e)
