@@ -199,7 +199,7 @@ try:
 except Exception as e:
     print("Patch notes error:", e)
 
-        try:
+try:
     lw2_url = f"{PRISM_META}{s}v1{s}org.lwjgl{s}2.9.4-nightly-20150209.json"
     lw2_data = fetch_json(lw2_url)
     lw2_sha = write_json("org.lwjgl/2.9.4-nightly-20150209.json", lw2_data)
