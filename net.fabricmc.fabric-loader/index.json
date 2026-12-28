@@ -4,2809 +4,6634 @@
   "uid": "net.fabricmc.fabric-loader",
   "versions": [
     {
-      "version": "0.20.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": true,
+      "releaseTime": "2026-10-19T19:02:12+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4d2dcd6a8fb4d6f36e238cbc75e449b93db1467ca6e5986d5a9fc627f3e1ec65",
-      "recommended": true
+      "type": "release",
+      "version": "0.20.1"
     },
     {
-      "version": "0.20.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2026-10-15T10:23:56+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "051c950f34de8c212afcbbf52ffda07116fc05187fbc78980c447b9728661af0",
-      "recommended": false
+      "type": "release",
+      "version": "0.20.0"
     },
     {
-      "version": "0.19.5",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2026-08-28T11:01:04+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "48ff6013ec28d95d56fbb57db2f3737f382ecdde6c16b515d6b69f16ab876c2a",
-      "recommended": false
+      "type": "release",
+      "version": "0.19.5"
     },
     {
-      "version": "0.19.4",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2026-08-26T17:49:36+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "531531b51323383923a8878ec33b456f611058fc509c9df1331ed6e79390fc45",
-      "recommended": false
+      "type": "release",
+      "version": "0.19.4"
     },
     {
-      "version": "0.19.3",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2026-06-01T17:23:10+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "2b94be2878f2499233ae79a31f0ddcabd30d6402e5055b5d1fee54afd2bd7821",
-      "recommended": false
+      "type": "release",
+      "version": "0.19.3"
     },
     {
-      "version": "0.19.2",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2026-04-15T18:24:37+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "32f114e3751d53c19813d9e2a38a4b2877bc4fe53be00551dac91af4469bd5c3",
-      "recommended": false
+      "type": "release",
+      "version": "0.19.2"
     },
     {
-      "version": "0.19.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2026-04-09T13:44:55+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "1d3415f6b0588f509cd6c48c8bb2bffd11a74d6f4030f090cc1cebf7f09b219b",
-      "recommended": false
+      "type": "release",
+      "version": "0.19.1"
     },
     {
-      "version": "0.19.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2026-04-07T18:07:15+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e65bb297fe00a1c286ab6178f419e21bab93ab3f55c0e7d765bbff97025ae5b4",
-      "recommended": false
+      "type": "release",
+      "version": "0.19.0"
     },
     {
-      "version": "0.18.6",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2026-04-01T15:40:48+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "241472ab011d61e9d8998eaf5eb8bb248867b995028a59125b00b6b0c58b36b2",
-      "recommended": false
+      "type": "release",
+      "version": "0.18.6"
     },
     {
-      "version": "0.18.5",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2026-03-25T12:18:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "f85f6e60acfa49d7d5602cba38bbb5993399b533d74e932b40942768dede037e",
-      "recommended": false
+      "type": "release",
+      "version": "0.18.5"
     },
     {
-      "version": "0.18.4",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-12-24T19:25:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "d3ca931afbf1efe5b7645bb3422442bd63758f7a657b1ede6975620c6e052106",
-      "recommended": false
+      "type": "release",
+      "version": "0.18.4"
     },
     {
-      "version": "0.18.3",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-12-16T17:05:29+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "302bf2df27a5f80c5a3664b281dc0c8c9084236a3e88d64868543db11744e7c7",
-      "recommended": false
+      "type": "release",
+      "version": "0.18.3"
     },
     {
-      "version": "0.18.2",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-12-09T18:10:38+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "df8465a43d08b01fdce2dfc689915c4188934065250721fda3f759611059377b",
-      "recommended": false
+      "type": "release",
+      "version": "0.18.2"
     },
     {
-      "version": "0.18.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-11-20T15:00:53+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "350fa61499c8643c272e0d30b9a9f4e4d143f4b76656994888f8c2e8ca5a719a",
-      "recommended": false
+      "type": "release",
+      "version": "0.18.1"
     },
     {
-      "version": "0.18.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-11-08T22:18:50+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "a9d4d8ee936e3e587ac464a5787a48a2e3b62ec2612b5ce8be544a5a61656fc3",
-      "recommended": false
+      "type": "release",
+      "version": "0.18.0"
     },
     {
-      "version": "0.17.3",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-10-09T16:09:34+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "785fa30038f69a10cb8ae5053c9a591c96e4072d48bd92c2654e281bdd07b146",
-      "recommended": false
+      "type": "release",
+      "version": "0.17.3"
     },
     {
-      "version": "0.17.2",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-08-08T13:20:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "635c29eeb2bab0e5af97e9cd40d4f76653ede75f9b29390d89f56efe16b30691",
-      "recommended": false
+      "type": "release",
+      "version": "0.17.2"
     },
     {
-      "version": "0.17.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-08-06T09:28:46+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "153d1b5d82c71094397648e0b74cef9472ebbc1ccbd001cfefc0e2a2ecdfe3e3",
-      "recommended": false
+      "type": "release",
+      "version": "0.17.1"
     },
     {
-      "version": "0.17.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-07-29T15:24:33+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "66852eb2b57744d145bf2d2f78a2c2908a3343eafb6fa8caba4034e33bb2f034",
-      "recommended": false
+      "type": "release",
+      "version": "0.17.0"
     },
     {
-      "version": "0.16.14",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-04-16T17:38:39+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "6c78d00f0efa385a5df26333b05d2ed6b5f399aaf569674139b9ec3311888d2e",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.14"
     },
     {
-      "version": "0.16.13",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-04-08T14:43:34+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "91f7b27164ca21ee30383160b018a28b16b9939bbf047799199a64a7dc3cd80c",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.13"
     },
     {
-      "version": "0.16.12",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-04-02T12:53:18+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9708fd53e787892fe8c371fb8559a1423ed4dbe52ade59ed5ee7b186dfe32ba3",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.12"
     },
     {
-      "version": "0.16.11",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-04-01T17:23:36+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c9b8bf5df973f4577f27703271d1aa793c2eaf138a1860d92d355847bfa29e6b",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.11"
     },
     {
-      "version": "0.16.10",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2025-01-08T16:07:17+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "72f21f408f0d72a27223afeef110020f3a6195cdaf767a818098acd53901df0b",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.10"
     },
     {
-      "version": "0.16.9",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-10-30T14:54:03+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "11b07e1c2b4e373e6000c42414324ed3436e2169b37cf4a785e9fb232286b7f1",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.9"
     },
     {
-      "version": "0.16.8",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-10-26T18:34:09+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9ca833da995f58922cf70d79ef809326f6d21097b25380dd3f3d9a08a06ac1f4",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.8"
     },
     {
-      "version": "0.16.7",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-10-10T15:53:58+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "982edbbaf41a2d9efcaf40de44f061bb5a4db3b096b1ce96f746a24647b22d85",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.7"
     },
     {
-      "version": "0.16.6",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-10-09T18:41:05+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7bb7a8ac20b13888de6e3c60b1c275f251ea6486675c5f47356af5206865a012",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.6"
     },
     {
-      "version": "0.16.5",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-09-07T14:18:33+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "064aa00561d1fa15d1a7cd39c215b9a667820b5041c4261e18b3992e5b758ecd",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.5"
     },
     {
-      "version": "0.16.4",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-09-03T08:37:06+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9c8156796327e0f38be1ebd8bf33a3909e1b93630c2faa64431de203d96579dc",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.4"
     },
     {
-      "version": "0.16.3",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-08-26T11:56:41+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "79d21849cbe7b008e385a4dc08933efb6a0ad5b452a50b638661e3d492aee6e3",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.3"
     },
     {
-      "version": "0.16.2",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-08-15T18:37:57+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "a707952e2b8775170499e78a3f46a536cce1acccd15b29fcad23203efdd1d0ff",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.2"
     },
     {
-      "version": "0.16.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-08-15T09:23:33+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "0fa793f00b874646d8fd21e01e045f293aed063ec03b557ba484e8477d4c5ea7",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.1"
     },
     {
-      "version": "0.16.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-07-11T16:48:57+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9a90c9ecf5fefc30313e45fb1a213f1d0ad9a7ed73eb560ef6b8036e5dcc0b0f",
-      "recommended": false
+      "type": "release",
+      "version": "0.16.0"
     },
     {
-      "version": "0.15.11",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-05-03T13:26:12+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "161205ff5223f971c90b2a8a335c26a3c59d381cb66bfca2bb2cbfbfb6e76fcf",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.11"
     },
     {
-      "version": "0.15.10",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-04-12T09:48:00+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "745540324df11a0881718bc55ed6fc0dd9b3b22fba357674f03b2a8a5c2761b3",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.10"
     },
     {
-      "version": "0.15.9",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-04-01T11:07:35+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "42cfff3bc26cab64e5a39c1185e1820dfc7062bc4e40636a6939c759b4d59cd5",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.9"
     },
     {
-      "version": "0.15.8",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-04-01T10:39:02+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "6da21c1e1ec5c27673a16f5b94a1e8bd0276fb7fe089cbd565a6de30233ef083",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.8"
     },
     {
-      "version": "0.15.7",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-02-13T14:05:57+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "22144ec95c3bfd1986432598fb7d89a57d926083fe8bd94eeeac9d4a8d05209d",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.7"
     },
     {
-      "version": "0.15.6",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-01-17T17:02:00+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "dd82d90c8b035d14ac4ec47db5e1aebd9254971bc014dbdc9883d35c80a1e837",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.6"
     },
     {
-      "version": "0.15.5",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-01-15T20:13:20+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "783aafe070c2f46e47ff831c0ea6ee1d2926fbebb5ca1042bde59439aaa799bc",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.5"
     },
     {
-      "version": "0.15.4",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2024-01-15T09:41:18+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "128931b2b6f515e907ef65d2a9949b087b3883652bde2057e6b7d6be3ed10dab",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.4"
     },
     {
-      "version": "0.15.3",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-12-18T15:22:18+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3f8720c0e756dc0589e5d5b268ac7b3e16d0a817c341a84b32f0cfe26be6cc21",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.3"
     },
     {
-      "version": "0.15.2",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-12-14T10:29:22+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "f3c879e8c157ada8171e43114ff86a2146440e3db93c36e144b9ab2c84eb8e0c",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.2"
     },
     {
-      "version": "0.15.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-12-08T09:32:00+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "d5f9d7444df25b8ebe375d5394aed217836069444fb05746664b62b13c12b074",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.1"
     },
     {
-      "version": "0.15.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-11-28T18:04:03+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "04a24548c07671138f7b7975bc3194b62feef79ea14383c0f482457d769d8512",
-      "recommended": false
+      "type": "release",
+      "version": "0.15.0"
     },
     {
-      "version": "0.14.25",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-11-27T14:06:26+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "14a36ac45fd9e745f9d922f6ec94185b5f829c288bf3ae02235018cbbdaac903",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.25"
     },
     {
-      "version": "0.14.24",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-10-24T12:04:14+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "cc85c31d00af6dfebb609d4fcd93cb61fc0674f85e0efa55993300eedabdd5ef",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.24"
     },
     {
-      "version": "0.14.23",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-10-04T20:59:32+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "93a3bff8425a6e9be34ce6eb2b9f23156ab7752ae5c6e6fd36dea2c330ca2f9a",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.23"
     },
     {
-      "version": "0.14.22",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-08-02T17:48:51+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "210307a1ba19e57982f19ac83cd88598ea0109834eed4247214eda921463e415",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.22"
     },
     {
-      "version": "0.14.21",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-05-26T15:45:22+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "eb8927a5c5625a480de6df5d32f50e7a9db67c04899a55a75969fbd080708cef",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.21"
     },
     {
-      "version": "0.14.20",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-05-22T18:15:42+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "0d7b92e7aba6a19d12188accd90bb2a91237bb144f8ae772321bbad71feddc27",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.20"
     },
     {
-      "version": "0.14.19",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-04-01T10:50:23+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "585c5773f4a058c524d0f5b47e8d9ec1e196134eae192416bab0395c41606f05",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.19"
     },
     {
-      "version": "0.14.18",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-03-22T16:41:14+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "76f1c0d51f464df75fcf5291351fe29092651cf6fa8100a45dacdffb6fd14a6d",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.18"
     },
     {
-      "version": "0.14.17",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-02-25T20:40:27+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "b12f240f7961c9359e44b12a01a0123acc0079291fc68856ee2a03b172c51446",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.17"
     },
     {
-      "version": "0.14.16",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-02-24T23:32:44+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9f8a0932e948c83e0cd9b0bda80c1b65c013edc142d68d65adb94bdd39d449f2",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.16"
     },
     {
-      "version": "0.14.15",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-02-22T09:54:25+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "0ee5f2121e6c2a6e4036310807d51e0ac235d7dc6f3868d49f61c8f1934b4e57",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.15"
     },
     {
-      "version": "0.14.14",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-02-04T13:56:29+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c8db075520f144fd156f2d3aaeaeceaf8217d97de84e362df86d821b6a90be79",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.14"
     },
     {
-      "version": "0.14.13",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2023-01-18T15:14:07+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "8949e612042fffc016ccdc68f78c7c625514c880a581527b83c514fe4ca41d6e",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.13"
     },
     {
-      "version": "0.14.12",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-12-20T15:02:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3f178c0c51fad9850fb38b1d793d92751071b4773632676d7405708d71126d9d",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.12"
     },
     {
-      "version": "0.14.11",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-11-29T19:59:19+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "db13c0299bc0cd79254426ea40ca2a911d698b9f775919079f1d1829e1d00eff",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.11"
     },
     {
-      "version": "0.14.10",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-10-19T21:24:55+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7e7460122a122e9e62ea1dcb229e1beb2afff6dde5a72b3c5d60ebf96d1512cb",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.10"
     },
     {
-      "version": "0.14.9",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-08-05T17:01:17+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "890f2316227c926e238e519953198c7216e82288eda44e8b3ee3d7c3dd2aeb35",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.9"
     },
     {
-      "version": "0.14.8",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-06-15T19:03:26+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e007db18337e964f211f7793346f8cc79a45fec9df3842ba7b92985a4e89fc48",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.8"
     },
     {
-      "version": "0.14.7",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-06-08T15:48:59+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "d5ebf0c777eec82d46a61720df5c08858630365b4569d77c549aee551bbc02b7",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.7"
     },
     {
-      "version": "0.14.6",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-05-19T23:37:32+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e6eec8feeaa7ad39d1628b1d43e1ad5e99d5fe94084a1970f707626b23eecc9c",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.6"
     },
     {
-      "version": "0.14.5",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-05-08T16:23:10+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4a8ea8959305ce5c5e2de2812a097d169c61b6ab7c5346faad99127a79025de2",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.5"
     },
     {
-      "version": "0.14.4",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-05-01T13:20:51+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9995d53cca859eec40287394eefca59ed7a5584fc2cbcc0ff7b8ac482d44d63b",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.4"
     },
     {
-      "version": "0.14.3",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-04-25T22:35:54+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "dcb0f15188fe5341069c92c90423d37691ddd460011d133a4a4ca75c0ed0fdce",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.3"
     },
     {
-      "version": "0.14.2",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-04-24T03:56:20+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "04bbc84c6490fd2885069429130f40704ef8e183f0b0a5061eef6f9688e78fa1",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.2"
     },
     {
-      "version": "0.14.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-04-22T18:59:08+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "574c854054170a21df00c534f390e7863e6e50808397a38677e26833f6b989d6",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.1"
     },
     {
-      "version": "0.14.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-04-20T19:37:58+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "b091ab7f4e95ca76e193f11a36766bf3e8661f82def9b426a861cfd4be4bc5b2",
-      "recommended": false
+      "type": "release",
+      "version": "0.14.0"
     },
     {
-      "version": "0.13.3",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-02-21T12:28:09+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "980744492c3241452cc15ed9f123637fd9f7de0bcf8ec3a509b61daa7686141e",
-      "recommended": false
+      "type": "release",
+      "version": "0.13.3"
     },
     {
-      "version": "0.13.2",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-02-11T16:56:49+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e3a7bf745a8265302d52bc71057fcaa91b8b01a2a6df95674f5188501b507d27",
-      "recommended": false
+      "type": "release",
+      "version": "0.13.2"
     },
     {
-      "version": "0.13.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-02-05T19:45:12+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9c22fb16dc45fe76a9cc064fec748ae47581fc7aa4ab66b76888a977d8067903",
-      "recommended": false
+      "type": "release",
+      "version": "0.13.1"
     },
     {
-      "version": "0.13.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2022-02-01T15:03:42+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "15c2d5961d3c5ccf83f231dede9a2f1f5d84c0142f3635313481869130967787",
-      "recommended": false
+      "type": "release",
+      "version": "0.13.0"
     },
     {
-      "version": "0.12.12",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-12-14T20:51:12+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "68c1cecaacb06561e9b96fcf4c4699c5ceb0ea60d196f63ba168e1a921f5615b",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.12"
     },
     {
-      "version": "0.12.11",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-12-10T18:55:50+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3fcf127e26a055ef37786287e890f35caf2dbe37eb65aec39a7a3d83a7eaba2b",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.11"
     },
     {
-      "version": "0.12.10",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-12-10T17:06:53+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "2848e591c4e0bfdce86b998969b1f6476520fc1ae9f041733163ee29224b35d6",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.10"
     },
     {
-      "version": "0.12.9",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-12-09T20:00:33+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "560338669e00054baadaea7a666d09909020ae0c67f698dab1dac22b8dfc8182",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.9"
     },
     {
-      "version": "0.12.8",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-11-30T22:50:25+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "63c256e6d96c4f350a5c4881bd4f2ed5002791eaa27f9316ddba3e841565c123",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.8"
     },
     {
-      "version": "0.12.7",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-11-30T21:53:17+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "91e89777a89e17371f990cf1d090ee0449180d9cb91e2c5101514a6610b063c5",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.7"
     },
     {
-      "version": "0.12.6",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-11-30T12:06:00+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4172fcf3811297ddf357a98f9949e305c47ef92d6c2ddb7542d4a879196025d2",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.6"
     },
     {
-      "version": "0.12.5",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-11-05T15:21:29+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "08d0fc69ddd7eda44ad54d71d50db5489a38b959e27d798f1f636486d6865023",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.5"
     },
     {
-      "version": "0.12.4",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-10-30T21:01:02+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "fabb85402dc44b5a0a132bec46210f06bf87c25b64f54be700b87106bbdb708f",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.4"
     },
     {
-      "version": "0.12.3",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-10-24T18:09:00+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "511c707ab4e003e03983444ac3f3b8ba9fdfaad1c175292bd4f115bf3b42536a",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.3"
     },
     {
-      "version": "0.12.2",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-10-16T12:48:48+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "ea99ce6735caf0259a7f823132ac338d475578d191c3442f77e25c8d9d267eeb",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.2"
     },
     {
-      "version": "0.12.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-10-07T11:50:53+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "a0635fd7dfec4e457b9fa475a95cfcf90a1d7f4734771e19087e3ef4659eedf1",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.1"
     },
     {
-      "version": "0.12.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-10-03T18:47:05+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9973ac855ba3cf5b87c084b47a393298e4dc50c9429690d172c52b8d86aa764a",
-      "recommended": false
+      "type": "release",
+      "version": "0.12.0"
     },
     {
-      "version": "0.11.7",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-09-16T21:30:41+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3b5ab7316712e34d10aed378e57729026ac0a9920ba8291d8e9ab48fa3c6298d",
-      "recommended": false
+      "type": "release",
+      "version": "0.11.7"
     },
     {
-      "version": "0.11.6",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-06-14T03:33:14+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "f84984d9b759ab70b47535100d11ee5d07a7b3fc2b2340a5953fcd83412e0d64",
-      "recommended": false
+      "type": "release",
+      "version": "0.11.6"
     },
     {
-      "version": "0.11.5",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-06-13T14:55:34+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e8c7bf43cfaa5847e3df278efef1ea6991df0a914e3dbd825430b79038d825fd",
-      "recommended": false
+      "type": "release",
+      "version": "0.11.5"
     },
     {
-      "version": "0.11.3",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-03-12T19:13:59+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "d7727bd7a3ada22cb875c4a5ee1c3c942624d682dde3428b0b35059501ee522d",
-      "recommended": false
+      "type": "release",
+      "version": "0.11.3"
     },
     {
-      "version": "0.11.2",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-02-23T19:12:59+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e062200fd0c2fc0450c1cf2966d5d235f2e1ca236862080a0dafff7d91b9e6fb",
-      "recommended": false
+      "type": "release",
+      "version": "0.11.2"
     },
     {
-      "version": "0.11.1",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-01-15T18:37:35+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "56232f00c1b700d39ce0c207fbcb731a64247cb7cfc3409f213053b5cb54fc47",
-      "recommended": false
+      "type": "release",
+      "version": "0.11.1"
     },
     {
-      "version": "0.11.0",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2021-01-10T18:39:29+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "8d4304489c32b8ad8290dfe806515f4faca2df0154d07a5ab1b29a882977970b",
-      "recommended": false
+      "type": "release",
+      "version": "0.11.0"
     },
     {
-      "version": "0.10.8",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-11-15T13:58:02+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "16e73198488b957290ffcc2393b4ecb55544562cee5cb6dab6a503ab2dad5743",
-      "recommended": false
+      "type": "release",
+      "version": "0.10.8"
     },
     {
-      "version": "0.10.7",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-11-14T16:38:24+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3d1de092e25f26a8afea95329910cebdba869ef85bef9e0636a932049acc561d",
-      "recommended": false
+      "type": "release",
+      "version": "0.10.7"
     },
     {
-      "version": "0.10.6+build.214",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-10-30T17:57:06+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3ce7f329c4986b9d1f758420303e487d0681ac7cefe7b349350c56e5ecdb7565",
-      "recommended": false
+      "type": "release",
+      "version": "0.10.6+build.214"
     },
     {
-      "version": "0.10.5+build.213",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-10-26T20:48:36+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "43655edc818de52902465f503aeb94e77763648c1eb36ad963b15e3e5de4727a",
-      "recommended": false
+      "type": "release",
+      "version": "0.10.5+build.213"
     },
     {
-      "version": "0.10.4+build.212",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-10-26T19:01:50+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7c047dd109feb84d61ff35be3fc64fa8662cd21d0cbfd4533083d0af0536cdb8",
-      "recommended": false
+      "type": "release",
+      "version": "0.10.4+build.212"
     },
     {
-      "version": "0.10.3+build.211",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-10-20T06:48:07+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7414aaf35c7977827626c18d1585a61bf9d9fb5652971c0e4468019d00142d0e",
-      "recommended": false
+      "type": "release",
+      "version": "0.10.3+build.211"
     },
     {
-      "version": "0.10.2+build.210",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-10-17T14:59:53+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "be2a6754fb1f82c8248c7d1a2128b6c074a5d8bcebe86eb3d16d7e541ace7864",
-      "recommended": false
+      "type": "release",
+      "version": "0.10.2+build.210"
     },
     {
-      "version": "0.10.1+build.209",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-10-05T18:06:12+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "d33bb65c2eb7bc82ee62b2011ebf3a8849f1ef6ec6fdca04da5f590cb766211b",
-      "recommended": false
+      "type": "release",
+      "version": "0.10.1+build.209"
     },
     {
-      "version": "0.10.0+build.208",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-09-26T18:53:50+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "cf083084602b7aa14943a723194ed7d4ced860f415877d70ee396e58fee13e31",
-      "recommended": false
+      "type": "release",
+      "version": "0.10.0+build.208"
     },
     {
-      "version": "0.9.3+build.207",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-09-04T20:46:48+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "d3b6bcc2286d8d834c232f7dcb119be4941d55897d9f5d9fc54675e0abb1f64e",
-      "recommended": false
+      "type": "release",
+      "version": "0.9.3+build.207"
     },
     {
-      "version": "0.9.2+build.206",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-08-19T07:11:21+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "2ba3b60cbab88c37e8a02efa0c9eaa1fd6ec9395a121da8f3d639c105b2f89d4",
-      "recommended": false
+      "type": "release",
+      "version": "0.9.2+build.206"
     },
     {
-      "version": "0.9.1+build.205",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-08-07T19:32:07+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "820901ec4a42d30cda4ced0a8052519f2803c7655063b0dc8f96796a43e62e5d",
-      "recommended": false
+      "type": "release",
+      "version": "0.9.1+build.205"
     },
     {
-      "version": "0.9.0+build.204",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-07-14T13:20:59+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c3126b6a91b9203dc86c683714fa7ba49c244fbde9d5ee5f592e22314da39829",
-      "recommended": false
+      "type": "release",
+      "version": "0.9.0+build.204"
     },
     {
-      "version": "0.8.9+build.203",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-06-30T19:47:29+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "5708f708710f312fe626241fc27b5b24e39d7e22350a99ad92a6c0195dcaec62",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.9+build.203"
     },
     {
-      "version": "0.8.8+build.202",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-06-18T14:45:15+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "a033dda2b548bb6a2f9a48c11d75834c6dac83339145a66b3fa749d9d9a52aca",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.8+build.202"
     },
     {
-      "version": "0.8.7+build.201",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-06-04T19:58:53+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e3a460fd23a0fa949abfece297cbc30e160d4566b04a829e1e4d1a6ac287b98a",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.7+build.201"
     },
     {
-      "version": "0.8.6+build.200",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-06-03T20:53:11+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "af44f2a1543d8cb81d60bff243bffca980fe6fdc7758338597586d50a250a407",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.6+build.200"
     },
     {
-      "version": "0.8.5+build.199",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-05-31T09:23:48+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "b619ff3923c875194be45fa6d2cc74fcd566e2e32dd2eb12fbced0c5264334ef",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.5+build.199"
     },
     {
-      "version": "0.8.4+build.198",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-05-19T12:39:27+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c5eaa44a135a573612f45c0e1204d2bcff289b9487b01e4818c60e3983be26ce",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.4+build.198"
     },
     {
-      "version": "0.8.3+build.196",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-05-14T10:56:16+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "dbdc5d0c3d267390cdddb121421e4bc04392c199f394bda3136c6b856a1b5729",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.3+build.196"
     },
     {
-      "version": "0.8.2+build.194",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-04-06T23:13:04+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7a2fe97d4922a1a1d2e1d07fbe3cf352fd0b2b4d9cf4c89e5e04e38024647ee2",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.2+build.194"
     },
     {
-      "version": "0.8.1+build.193",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-04-06T21:52:07+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "6f51ebc372d771075d9294a1c2653f69786578c301e099426164f0db469d9d09",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.1+build.193"
     },
     {
-      "version": "0.8.0+build.192",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-04-06T14:37:58+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3b78590bfbad6a8c9fbea6c639bc2c02becb2f6dd156fcd7476e288a7b05efa8",
-      "recommended": false
+      "type": "release",
+      "version": "0.8.0+build.192"
     },
     {
-      "version": "0.7.10+build.191",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-04-04T12:53:44+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "bc8171fccda36fa02e0d7f9d6c47629170faed0b1d65d7c5434625bb03cf944e",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.10+build.191"
     },
     {
-      "version": "0.7.9+build.190",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-04-02T19:19:27+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "481881fd1a6bbc322f6aba894b46f0417d1dc120c095476ff2a5a7c204b75d27",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.9+build.190"
     },
     {
-      "version": "0.7.8+build.189",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-03-19T18:11:52+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "fc06d1097fa78d5dc11b532c74340338c9cc46c1e93aa3e0c3ac00b9bffafcb7",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.8+build.189"
     },
     {
-      "version": "0.7.8+build.188",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-03-18T23:27:35+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c50eb0c0ee0ab2b84118dedd56980e23d247f71b7756e6c961770bec6a47fb3c",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.8+build.188"
     },
     {
-      "version": "0.7.8+build.187",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-03-08T17:46:57+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "70b86f2bf2d702b15889118fb2f27d4a8258e11ddd3452a83442958366057743",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.8+build.187"
     },
     {
-      "version": "0.7.8+build.186",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-03-02T06:40:32+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "af2f17d5f29cbfc9207574a1aefbe3b1594014359bc298e48bc320bdaf0fa355",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.8+build.186"
     },
     {
-      "version": "0.7.8+build.185",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-03-02T00:43:25+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "8d4a08e7d7514b42e72a47e8adc044a3dbb4d09ef5d1237c3c68d7c33414ea4a",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.8+build.185"
     },
     {
-      "version": "0.7.8+build.184",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-02-05T19:18:06+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3c9da05639cec51f22612e12ddaac60ce25d4b17691772af8d5e98ae84902e65",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.8+build.184"
     },
     {
-      "version": "0.7.7+build.183",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-02-05T19:17:00+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "a33c3397f4643d276f495c27f0a5fe1eab0bed82506670806f32a75aeb3f59ee",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.7+build.183"
     },
     {
-      "version": "0.7.7+build.182",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-02-05T17:51:51+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "cb40e92e4a7df8a6940a14dbeb2f3b381e6b87fd43a75b91f6a6c87b88f7384d",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.7+build.182"
     },
     {
-      "version": "0.7.6+build.181",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-02-02T15:05:12+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4de1b57cb34c738514be9fae24628fee934b8d2d519bf7e2357a365bc55190ca",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.6+build.181"
     },
     {
-      "version": "0.7.6+build.180",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-01-27T09:14:33+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c07fd4fb0ec19506610f885ad72a2e579e7f48b44f5ab1f2570c5183e5e89e5a",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.6+build.180"
     },
     {
-      "version": "0.7.6+build.179",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-01-23T17:12:52+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c5217ec67da6527bb927ae40a39e5abb9981b8d9c2baf8792d8bd258fb104919",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.6+build.179"
     },
     {
-      "version": "0.7.5+build.178",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-01-20T00:42:16+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "b37e8c500f2d70ddb36b3b839cb7fb690adf2de84b5fc1f79eeedea2fecff2cb",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.5+build.178"
     },
     {
-      "version": "0.7.4+build.177",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2020-01-13T20:01:00+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "ab29f12457e5f9b590db496540ccfddd52e82491bc67ca6c92840b1084ccae03",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.4+build.177"
     },
     {
-      "version": "0.7.3+build.176",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-12-29T13:24:54+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "5d5ae782117aa404dab615647fb94a95630ee4186940a6ffa521146e5c9d5134",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.3+build.176"
     },
     {
-      "version": "0.7.2+build.175",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-12-17T02:07:22+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "f149c1ed388d25e6ec14a5426fa130fa9681702ee1fc9341e835f17c3a85bc38",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.2+build.175"
     },
     {
-      "version": "0.7.2+build.174",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-11-27T07:24:46+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "667b7d4845f3541397c380091236b32aa421f9e6ee26bf891f9bcc712586728b",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.2+build.174"
     },
     {
-      "version": "0.7.1+build.173",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-11-21T20:29:54+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "0e48a1301f9cc2467bd9d1f3854aebf8fef1a1d0a684db71ab2178907b5125e7",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.1+build.173"
     },
     {
-      "version": "0.7.0+build.172",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-11-20T22:10:45+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "123c84b27883d64fa35531c5f0099dc8042a01d20d534780dd5a56ac0a587a69",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.0+build.172"
     },
     {
-      "version": "0.7.0+build.171",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-11-18T22:28:15+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "88019c968534a34c3117420635a3af1a7cf8d90a48227eb58b3a20b36c2bc326",
-      "recommended": false
+      "type": "release",
+      "version": "0.7.0+build.171"
     },
     {
-      "version": "0.6.4+build.170",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-11-18T22:19:59+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c7d9a205fe654cddb332f339da378b84d3909fcc25ed6fd307eb39191ca43c1a",
-      "recommended": false
+      "type": "release",
+      "version": "0.6.4+build.170"
     },
     {
-      "version": "0.6.4+build.169",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-11-09T18:58:09+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "65fe8281baed601b86c02267c863ab462b9f7bb253f3b18097842b9be1910b15",
-      "recommended": false
+      "type": "release",
+      "version": "0.6.4+build.169"
     },
     {
-      "version": "0.6.3+build.168",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-10-27T14:54:07+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "bef6bbd5ad3942d4c689fc2af4694720bfb032d71eaf32256af95f45b66d1201",
-      "recommended": false
+      "type": "release",
+      "version": "0.6.3+build.168"
     },
     {
-      "version": "0.6.3+build.167",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-10-03T11:48:32+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "ca7ce2896d6021dbaf9e125ec48f59233ce88a06665ec5de5dac84517ecbef36",
-      "recommended": false
+      "type": "release",
+      "version": "0.6.3+build.167"
     },
     {
-      "version": "0.6.2+build.166",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-09-18T21:42:39+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "5e7ee75a381f560c3520be5bdcdde547bf3a97c0113925dd821603c4fe8b8fa6",
-      "recommended": false
+      "type": "release",
+      "version": "0.6.2+build.166"
     },
     {
-      "version": "0.6.1+build.165",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-08-31T20:24:53+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7dbefb404bb8c28d46a6baa0a30c6ba3fd5497c29c5dd939b99690d45279eb11",
-      "recommended": false
+      "type": "release",
+      "version": "0.6.1+build.165"
     },
     {
-      "version": "0.6.1+build.164",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-08-28T20:34:35+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "8569276504fb3f53c30a1096bb3f8d83428f4ef971ba31ce0c602b2e1372c93c",
-      "recommended": false
+      "type": "release",
+      "version": "0.6.1+build.164"
     },
     {
-      "version": "0.6.0+build.163",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-08-27T18:42:36+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4875f115dc8af43001d46c481b71b69939586fb80303acb68692899e7f3738ce",
-      "recommended": false
+      "type": "release",
+      "version": "0.6.0+build.163"
     },
     {
-      "version": "0.5.0+build.162",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-08-27T11:51:56+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "13b7c0823655a4322586b104241189f863b5fb5446b11bcdc322c2ba6b1b48fd",
-      "recommended": false
+      "type": "release",
+      "version": "0.5.0+build.162"
     },
     {
-      "version": "0.4.9+build.161",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-08-23T22:34:26+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "5b0a006a898fac4189158deea7c12b46fd0144b4490cf8268172d60d0c226b40",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.9+build.161"
     },
     {
-      "version": "0.4.9+build.160",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-08-23T13:11:07+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4059888b0ae8cd250ab35609152ddebb45099d8fb4599a1b156ac015afed0b60",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.9+build.160"
     },
     {
-      "version": "0.4.8+build.159",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-07-28T13:44:19+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "1ae134b60e7a975e691813e93f6716e8cab071ae24d5358643b5514583ca56cc",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.8+build.159"
     },
     {
-      "version": "0.4.8+build.158",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-07-23T07:46:39+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "982d80dd8cc8f481f03cc254d096189aae5409b983045f268f5514180dc92b28",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.8+build.158"
     },
     {
-      "version": "0.4.8+build.157",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-07-20T11:36:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "fc5d7aa2475c5c9c883dd77d65bfd19180df18c2c49d196e31d3fc75856cc384",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.8+build.157"
     },
     {
-      "version": "0.4.8+build.156",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-07-20T07:18:10+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "8a9d9a639fd7cb0813bbdf9e83078d30c2ab17480805de03199d97a4a0869308",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.8+build.156"
     },
     {
-      "version": "0.4.8+build.155",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-06-09T09:55:34+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "bd026cf04b8d190fcbf73d6b5190afe859e7703ef45366293ee6a64b52319d2e",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.8+build.155"
     },
     {
-      "version": "0.4.8+build.154",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-24T14:52:16+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "8f9d06be05c3ec9342a01c4179075879c6846e89a57817acadca1fe795b1bb78",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.8+build.154"
     },
     {
-      "version": "0.4.7+build.153",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-24T10:32:46+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "58b1530673477c9970233431517c19165a630d28ab29463a37c0b19454fc8728",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.7+build.153"
     },
     {
-      "version": "0.4.7+build.152",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-24T10:08:26+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9c0d2bfb3e103387d7cddf308da8d4752d03bcf18af26ced04a139759345f337",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.7+build.152"
     },
     {
-      "version": "0.4.7+build.148",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-23T10:14:49+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c6a2ae3920645b2f213e5c7c7969cfbef67125aefeee8beea5cfe1725d1a65d7",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.7+build.148"
     },
     {
-      "version": "0.4.7+build.147",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-12T09:00:45+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "0eec1e5d98b09d1e8b0afd030f6bb7ddee7ae839a65e164102a895af3c329448",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.7+build.147"
     },
     {
-      "version": "0.4.7+build.146",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-11T16:44:35+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e0972e24766529275dedd3a7a2b906538988f87b5184975575a6eecf96edbd50",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.7+build.146"
     },
     {
-      "version": "0.4.6+build.145",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-11T16:22:32+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "86800d942bdd8d8198dcb679f005393b0a23026049e43fd777864c8b1afdfaf2",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.6+build.145"
     },
     {
-      "version": "0.4.6+build.144",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-10T12:48:27+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "0380c1fd1d8722a42d19a6bfb7a04d8c7a8293b2efb4d57d25f6a428c2ee54ff",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.6+build.144"
     },
     {
-      "version": "0.4.6+build.143",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-09T15:33:46+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "399be00d959209fcb7cb48c7dac9dcfd09398a0eba5e359b3f9f56b7da34d264",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.6+build.143"
     },
     {
-      "version": "0.4.6+build.142",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-05-09T15:29:10+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "94e9f529c3ea3abdaf245ad8c029d84ee40c704ad30023457cebe1b37b5dcc7f",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.6+build.142"
     },
     {
-      "version": "0.4.6+build.141",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-29T05:23:00+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7eedac57264971ad6b7210d53f6424a9c0f0d383e8f48933904da5bd2be8f856",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.6+build.141"
     },
     {
-      "version": "0.4.5+build.140",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-28T14:51:10+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "fba35fe25fa3f49b519061a586f88be9ddaaf084c034dd309654de52742b1013",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.5+build.140"
     },
     {
-      "version": "0.4.4+build.139",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-27T08:47:31+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "b09cff073da715cba9cf83144fd45439a5d0aee30e0d4300abe9f8679a8becf7",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.4+build.139"
     },
     {
-      "version": "0.4.4+build.138",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-26T16:57:17+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "5fb59ff2d0bc2e0bd30532de3440c8d79eb5d98e435f6b0e9f2cc860ac2aa1ed",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.4+build.138"
     },
     {
-      "version": "0.4.4+build.137",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-26T15:19:49+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "38bfb3e6fad77899e4bafae644057139160f3d377a30840bd88d20ffcc23f6be",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.4+build.137"
     },
     {
-      "version": "0.4.4+build.136",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-26T09:57:15+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "32d244a36c1555959b88f89ce74b2b114e623ee2524e048068b89e963f12f93f",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.4+build.136"
     },
     {
-      "version": "0.4.3+build.135",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-26T08:41:24+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "31b648374312a00c8d601fa5bbc459f57a3257376dbf8f16e19ef623849d33e0",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.3+build.135"
     },
     {
-      "version": "0.4.3+build.134",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-25T20:54:48+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "63cfb99f00f818fd781e0c1279c5bd6a4a3db690eca047e69a0fbd793fc14514",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.3+build.134"
     },
     {
-      "version": "0.4.3+build.133",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-25T20:37:15+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e0ee2f64574e06b555640b708f491ef913160c0b03fa4f5a670c24286297ab1f",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.3+build.133"
     },
     {
-      "version": "0.4.2+build.132",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-22T22:29:38+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7767e447271e38fde8078bc306b26d851844ffc6ce3f35ddf75b8acdf2e789a7",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.2+build.132"
     },
     {
-      "version": "0.4.2+build.131",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-21T11:38:43+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "70a5b0dfef656f47479f629cde137bb98a5260cbd2d3378a69860666caa2a6d5",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.2+build.131"
     },
     {
-      "version": "0.4.2+build.130",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-21T08:56:57+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "eb19bfa4552f1572a111c8477d3ab646700f874544be051f9be9ef02b734f53b",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.2+build.130"
     },
     {
-      "version": "0.4.1+build.129",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-20T21:16:11+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "ee01fc152e6d01f5448f39935adf32a4892b603624a4b6ca56459de950b2a5af",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.1+build.129"
     },
     {
-      "version": "0.4.1+build.128",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-20T17:59:11+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "6539fd06d4f9f4cd3b59b6a318fdd22e6bca0c2297366079a67d3116d4995bb4",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.1+build.128"
     },
     {
-      "version": "0.4.1+build.127",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-19T19:43:26+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4d9b36a1c3ec8742b3be1b05f4ed233ff7e2d2e9fce73ed3054906e480ade5ff",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.1+build.127"
     },
     {
-      "version": "0.4.1+build.126",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-17T06:57:03+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "8bf0f91f08f73a2e442bc06068405e681c4de0f4a1d8ac156c3c7092932509cc",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.1+build.126"
     },
     {
-      "version": "0.4.1+build.125",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-14T20:32:04+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3637b76318fde8fa847424c59f4247d022f1964f15c2da149c0f19fb18a6998c",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.1+build.125"
     },
     {
-      "version": "0.4.1+build.124",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-14T07:55:43+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "d8ad5ba59e80c3a12fa115b4f5f2a6ab96bbfee1f331cd0a112dbb121c2be8c2",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.1+build.124"
     },
     {
-      "version": "0.4.1+build.123",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-13T22:01:20+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "be28faf4a8dd9cad3f3112bd294bf9e2676a2dbb57fd931b7e0b5c2cf18157f8",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.1+build.123"
     },
     {
-      "version": "0.4.1+build.122",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-13T20:35:33+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e1173ebb38ac4c1750a0532cc8a8407589f56545b79472443d465b3e0504066c",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.1+build.122"
     },
     {
-      "version": "0.4.0+build.121",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-11T14:37:42+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "0c9796415f6b73c40c6d62f46e9763ddbb4df6be43bc356fa47792dc1fb28afe",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.121"
     },
     {
-      "version": "0.4.0+build.120",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-11T13:34:24+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c89f8051e1dffb32ff8aefa612787e9132bb0727e16fe8c66a18ed2357a2b17d",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.120"
     },
     {
-      "version": "0.4.0+build.119",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-10T20:34:51+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "0cb49b8a4e6d7158ce0d0388e74b3104f2c8e4c3b6b4fb935eb92545184d1f9a",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.119"
     },
     {
-      "version": "0.4.0+build.118",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-10T19:10:28+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "32f52b1b6b0f71a93bc3a6feb4cac7acad85aa287cb10e7261e70e6800471c45",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.118"
     },
     {
-      "version": "0.4.0+build.117",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-10T19:05:02+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "309f9ac6daf5a4d9f44a2f24809f6e224c80f44aec418e23c15e1581ba8e05c0",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.117"
     },
     {
-      "version": "0.4.0+build.116",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-08T08:50:06+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "cf568d0c3e86f638ac04aafffa83bb4d1a8d8ce14ec06c3ca5fef825fc814adf",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.116"
     },
     {
-      "version": "0.4.0+build.115",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-07T22:15:49+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "01549e7103b5c036b44017217f383c36f4d590027836a4efd11445fb7d15b23e",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.115"
     },
     {
-      "version": "0.4.0+build.114",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-07T18:23:21+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "cb86bf7c2aac44258639221d19df55be94167289b3177d55aedefaafc531b280",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.114"
     },
     {
-      "version": "0.4.0+build.113",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-07T16:36:39+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "5d375d9e253e29c510435737c574959ec8e7bb9a47be7cf9bfc2e573c351e682",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.113"
     },
     {
-      "version": "0.4.0+build.112",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-07T16:31:37+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "967e533572bf0e44b5d42ef58b6c9159287a78d59c2406a15a8b1201f6f5a928",
-      "recommended": false
+      "type": "release",
+      "version": "0.4.0+build.112"
     },
     {
-      "version": "0.3.7.111",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-06T13:03:51+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "963417181eba2d1dc711a971f20be046f432d1b3716d89f728d7e47093a4ac32",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.7.111"
     },
     {
-      "version": "0.3.7.110",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-04-06T12:22:27+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "44246b90719f6e8e094dc5b74d8b04bea76cbd882f7dbb39f38bafe86a0795bb",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.7.110"
     },
     {
-      "version": "0.3.7.109",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-02-21T06:49:46+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7240354dfc0c5fb450ee5c06e9b9991b351f679f54464aecf81e76ea49ee371d",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.7.109"
     },
     {
-      "version": "0.3.7.108",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-02-20T22:16:24+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "ff6fcdb1a0aaea19fbffbb98a8dfe930b8107f22c4564af82144bfdc907a2d46",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.7.108"
     },
     {
-      "version": "0.3.6.107",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-02-12T12:27:58+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "a0c64250760b851ab366bd61c7655485a6b51eaedebead8d4ae1279289facd12",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.6.107"
     },
     {
-      "version": "0.3.5.106",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-02-01T21:48:53+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "a5cab8aff8ed4935ea5b6cb60f2de3cb03cacf4d01fb48e2842619b14bb62271",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.5.106"
     },
     {
-      "version": "0.3.4.105",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-02-01T21:27:46+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "06159f136509a0f4b9a237572aeb18052d5fc066f527d820b8726febe31f8985",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.4.105"
     },
     {
-      "version": "0.3.4.104",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-27T13:51:10+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "295667def67ee75588d43f1356fe9f147fbb7a730311a4958300da93cdf13e6a",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.4.104"
     },
     {
-      "version": "0.3.4.103",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-27T13:00:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "dd067f6123d9c3412b0abd2244e1a6e686e2a81aac4a6db8a10f12061141cd44",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.4.103"
     },
     {
-      "version": "0.3.3.102",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-26T20:17:18+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "334e6f8ab1eb8fe95f57f99db3b8db36929a4256c0cb226cdf4ff20d19228929",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.3.102"
     },
     {
-      "version": "0.3.3.101",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-21T13:09:14+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "fd9549ec97cbcc38525e71dadf8f8a1c367d4730eeb43f7a3df92c973dcbae6c",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.3.101"
     },
     {
-      "version": "0.3.3.100",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-20T20:07:11+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "521b5909ab4366ebbd5179dd872da54aa48d8df97c3b9bc1b29c0d1b91ec443d",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.3.100"
     },
     {
-      "version": "0.3.3.99",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-20T10:09:04+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "dadaa506a0ee295da0f0affbc9d03b464cdc1ac1fd86570c6d9992f7f132e0ed",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.3.99"
     },
     {
-      "version": "0.3.3.98",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-18T21:01:36+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "30151b5cd217d52c8f7645785bf74fb1c0372331fc351203bb076cc5777192a0",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.3.98"
     },
     {
-      "version": "0.3.3.97",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-18T20:46:00+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "2d571d1c7c1375163b3bee70d422f55d3986baf880f3529ed162892bb8296ceb",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.3.97"
     },
     {
-      "version": "0.3.2.96",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-15T19:12:24+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "84cce2fb33acf86e7db6211efee4b88adc2e8cf01f5e116ac7bbf89a49be0f08",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.2.96"
     },
     {
-      "version": "0.3.2.95",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-13T00:29:43+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "5971043330d3de02dab542c7a1a5566c83213d9e3ec3faff2c190816c256ca8b",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.2.95"
     },
     {
-      "version": "0.3.2.94",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-12T23:06:07+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "72eec76cc5428cd5e29b445bfe4cc36c74b37419262d3473d429b9d948538444",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.2.94"
     },
     {
-      "version": "0.3.2.93",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-11T10:42:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9d954ba6b7e933753a929439000a0cccb88efdbe5bccb765f935e6c8703c63cf",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.2.93"
     },
     {
-      "version": "0.3.2.92",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-09T12:58:24+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4b8b606d565dfecf7005e9868153137ed9e898d7aa5e2203260760c27940e60c",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.2.92"
     },
     {
-      "version": "0.3.2.91",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-04T12:18:01+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "a35a16c5744404810cc3e8ae664ec9856a720a7fcdf658ec7fe775619aaf960e",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.2.91"
     },
     {
-      "version": "0.3.2.90",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-03T16:29:57+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "1d17c5fbbffca9dbfcc7ea37d0bae458b7b031d9ccd6809a4fe0163951f48f48",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.2.90"
     },
     {
-      "version": "0.3.2.87",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-03T12:58:50+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "8585c75b9fd0b6f62b0a5a04d02487c8f59ad97d900ac23a2a310cf4ff8159d3",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.2.87"
     },
     {
-      "version": "0.3.2.86",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-02T20:32:04+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7f75328cbc69388f22c8c7b4add972ddbe45cba952af1fb926ae46463f341a5c",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.2.86"
     },
     {
-      "version": "0.3.1.85",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2019-01-02T20:29:44+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "fb8d358628b86abbd12a6f0863023a77ec17fa8b111921374d81d5b7308ffa7b",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.1.85"
     },
     {
-      "version": "0.3.1.84",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-31T21:20:12+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c03fe0b41179cb7606fc2ad4e577ae93df57ec8ab06576d7440d558cc1cbb9f9",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.1.84"
     },
     {
-      "version": "0.3.1.82",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-29T18:34:06+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "dfffc9d7969bdc979981c865aadb25924192a1e7071eb90bc062bd4bf6f50e2c",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.1.82"
     },
     {
-      "version": "0.3.1.81",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-29T18:20:47+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "7e31d0a10217dff76ae38dd7ba0f8ca43cadeb609ee56cdb8f7c8367a3ca2308",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.1.81"
     },
     {
-      "version": "0.3.1.80",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-28T19:48:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4bd6a9cf11cb09338ac41f369746fb21955e63c564a16a26d0b9dad04f7da6fa",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.1.80"
     },
     {
-      "version": "0.3.0.77",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-26T18:09:57+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "865e809c0857b94aee99839903a2d64c3470f8c01368aa6a50d37fb5149af164",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.0.77"
     },
     {
-      "version": "0.3.0.76",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-26T16:59:22+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c9ab047b49e62bd0d5b002e4ac183f8661febe73074de01ea686210323150528",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.0.76"
     },
     {
-      "version": "0.3.0.75",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-24T19:01:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e578c30605b28919acdb289d1a00c0a028de68872b86b319b9104ffee4d45d3d",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.0.75"
     },
     {
-      "version": "0.3.0.74",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-22T20:26:36+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "1ce8515cf843993f639eac6b74d298d71897e5911140805f77170903e9fe6432",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.0.74"
     },
     {
-      "version": "0.3.0.73",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-22T16:07:37+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "2bd51c2a959f71007ac2d71bba18f66a39d420dfc2061afbb5cf1283a9418d6d",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.0.73"
     },
     {
-      "version": "0.3.0.72",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-22T15:16:17+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "0c3fa5584ed34fca842f8eb8edf3271b20d791df3bbb7c02c739316ec80ab501",
-      "recommended": false
+      "type": "release",
+      "version": "0.3.0.72"
     },
     {
-      "version": "0.2.0.71",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-19T21:38:59+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "385bf3e8b0cfc2ab2b496b08421b219b37c4286602911b26adb53ddce33bbde4",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.71"
     },
     {
-      "version": "0.2.0.70",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-14T20:05:11+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e7b1dd4fb8081f84465fe513ace8e89187d2318f8e1fda0abffd44618f1a133e",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.70"
     },
     {
-      "version": "0.2.0.69",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-14T18:13:30+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "90ee55758063a6c6834945d05c6b62964e29841aba1567a7c143abe3dc7b518f",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.69"
     },
     {
-      "version": "0.2.0.68",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-14T17:20:09+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "cd5e03412bd4d12f9ed5681b5a230cd221a3175e80741629644128324b0970cf",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.68"
     },
     {
-      "version": "0.2.0.67",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-14T17:08:16+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9048f4a23d46fe2f224801b83d271c9bab31ea1f30925303f13e95900c06d433",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.67"
     },
     {
-      "version": "0.2.0.66",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-14T17:06:39+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "094f2e91fb49dabceab92cb961d248957edb3bb58f6c491d66c43d3da757c997",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.66"
     },
     {
-      "version": "0.2.0.65",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-13T08:01:59+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "3887c4c3dee70441d3ba4d7a5f359a625f9a3b79b6cd3c485d4d2cb8fa97af08",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.65"
     },
     {
-      "version": "0.2.0.64",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-12T08:46:49+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "c5e60bcc6d575036e60bb3d2e83b69876e14482b3326524b7ea5675b18efd6e0",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.64"
     },
     {
-      "version": "0.2.0.63",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-11T20:17:35+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "e57eac681d4a9f9c934331026dd37808ead5bc28386f74caedf2cf5d0e0f7d56",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.63"
     },
     {
-      "version": "0.2.0.62",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-10T17:44:33+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "b2e04537282fe5b8bbfcca9f20409b0cd809a600817b0bf4de1301f73c162d0f",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.62"
     },
     {
-      "version": "0.2.0.61",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-10T07:04:34+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "1b027753350f2067c835e6a5a2ba3c0b82129fc20b967a172d09ce6a6488711b",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.61"
     },
     {
-      "version": "0.2.0.60",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-09T22:50:09+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9d8a6821789ee568c1c0971b84cf23a2f85bfb36ba6f7ce16709e1819c849822",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.60"
     },
     {
-      "version": "0.2.0.59",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-09T21:32:43+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "687f487ccbaaf01b59fde692e338f4ee04f09a11abda8467b01a87ed7ffc931d",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.59"
     },
     {
-      "version": "0.2.0.58",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-09T18:14:29+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "8fcfcc4f8c88502816bf5e887b74c8a807c9cfa51bb0f117da540cf598cffe21",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.58"
     },
     {
-      "version": "0.2.0.57",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-09T18:11:39+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "cff551dd652d222a043300633dd42c6d2303416c238076dd8f690cd2394b4c21",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.57"
     },
     {
-      "version": "0.2.0.56",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-09T18:08:17+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "1bf9625188f3098111f761cc139b03aab28b1f28e154209c7ccc3444db5ef24b",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.56"
     },
     {
-      "version": "0.2.0.55",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-09T17:03:48+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "2477c84a0f88d69c9a26f18d96532c5160bb28cb1124228d0d043eaa7d261f77",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.55"
     },
     {
-      "version": "0.2.0.54",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-09T16:59:57+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "bd7397e0637a7fe92459e42b6131690f39cb9dc6d8db94eda1e5db920e0f74ed",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.54"
     },
     {
-      "version": "0.2.0.53",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-09T15:38:39+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "9772b99a7e4d0f230290a2a1acadbec1f5281c12c0985429ebd5ff443f688298",
-      "recommended": false
+      "type": "release",
+      "version": "0.2.0.53"
     },
     {
-      "version": "0.1.0.52",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-05T13:51:39+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "00aefc01c1f21b4feff60acc179b054686c08695c265796aa8eaa429ad861715",
-      "recommended": false
+      "type": "release",
+      "version": "0.1.0.52"
     },
     {
-      "version": "0.1.0.51",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-02T11:07:13+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "4fcdde2f2835d3b9b68005469cfa09915ce037b027f16b34ad40e6f0784d732e",
-      "recommended": false
+      "type": "release",
+      "version": "0.1.0.51"
     },
     {
-      "version": "0.1.0.50",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-12-02T10:44:25+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "597f7fe32ab5a7b743a77679cba87f7578c70a8774fe6667f6531ec07bd5190e",
-      "recommended": false
+      "type": "release",
+      "version": "0.1.0.50"
     },
     {
-      "version": "0.1.0.49",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-11-30T21:31:42+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "67b6e04d54bb29639bd447c9bb6564dc48041fc7b17bd7a073b74bd114f40dec",
-      "recommended": false
+      "type": "release",
+      "version": "0.1.0.49"
     },
     {
-      "version": "0.1.0.48",
-      "releaseTime": "2025-01-01T00:00:00+00:00",
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
+      "releaseTime": "2018-11-30T13:54:28+00:00",
       "requires": [
         {
           "uid": "net.fabricmc.intermediary"
         }
       ],
       "sha256": "539ab38f8ab78707fc740358969db7cafbdc0a590ee727b33d64b454bbd7dfa4",
-      "recommended": false
+      "type": "release",
+      "version": "0.1.0.48"
     }
   ]
 }

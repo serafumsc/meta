@@ -72,6 +72,16 @@
       "sha256": "f8179d0625d62599854c904ecee5bf5fb691ebb196cce334e2f98a11dd3cb5d7"
     },
     {
+      "name": "Fabric Loader",
+      "uid": "net.fabricmc.fabric-loader",
+      "sha256": "46582a61b8fd11dd3edd018cd076ba46cc469a803f821d305ad50fc8b04365ff"
+    },
+    {
+      "name": "Intermediary Mappings",
+      "uid": "net.fabricmc.intermediary",
+      "sha256": "4d5d9357f9673d6ac2a55c817c16f827e9430cc4306b29d5c543dc05de2cd3bf"
+    },
+    {
       "name": "Quilt Loader",
       "uid": "org.quiltmc.quilt-loader",
       "sha256": "b789af95fd5c4b3cb8fd8cb679b62d2f79903a25b587bc2c32527c46e4a00c6e"
@@ -84,17 +94,7 @@
     {
       "name": "Minecraft",
       "uid": "net.minecraft",
-      "sha256": "ecf5129af9eaff81c278e60a159723eedbac03fce06a5cd28c25ee72a8e3958e"
-    },
-    {
-      "name": "Fabric Loader",
-      "uid": "net.fabricmc.fabric-loader",
-      "sha256": "d99ad0eea2843a03e28127a1664c5b472e4755db8cf67453a641d17aa621ed7f"
-    },
-    {
-      "name": "Intermediary Mappings",
-      "uid": "net.fabricmc.intermediary",
-      "sha256": "c1d1d39ec2c6f373485e57e40f1b78682cf61aba01f1f7b0533eb70709d2db7b"
+      "sha256": "2c48b40f55806d2e3d2c4934f29c629aa8fd51ff69cae24e43314b7453def116"
     },
     {
       "name": "Babric Intermediary",
