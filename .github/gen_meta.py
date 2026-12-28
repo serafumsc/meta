@@ -302,18 +302,18 @@ for i, (ver_str, mvn) in enumerate(babric_versions):
 v_obj = {
 "formatVersion": 1,
 "name": bname,
-"uid": uid,
-"version": ver_str,
-"releaseTime": "2024-01-01T00:00:00+00:00",
-"requires": reqs,
-"mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-"libraries": [{"name": mvn or f"babric:fabric-loader:{ver_str}", "url": babric_maven}]
-}
-sha = write_json(f"{uid}/{ver_str}.json", v_obj)
-b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
+		"uid": uid,
+		"version": ver_str,
+		"releaseTime": "2024-01-01T00:00:00+00:00",
+		"requires": reqs,
+		"mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+		"libraries": [{"name": mvn or f"babric:fabric-loader:{ver_str}", "url": babric_maven}]
+		}
+		sha = write_json(f"{uid}/{ver_str}.json", v_obj)
+		b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
 if b_vers:
-idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
-add_package(uid, bname, idx_sha) 
+	idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
+	add_package(uid, bname, idx_sha)
 
 	 # 7. Доп. загрузчики
 extra_loaders = [
@@ -327,13 +327,13 @@ extra_loaders = [
 ]
 for uid, lname, lver, req_mc in extra_loaders:
 reqs = [{"equals": req_mc, "uid": "net.minecraft"}] if req_mc else []
-v_obj = {"formatVersion": 1, "name": lname, "uid": uid, "version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs}
-sha = write_json(f"{uid}/{lver}.json", v_obj)
-idx_sha = write_json(f"{uid}/index.json", {
-"formatVersion": 1,
-"name": lname,
-"uid": uid,
-"versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]
-})
-add_package(uid, lname, idx_sha)
-print("All done cleanly!")
+	v_obj = {"formatVersion": 1, "name": lname, "uid": uid, "version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs}
+	sha = write_json(f"{uid}/{lver}.json", v_obj)
+	idx_sha = write_json(f"{uid}/index.json", {
+	"formatVersion": 1,
+	"name": lname,
+	"uid": uid,
+	"versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]
+	})
+	add_package(uid, lname, idx_sha)
+	print("All done cleanly!")
