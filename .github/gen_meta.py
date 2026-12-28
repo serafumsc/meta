@@ -116,158 +116,157 @@ if prism_mc:
 			v["type"] = classify_mc_type(vid, v.get("type", "release"))
 			mc_map[vid] = v
 			try:
-	manifest = fetch_json(f"{MOJANG_META}{s}mc{s}game{s}version_manifest_v2.json")
-	for v in manifest.get("versions", []):
-		vid = v["id"]
-		t_file = f"net.minecraft/{vid}.json"
-		vtype = classify_mc_type(vid, v["type"])
-		if vid not in mc_map or not os.path.exists(t_file):
-			v_detail = fetch_json(v["url"])
-			v_obj = {
-				"formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "version": vid,
-				"releaseTime": v["releaseTime"], "type": vtype,
-				"mainClass": v_detail.get("mainClass", "net.minecraft.client.main.Main"),
-				"assetIndex": v_detail.get("assetIndex", {}),
-				"mainJar": {"downloads": {"artifact": v_detail.get("downloads", {}).get("client", {})}, "name": f"com.mojang:minecraft:{vid}:client"},
-				"libraries": v_detail.get("libraries", [])
-			}
-			sha = write_json(t_file, v_obj)
-			mc_map[vid] = {"version": vid, "type": vtype, "releaseTime": v["releaseTime"], "sha256": sha}
+    manifest = fetch_json(f"{MOJANG_META}{s}mc{s}game{s}version_manifest_v2.json")
+    for v in manifest.get("versions", []):
+        vid = v["id"]
+        t_file = f"net.minecraft/{vid}.json"
+        vtype = classify_mc_type(vid, v["type"])
+        if vid not in mc_map or not os.path.exists(t_file):
+            v_detail = fetch_json(v["url"])
+            v_obj = {
+                "formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "version": vid,
+                "releaseTime": v["releaseTime"], "type": vtype,
+                "mainClass": v_detail.get("mainClass", "net.minecraft.client.main.Main"),
+                "assetIndex": v_detail.get("assetIndex", {}),
+                "mainJar": {"downloads": {"artifact": v_detail.get("downloads", {}).get("client", {})}, "name": f"com.mojang:minecraft:{vid}:client"},
+                "libraries": v_detail.get("libraries", [])
+            }
+            sha = write_json(t_file, v_obj)
+            mc_map[vid] = {"version": vid, "type": vtype, "releaseTime": v["releaseTime"], "sha256": sha}
 except Exception as e:
-	print("Mojang manifest sync error:", e)
+    print("Mojang manifest sync error:", e)
 
 try:
-	bc_repo = fetch_json(f"{BC_BASE}{s}versions{s}index.json")
-	for entry in bc_repo if isinstance(bc_repo, list) else bc_repo.get("versions", []):
-		vid = entry.get("id") or entry.get("version")
-		dl_url = entry.get("url") or entry.get("client")
-		if not vid or not dl_url or vid in mc_map:
-			continue
-		r_time = entry.get("releaseTime", "2010-01-01T00:00:00+00:00")
-		v_obj = {
-			"formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "version": vid,
-			"releaseTime": r_time, "type": "betacraft",
-			"mainClass": "net.minecraft.client.Minecraft",
-			"mainJar": {"downloads": {"artifact": {"url": dl_url}}, "name": f"com.mojang:minecraft:{vid}:client"},
-			"libraries": [{"name": "org.lwjgl:lwjgl:2.9.4-nightly-20150209"}]
-		}
-		sha = write_json(f"net.minecraft/{vid}.json", v_obj)
-		mc_map[vid] = {"version": vid, "type": "betacraft", "releaseTime": r_time, "sha256": sha}
+    bc_repo = fetch_json(f"{BC_BASE}{s}versions{s}index.json")
+    for entry in bc_repo if isinstance(bc_repo, list) else bc_repo.get("versions", []):
+        vid = entry.get("id") or entry.get("version")
+        dl_url = entry.get("url") or entry.get("client")
+        if not vid or not dl_url or vid in mc_map:
+            continue
+        r_time = entry.get("releaseTime", "2010-01-01T00:00:00+00:00")
+        v_obj = {
+            "formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "version": vid,
+            "releaseTime": r_time, "type": "betacraft",
+            "mainClass": "net.minecraft.client.Minecraft",
+            "mainJar": {"downloads": {"artifact": {"url": dl_url}}, "name": f"com.mojang:minecraft:{vid}:client"},
+            "libraries": [{"name": "org.lwjgl:lwjgl:2.9.4-nightly-20150209"}]
+        }
+        sha = write_json(f"net.minecraft/{vid}.json", v_obj)
+        mc_map[vid] = {"version": vid, "type": "betacraft", "releaseTime": r_time, "sha256": sha}
 except Exception as e:
-	print("BetaCraft archive sync note:", e)
+    print("BetaCraft archive sync note:", e)
 
 all_mc = sorted(mc_map.values(), key=lambda x: x.get("releaseTime", ""), reverse=True)
 if all_mc:
-	mc_sha = write_json(mc_idx_path, {"formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "versions": all_mc})
-	add_package("net.minecraft", "Minecraft", mc_sha)
+    mc_sha = write_json(mc_idx_path, {"formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "versions": all_mc})
+    add_package("net.minecraft", "Minecraft", mc_sha)
 
 try:
-	notes = fetch_json(f"{MOJANG_NOTES}{s}javaPatchNotes.json")
-	upd_map = {}
-	for entry in notes.get("entries", []):
-		ver = entry.get("version", "").strip()
-		title = entry.get("title", "").strip()
-		if ver and title:
-			upd_map[ver] = title
-	write_json("net.minecraft/updates.json", {"formatVersion": 1, "updates": upd_map})
+    notes = fetch_json(f"{MOJANG_NOTES}{s}javaPatchNotes.json")
+    upd_map = {}
+    for entry in notes.get("entries", []):
+        ver = entry.get("version", "").strip()
+        title = entry.get("title", "").strip()
+        if ver and title:
+            upd_map[ver] = title
+    write_json("net.minecraft/updates.json", {"formatVersion": 1, "updates": upd_map})
 except Exception as e:
-	print("Patch notes titles sync error:", e)
+    print("Patch notes titles sync error:", e)
 
 try:
-	f_loaders = fetch_json(f"{FABRIC_META}{s}v2{s}versions{s}loader")
-	fl_vers = []
-	for i, item in enumerate(f_loaders):
-		ver_str = item.get("version")
-		if not ver_str:
-			continue
-		v_obj = {
-			"formatVersion": 1, "name": "Fabric Loader", "uid": "net.fabricmc.fabric-loader", "version": ver_str,
-			"releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"uid": "net.fabricmc.intermediary"}],
-			"mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-			"libraries": [{"name": item.get("maven", f"net.fabricmc:fabric-loader:{ver_str}"), "url": FABRIC_MAVEN}]
-		}
-		sha = write_json(f"net.fabricmc.fabric-loader/{ver_str}.json", v_obj)
-		fl_vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"uid": "net.fabricmc.intermediary"}], "sha256": sha, "recommended": i == 0})
-	if fl_vers:
-		idx_sha = write_json("net.fabricmc.fabric-loader/index.json", {"formatVersion": 1, "name": "Fabric Loader", "uid": "net.fabricmc.fabric-loader", "versions": fl_vers})
-		add_package("net.fabricmc.fabric-loader", "Fabric Loader", idx_sha)
+    f_loaders = fetch_json(f"{FABRIC_META}{s}v2{s}versions{s}loader")
+    fl_vers = []
+    for i, item in enumerate(f_loaders):
+        ver_str = item.get("version")
+        if not ver_str:
+            continue
+        v_obj = {
+            "formatVersion": 1, "name": "Fabric Loader", "uid": "net.fabricmc.fabric-loader", "version": ver_str,
+            "releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"uid": "net.fabricmc.intermediary"}],
+            "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+            "libraries": [{"name": item.get("maven", f"net.fabricmc:fabric-loader:{ver_str}"), "url": FABRIC_MAVEN}]
+        }
+        sha = write_json(f"net.fabricmc.fabric-loader/{ver_str}.json", v_obj)
+        fl_vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"uid": "net.fabricmc.intermediary"}], "sha256": sha, "recommended": i == 0})
+    if fl_vers:
+        idx_sha = write_json("net.fabricmc.fabric-loader/index.json", {"formatVersion": 1, "name": "Fabric Loader", "uid": "net.fabricmc.fabric-loader", "versions": fl_vers})
+        add_package("net.fabricmc.fabric-loader", "Fabric Loader", idx_sha)
 
-	inter_list = fetch_json(f"{FABRIC_META}{s}v2{s}versions{s}intermediary")
-	i_vers = []
-	for item in inter_list:
-		ver_str = item.get("version")
-		if not ver_str:
-			continue
-		v_obj = {
-			"formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "version": ver_str,
-			"releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"equals": ver_str, "uid": "net.minecraft"}],
-			"libraries": [{"name": item.get("maven", f"net.fabricmc:intermediary:{ver_str}"), "url": FABRIC_MAVEN}],
-			"+tweakers": ["net.fabricmc.loader.launch.knot.KnotTweaker"]
-		}
-		sha = write_json(f"net.fabricmc.intermediary/{ver_str}.json", v_obj)
-		i_vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"equals": ver_str, "uid": "net.minecraft"}], "sha256": sha, "recommended": True})
-	if i_vers:
-		idx_sha = write_json("net.fabricmc.intermediary/index.json", {"formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "versions": i_vers})
-		add_package("net.fabricmc.intermediary", "Intermediary Mappings", idx_sha)
+    inter_list = fetch_json(f"{FABRIC_META}{s}v2{s}versions{s}intermediary")
+    i_vers = []
+    for item in inter_list:
+        ver_str = item.get("version")
+        if not ver_str:
+            continue
+        v_obj = {
+            "formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "version": ver_str,
+            "releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"equals": ver_str, "uid": "net.minecraft"}],
+            "libraries": [{"name": item.get("maven", f"net.fabricmc:intermediary:{ver_str}"), "url": FABRIC_MAVEN}],
+            "+tweakers": ["net.fabricmc.loader.launch.knot.KnotTweaker"]
+        }
+        sha = write_json(f"net.fabricmc.intermediary/{ver_str}.json", v_obj)
+        i_vers.append({"version": ver_str, "releaseTime": "2025-01-01T00:00:00+00:00", "requires": [{"equals": ver_str, "uid": "net.minecraft"}], "sha256": sha, "recommended": True})
+    if i_vers:
+        idx_sha = write_json("net.fabricmc.intermediary/index.json", {"formatVersion": 1, "name": "Intermediary Mappings", "uid": "net.fabricmc.intermediary", "versions": i_vers})
+        add_package("net.fabricmc.intermediary", "Intermediary Mappings", idx_sha)
 except Exception as e:
-	print("Fabric sync error:", e)
+    print("Fabric sync error:", e)
 
 for b_inter_uid in ["babric.intermediary", "babric/intermediary"]:
-	bi_sha = write_json(f"{b_inter_uid}/b1.7.3.json", {
-		"formatVersion": 1, "name": "Babric Intermediary", "uid": b_inter_uid, "version": "b1.7.3",
-		"releaseTime": "2024-01-01T00:00:00+00:00", "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}],
-		"libraries": [{"name": "babric:intermediary:b1.7.3", "url": BABRIC_MAVEN}],
-		"+tweakers": ["net.fabricmc.loader.launch.knot.KnotTweaker"]
-	})
-	bi_idx_sha = write_json(f"{b_inter_uid}/index.json", {
-		"formatVersion": 1, "name": "Babric Intermediary", "uid": b_inter_uid,
-		"versions": [{"version": "b1.7.3", "releaseTime": "2024-01-01T00:00:00+00:00", "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}], "sha256": bi_sha, "recommended": True}]
-	})
-	add_package(b_inter_uid, "Babric Intermediary", bi_idx_sha)
+    bi_sha = write_json(f"{b_inter_uid}/b1.7.3.json", {
+        "formatVersion": 1, "name": "Babric Intermediary", "uid": b_inter_uid, "version": "b1.7.3",
+        "releaseTime": "2024-01-01T00:00:00+00:00", "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}],
+        "libraries": [{"name": "babric:intermediary:b1.7.3", "url": BABRIC_MAVEN}],
+        "+tweakers": ["net.fabricmc.loader.launch.knot.KnotTweaker"]
+    })
+    bi_idx_sha = write_json(f"{b_inter_uid}/index.json", {
+        "formatVersion": 1, "name": "Babric Intermediary", "uid": b_inter_uid,
+        "versions": [{"version": "b1.7.3", "releaseTime": "2024-01-01T00:00:00+00:00", "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}], "sha256": bi_sha, "recommended": True}]
+    })
+    add_package(b_inter_uid, "Babric Intermediary", bi_idx_sha)
 
 babric_versions = [("0.16.10", "babric:fabric-loader:0.16.10"), ("0.15.11", "babric:fabric-loader:0.15.11")]
 try:
-	babric_meta = fetch_json(f"{BABRIC_META}{s}v2{s}versions{s}loader")
-	fetched_b = [(v.get("version"), v.get("maven")) for v in babric_meta if v.get("version")]
-	if fetched_b:
-		babric_versions = fetched_b
+    babric_meta = fetch_json(f"{BABRIC_META}{s}v2{s}versions{s}loader")
+    fetched_b = [(v.get("version"), v.get("maven")) for v in babric_meta if v.get("version")]
+    if fetched_b:
+        babric_versions = fetched_b
 except Exception as e:
-	print("Babric API fallback:", e)
+    print("Babric API fallback:", e)
 
 for uid, bname, reqs in [
-	("babric.fabric-loader", "Babric", [{"uid": "babric.intermediary"}]),
-	("babric/fabric-loader", "Babric", [{"uid": "babric/intermediary"}]),
-	("babric.bta", "Babric (BTA)", [])
+    ("babric.fabric-loader", "Babric", [{"uid": "babric.intermediary"}]),
+    ("babric/fabric-loader", "Babric", [{"uid": "babric/intermediary"}]),
+    ("babric.bta", "Babric (BTA)", [])
 ]:
-	b_vers = []
-	for i, (ver_str, mvn) in enumerate(babric_versions):
-		v_obj = {
-			"formatVersion": 1, "name": bname, "uid": uid, "version": ver_str,
-			"releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs,
-			"mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-			"libraries": [{"name": mvn or f"babric:fabric-loader:{ver_str}", "url": BABRIC_MAVEN}]
-		}
-		sha = write_json(f"{uid}/{ver_str}.json", v_obj)
-		b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
-	if b_vers:
-		idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
-		add_package(uid, bname, idx_sha)
+    b_vers = []
+    for i, (ver_str, mvn) in enumerate(babric_versions):
+        v_obj = {
+            "formatVersion": 1, "name": bname, "uid": uid, "version": ver_str,
+            "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs,
+            "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+            "libraries": [{"name": mvn or f"babric:fabric-loader:{ver_str}", "url": BABRIC_MAVEN}]
+        }
+        sha = write_json(f"{uid}/{ver_str}.json", v_obj)
+        b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
+    if b_vers:
+        idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
+        add_package(uid, bname, idx_sha)
 
 for uid, lname, lver, req_mc in [
-	("net.modificationstation.stationapi", "StationAPI", "2.0-alpha.3", "b1.7.3"),
-	("com.risugami.modloader", "ModLoader", "b1.7.3", "b1.7.3"),
-	("org.dimdev.rift", "Rift", "1.0.4-77", "1.13.2"),
-	("com.unascribed.nilloader", "NilLoader", "1.3.6", None),
-	("com.cleanroommc.cleanroom", "Cleanroom", "0.2.4-alpha", "1.12.2"),
-	("net.legacyfabric.fabric-loader", "Legacy Fabric", "0.16.10", None),
-	("net.ornithemc.osl", "OrnitheMC", "0.16.10", None),
+    ("net.modificationstation.stationapi", "StationAPI", "2.0-alpha.3", "b1.7.3"),
+    ("com.risugami.modloader", "ModLoader", "b1.7.3", "b1.7.3"),
+    ("org.dimdev.rift", "Rift", "1.0.4-77", "1.13.2"),
+    ("com.unascribed.nilloader", "NilLoader", "1.3.6", None),
+    ("com.cleanroommc.cleanroom", "Cleanroom", "0.2.4-alpha", "1.12.2"),
+    ("net.legacyfabric.fabric-loader", "Legacy Fabric", "0.16.10", None),
+    ("net.ornithemc.osl", "OrnitheMC", "0.16.10", None),
 ]:
-	reqs = [{"equals": req_mc, "uid": "net.minecraft"}] if req_mc else []
-	v_obj = {"formatVersion": 1, "name": lname, "uid": uid, "version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs}
-	sha = write_json(f"{uid}/{lver}.json", v_obj)
-	idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": lname, "uid": uid, "versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]})
-	add_package(uid, lname, idx_sha)
+    reqs = [{"equals": req_mc, "uid": "net.minecraft"}] if req_mc else []
+    v_obj = {"formatVersion": 1, "name": lname, "uid": uid, "version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs}
+    sha = write_json(f"{uid}/{lver}.json", v_obj)
+    idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": lname, "uid": uid, "versions": [{"version": lver, "releaseTime": "2023-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": True}]})
+    add_package(uid, lname, idx_sha)
 
 print("All done cleanly!")
-
 
