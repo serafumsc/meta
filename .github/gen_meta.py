@@ -214,8 +214,10 @@ except Exception as e:
 all_mc = sorted(mc_map.values(), key=lambda x: x.get("releaseTime", ""), reverse=True)
 if all_mc:
 	mc_sha = write_json(mc_idx_path, {"formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "versions": all_mc})
-	add_package("net.minecraft", "Minecraft", mc_sha)
+		add_package("net.minecraft", "Minecraft", mc_sha)
 
+try:
+	f_loaders = fetch_json(f"{FABRIC_META}{s}v2{s}versions{s}loader")
 	fl_vers = []
 	for i, item in enumerate(f_loaders):
 		ver_str = item.get("version")
