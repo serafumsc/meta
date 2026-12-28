@@ -80,7 +80,8 @@ def sync_prism_component(uid, display_name, full_sync=True):
             if not ver:
                 continue
             target_file = f"{uid}/{ver}.json"
-            if full_sync and not os.path.exists(target_file):
+            if full_sync and (not os.path.exists(target_file) or uid != "net.minecraft"):
+                
                 try:
                     v_data = fetch_json(f"{base_url}{s}{urllib.parse.quote(ver)}.json")
                     write_json(target_file, v_data)
