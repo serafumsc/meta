@@ -7,14 +7,14 @@
       "version": "0.16.10",
       "releaseTime": "2024-01-01T00:00:00+00:00",
       "requires": [],
-      "sha256": "a041864f5d26ebe650549442b68065c28b922d883c7bacc2d224254abfcc4f12",
+      "sha256": "f3979bbaa24a71ab72d232ae6a08cf4c5558f11114dcfa55ff037ca31d9fe6f0",
       "recommended": true
     },
     {
       "version": "0.15.11",
       "releaseTime": "2024-01-01T00:00:00+00:00",
       "requires": [],
-      "sha256": "5bb9703672cd0169108da92555ffb7a254883e4f236fd1913d16f5fb707f99be",
+      "sha256": "1f189449421187dfc6d4051f5b9352fea00c0424651334435251838efd91c183",
       "recommended": false
     }
   ]

@@ -11,7 +11,7 @@
           "uid": "babric.intermediary"
         }
       ],
-      "sha256": "1b1e29b8b2b8e20ce1d0af30484606af312f68e6fddebb37394b9c52ddb1bde2",
+      "sha256": "9e416771fddb548484ee17d1e02034ddac240fc497d0a66e59d5a11928e38b5a",
       "recommended": true
     },
     {
@@ -22,7 +22,7 @@
           "uid": "babric.intermediary"
         }
       ],
-      "sha256": "2c3e360e751e3c7ce0eccc1a85554169b731e521f7ccaaf55cf8a2cc43a7bac1",
+      "sha256": "f619f16b3e52f8dea6142a7799cbf8e4c310b851ae6f90caee3e85b9e1941bff",
       "recommended": false
     }
   ]

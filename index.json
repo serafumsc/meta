@@ -52,11 +52,6 @@
       "sha256": "e693d503bb65211ee52ee565426423a6217f4e4ee702f424a20315b22be67985"
     },
     {
-      "name": "LWJGL 2",
-      "uid": "org.lwjgl",
-      "sha256": "0721afbc9fa6211c9065b28e79a1a5e9b6ecd348fdf67502cec6b73cd6f3d4c0"
-    },
-    {
       "name": "Java Runtimes",
       "uid": "net.minecraft.java",
       "sha256": "e0168c86c63f3fa2c171a7133c5d01f9a1d598691e39c098b19de88e48614a30"
@@ -97,6 +92,11 @@
       "sha256": "2c48b40f55806d2e3d2c4934f29c629aa8fd51ff69cae24e43314b7453def116"
     },
     {
+      "name": "LWJGL 2",
+      "uid": "org.lwjgl",
+      "sha256": "b4ecf91c3623a254ee828a7c3beef2d88e313e0df2d8be037272a1580ab75ac3"
+    },
+    {
       "name": "Babric Intermediary",
       "uid": "babric.intermediary",
       "sha256": "1e0898384e89ed69bed60c638085b733ef80f853b205752ce9e15af81f2aca92"
@@ -109,17 +109,17 @@
     {
       "name": "Babric",
       "uid": "babric.fabric-loader",
-      "sha256": "ab1ccbcaaaf61380acf46782e7899761e02bf3a8aba34179c646cfed1d4d9862"
+      "sha256": "2f868dcd3d30aa5788a514a9a054720f4d124e05abf1ebd5c25c594f649684e6"
     },
     {
       "name": "Babric",
       "uid": "babric/fabric-loader",
-      "sha256": "63052b1b65760e093cfa3af202a1f270b4ee3d9507cb178250248758e8782b97"
+      "sha256": "3445aca677645183038981d57dc32eef1d548dccba9dcca7c015df18965d18d9"
     },
     {
       "name": "Babric (BTA)",
       "uid": "babric.bta",
-      "sha256": "4c1196a3042cddf35dd7ccdbc96c0aad91386a4f3bac837449b4ee92a36f3071"
+      "sha256": "16463ef90b529f37641d1c8d54fe2109ae5ea2127c0966359d326f776e7c10c7"
     },
     {
       "name": "StationAPI",

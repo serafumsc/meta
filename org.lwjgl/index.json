@@ -10,19 +10,6 @@
         }
       ],
       "recommended": false,
-      "releaseTime": "2015-09-10T14:22:31+00:00",
-      "sha256": "cb54004cecb8b4c4583c1ca6d5591d3b8c24976a2b94810edef5cd79904ecd77",
-      "type": "release",
-      "version": "2.9.4-nightly-20150209",
-      "volatile": true
-    },
-    {
-      "conflicts": [
-        {
-          "uid": "org.lwjgl3"
-        }
-      ],
-      "recommended": false,
       "releaseTime": "2015-01-30T11:58:24+00:00",
       "sha256": "43c665cc90517954a3d9a671eee783d226de9f7335e104f7c6a25e1f390dae22",
       "type": "release",
@@ -67,6 +54,12 @@
       "type": "release",
       "version": "2.9.0",
       "volatile": true
+    },
+    {
+      "version": "2.9.4-nightly-20150209",
+      "releaseTime": "2015-02-09T00:00:00+00:00",
+      "sha256": "ed254ccdd11c0b2ef9f2fd12cdc0a03aa8af2cc6d307a72d7e831e341197ade2",
+      "recommended": true
     }
   ]
 }
