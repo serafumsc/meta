@@ -114,7 +114,7 @@ if prism_mc:
 		if os.path.exists(t_file):
 			v["sha256"] = file_sha256(t_file)
 			v["type"] = classify_mc_type(vid, v.get("type", "release"))
-			mc_map[vid] = 
+			mc_map[vid] = v
 try:
     manifest = fetch_json(f"{MOJANG_META}{s}mc{s}game{s}version_manifest_v2.json")
     for v in manifest.get("versions", []):
