@@ -207,6 +207,27 @@ for b_inter_uid in ["babric.intermediary", "babric/intermediary"]:
         "+tweakers": ["net.fabricmc.loader.launch.knot.KnotTweaker"]
     })
     bi_idx_sha = write_json(f"{b_inter_uid}/index.json", {
+        try:
+    lw2_url = f"{PRISM_META}{s}v1{s}org.lwjgl{s}2.9.4-nightly-20150209.json"
+    lw2_data = fetch_json(lw2_url)
+    lw2_sha = write_json("org.lwjgl/2.9.4-nightly-20150209.json", lw2_data)
+    lw2_idx_path = "org.lwjgl/index.json"
+    lw2_idx = json.load(open(lw2_idx_path, "r", encoding="utf-8")) if os.path.exists(lw2_idx_path) else {"formatVersion": 1, "name": "LWJGL 2", "uid": "org.lwjgl", "versions": []}
+    lw2_vers = [v for v in lw2_idx.get("versions", []) if v.get("version") != "2.9.4-nightly-20150209"]
+    lw2_vers.append({"version": "2.9.4-nightly-20150209", "releaseTime": "2015-02-09T00:00:00+00:00", "sha256": lw2_sha, "recommended": True})
+    lw2_idx["versions"] = lw2_vers
+    add_package("org.lwjgl", "LWJGL 2", write_json(lw2_idx_path, lw2_idx))
+except Exception as e:
+    print("LWJGL 2.9.4 sync note:", e)
+
+for b_inter_uid in ["babric.intermediary", "babric/intermediary"]:
+    bi_sha = write_json(f"{b_inter_uid}/b1.7.3.json", {
+        "formatVersion": 1, "name": "Babric Intermediary", "uid": b_inter_uid, "version": "b1.7.3",
+        "releaseTime": "2024-01-01T00:00:00+00:00", "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}],
+        "libraries": [{"name": "babric:intermediary:b1.7.3", "url": BABRIC_MAVEN}],
+        "+tweakers": ["net.fabricmc.loader.launch.knot.KnotTweaker"]
+    })
+    bi_idx_sha = write_json(f"{b_inter_uid}/index.json", {
         "formatVersion": 1, "name": "Babric Intermediary", "uid": b_inter_uid,
         "versions": [{"version": "b1.7.3", "releaseTime": "2024-01-01T00:00:00+00:00", "requires": [{"equals": "b1.7.3", "uid": "net.minecraft"}], "sha256": bi_sha, "recommended": True}]
     })
@@ -232,7 +253,15 @@ for uid, bname, reqs in [
             "formatVersion": 1, "name": bname, "uid": uid, "version": ver_str,
             "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs,
             "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-            "libraries": [{"name": mvn or f"babric:fabric-loader:{ver_str}", "url": BABRIC_MAVEN}]
+            "libraries": [
+                {"name": mvn or f"babric:fabric-loader:{ver_str}", "url": BABRIC_MAVEN},
+                {"name": "org.ow2.asm:asm:9.7", "url": "https://maven.org"},
+                {"name": "org.ow2.asm:asm-analysis:9.7", "url": "https://maven.org"},
+                {"name": "org.ow2.asm:asm-commons:9.7", "url": "https://maven.org"},
+                {"name": "org.ow2.asm:asm-tree:9.7", "url": "https://maven.org"},
+                {"name": "org.ow2.asm:asm-util:9.7", "url": "https://maven.org"},
+                {"name": "net.fabricmc:sponge-mixin:0.15.3+mixin.0.8.7", "url": "https://fabricmc.net"}
+            ]
         }
         sha = write_json(f"{uid}/{ver_str}.json", v_obj)
         b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
