@@ -103,7 +103,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "7243ca82de9c2f24fd3479f5c9f72975fe8698067dc85fa96b948a719a0395ce",
+      "sha256": "b72ec6aa040a60bb2885866dd1014e96c1f02dc85b5b8b7973c47b6c3e831411",
       "type": "beta",
       "version": "0.31.0-beta.6"
     },
@@ -129,7 +129,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "311d1e718fea316c709feff783ade533bc7764ccf0b002ef616f1dd53bb41a24",
+      "sha256": "59c8fce6e975dbcab95bae72a8d820a6871dd27c23e02276791c4b0956169747",
       "type": "release",
       "version": "0.30.2"
     },
@@ -155,7 +155,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "b80eab675879cbdc4974e6af1ad24cb236ed373207011c6a44c74e8b8b0b585a",
+      "sha256": "3033c9c5183700530f48c436c528fcd64b23bb2e9b061c5c034f19290b0c3a25",
       "type": "beta",
       "version": "0.31.0-beta.5"
     },
@@ -181,7 +181,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "56329b8055423c24ffd72524266951cd519fca3b55a937d5c7cca1714b701992",
+      "sha256": "bf5895077b3ae45fa736337ca335c87b3014e801ded4922c763d3edb3b29842a",
       "type": "beta",
       "version": "0.31.0-beta.4"
     },
@@ -207,7 +207,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "ff3bdf43fcdfc163c9ed1ff6a4584efd9186f0fe0f9181aee16768f17222eec3",
+      "sha256": "de305ee3cf8037eddb2850ad4e939bafb3dcd549890c450f6c1fe68dada642ee",
       "type": "beta",
       "version": "0.31.0-beta.3"
     },
@@ -233,7 +233,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "a59bd895d45efd055d562610407ee1d445834f8d51ffcd3828459a61d2bf205f",
+      "sha256": "4a4584beb64ec7dfe51daee2a5107e9ead677a19ac08e7a932268a19f65ed81b",
       "type": "beta",
       "version": "0.31.0-beta.2"
     },
@@ -259,7 +259,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "b82a8b7a841377b677c31c9d87f658977ca496599567404b7be3fbabf63782a2",
+      "sha256": "9afc908b2bbc35bbb5473885c92e7fdbd45d766911381405574e63b3894d3d88",
       "type": "beta",
       "version": "0.31.0-beta.1"
     },
@@ -285,7 +285,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "c73c75443a1a02a064bff6828485f2c06f0eb9482db57b4a93aaea740bd65aba",
+      "sha256": "da092e2f30afe02e5f79992f9ba93c31182b35c26477176c50ceb92ec7903298",
       "type": "beta",
       "version": "0.30.2-beta.1"
     },
@@ -311,7 +311,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "0e3ef6503312a127fec293ad39bf3baa7c09cbacfacdd66bc0059527ace38a53",
+      "sha256": "fa2ae309ccd27f77a90d1024b0589c8719ed16c5ce8d9de20d714cf405c36460",
       "type": "release",
       "version": "0.30.1"
     },
@@ -337,7 +337,7 @@
           "uid": "net.fabricmc.intermediary"
         }
       ],
-      "sha256": "d537f68d860d8a06b01d4d23681acb007b8e954079c17490b1ab96722487f8ab",
+      "sha256": "c4359f25acb6b73f943880e96d80252e5c8d53191ad9d37285ff8afd370a8781",
       "type": "beta",
       "version": "0.30.1-beta.4"
     },

@@ -23,7 +23,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "f91cdced3ee7da7d13aba7691d0c4f2b7e8f5c48db748dc620349894b94f6ca5",
+      "sha256": "51f8d723dbf14f9aa711d87936b2b8c9fd2a1749b74fe3e8df0e234744e42821",
       "type": "snapshot",
       "version": "1.12.2-SNAPSHOT"
     },
@@ -47,7 +47,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "47c54d050f75c95beaabc5a5536cebc103097eccd6df2d626e2fc799241e830f",
+      "sha256": "d1c208ef22bc004a141c7a9391f7edd5ab3144baa6880997844ba1c4ddc98979",
       "type": "snapshot",
       "version": "1.12.1-SNAPSHOT"
     },
@@ -71,7 +71,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "f41cd4a6166b600acb19aea76621a00d6a3cf6136269d18215b3d1839194492b",
+      "sha256": "c419b2dcb368e7f303317aebb9103fca503e33c8d44d5dd5be65389f50f58d50",
       "type": "snapshot",
       "version": "1.12-SNAPSHOT"
     },
@@ -95,7 +95,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "0caa7ed75d6bbef5d9293ae236256861a126c2aff90e9569dab5a36ac624231f",
+      "sha256": "c051a7c537245974b318bbc0f56084c0514da1235f2f2436b83ed7dbdc89755c",
       "type": "snapshot",
       "version": "1.11.2-SNAPSHOT"
     },
@@ -119,7 +119,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "c944310d7593b076a3817aca43e0b5d5cc47a11869ddf0f90eb49ed366c6ccbc",
+      "sha256": "7412d5aba76c7181bc29d7cd44be8d9f846398c0a024688047a95008ae64c837",
       "type": "snapshot",
       "version": "1.11-SNAPSHOT"
     },
@@ -143,7 +143,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "86773cf55f65bbc3770fec9b25b226a14d2e740d5c12b3ca9bf09daabd6c9fa4",
+      "sha256": "944e2e4c9d2a27410589a27b225314a6ddf56d813a0baf8e4cc14c864f50de84",
       "type": "snapshot",
       "version": "1.10.2-SNAPSHOT"
     },
@@ -167,7 +167,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "d364c53ef9301f9cd57b3dc31cfacb7eada9455bad6dc206b1643d6b2eb67c81",
+      "sha256": "42cefc1ec4927ab2da2331b1a80cc1474f417e8ed115266a0964c028873ce7a0",
       "type": "release",
       "version": "1.10.2"
     },
@@ -191,7 +191,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "e65853282e953084dc2f0acbb7f96e224a6f8737918826973353544aa79b47dc",
+      "sha256": "dad4442a980ca9e477dad7d1c8fcf9d855801472172f5e24665eb64f0879c865",
       "type": "release",
       "version": "1.9.4"
     },
@@ -215,7 +215,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "5f503d709a261383633ad5c1379d889c394bea09bd1ac4464d010b658e7642c1",
+      "sha256": "ba1961e7448e8479221cc5dd8dc44b6b5ebbe2e8d89757ff9b2b541063be683c",
       "type": "snapshot",
       "version": "1.10-SNAPSHOT"
     },
@@ -239,7 +239,7 @@
           "uid": "net.minecraft"
         }
       ],
-      "sha256": "e958672d2549cd2596abf811b352e332b351ce048aea0f733f222d50a4c0e5bc",
+      "sha256": "8b80ca0f6f0f8a6d11a390644f3ffdc85709244c31f50f6cbf8e8ed359222ba0",
       "type": "snapshot",
       "version": "1.9.4-SNAPSHOT"
     },

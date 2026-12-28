@@ -49,42 +49,42 @@
     {
       "name": "LWJGL 3",
       "uid": "org.lwjgl3",
-      "sha256": "f09d6ffad30535f30d1f3fb408084097bbab3ff95d2ec04631d662b25d03594e"
+      "sha256": "e693d503bb65211ee52ee565426423a6217f4e4ee702f424a20315b22be67985"
     },
     {
       "name": "LWJGL 2",
       "uid": "org.lwjgl",
-      "sha256": "4d7da47e0cf573cadb6bdf49142e9a10bc7577ba58c73348884896a8f6d1cafb"
+      "sha256": "0721afbc9fa6211c9065b28e79a1a5e9b6ecd348fdf67502cec6b73cd6f3d4c0"
     },
     {
       "name": "Java Runtimes",
       "uid": "net.minecraft.java",
-      "sha256": "e8ec146e7c29741fa838e4792dfb30c0d986906211e919191adccfb080d4b287"
+      "sha256": "e0168c86c63f3fa2c171a7133c5d01f9a1d598691e39c098b19de88e48614a30"
     },
     {
       "name": "Forge",
       "uid": "net.minecraftforge",
-      "sha256": "6f8ad16b18c16c2ce0b578d4d370bba009d9085f237902c5740d1224a1f77218"
+      "sha256": "f3fb025a1fe72fdd4e1c37c3d6d27a191e48aaa5c16c03c196bf510fbbaf4d83"
     },
     {
       "name": "NeoForge",
       "uid": "net.neoforged",
-      "sha256": "aded4550b70b69f3f0794a3b5fdeeec88f9f8b2993a6409a29c194a4518eeeb4"
+      "sha256": "f8179d0625d62599854c904ecee5bf5fb691ebb196cce334e2f98a11dd3cb5d7"
     },
     {
       "name": "Quilt Loader",
       "uid": "org.quiltmc.quilt-loader",
-      "sha256": "7f06dc220c55840f7d80b0cdd80b41c0408a6cfd30b753693a802f525265bb8e"
+      "sha256": "b789af95fd5c4b3cb8fd8cb679b62d2f79903a25b587bc2c32527c46e4a00c6e"
     },
     {
       "name": "LiteLoader",
       "uid": "com.mumfrey.liteloader",
-      "sha256": "7f1d3ad9095153aae8b4f3a7695a0226ee04b5d2e0a875ef6740f6f71baf38f4"
+      "sha256": "ad818884fef4d575439d657dd534dd3a85fb072556799a33198740196e0c6392"
     },
     {
       "name": "Minecraft",
       "uid": "net.minecraft",
-      "sha256": "aae5742cdb349fb1521da68e04a2ace98995d48a5df2aac2abcbd6a257f8a986"
+      "sha256": "e0a89507c6286a587ea2419182ed432ff7b392d38321d7fbe1f0f700aa47a59b"
     },
     {
       "name": "Fabric Loader",
