@@ -14,154 +14,154 @@ BABRIC_MAVEN = H + "maven." + "glass-launcher.net" + s + "babric" + s
 BC_BASE = H + "betacraft." + "uk"
 
 def write_json(path, obj):
-    if os.path.dirname(path):
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-    raw = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
-    with open(path, "wb") as f:
-        f.write(raw)
-    return hashlib.sha256(raw).hexdigest()
+	if os.path.dirname(path):
+		os.makedirs(os.path.dirname(path), exist_ok=True)
+	raw = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+	with open(path, "wb") as f:
+		f.write(raw)
+	return hashlib.sha256(raw).hexdigest()
 
 def fetch_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+	req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+	with urllib.request.urlopen(req, timeout=30) as r:
+		return json.loads(r.read().decode("utf-8"))
 
 def add_package(uid, name, sha):
-    idx = json.load(open("index.json", "r", encoding="utf-8")) if os.path.exists("index.json") else {"formatVersion": 1, "packages": []}
-    pkgs = [p for p in idx.get("packages", []) if p.get("uid") != uid]
-    pkgs.append({"name": name, "uid": uid, "sha256": sha})
-    idx["packages"] = pkgs
-    write_json("index.json", idx)
+	idx = json.load(open("index.json", "r", encoding="utf-8")) if os.path.exists("index.json") else {"formatVersion": 1, "packages": []}
+	pkgs = [p for p in idx.get("packages", []) if p.get("uid") != uid]
+	pkgs.append({"name": name, "uid": uid, "sha256": sha})
+	idx["packages"] = pkgs
+	write_json("index.json", idx)
 
 def sync_prism_component(uid, display_name, full_sync=True):
-    base_url = f"{PRISM_META}{s}v1{s}{uid}"
-    try:
-        idx_data = fetch_json(f"{base_url}{s}index.json")
-        versions = idx_data.get("versions", [])
-        if full_sync:
-            for v in versions:
-                ver = v.get("version")
-                if not ver:
-                    continue
-                target_file = f"{uid}/{ver}.json"
-                if not os.path.exists(target_file):
-                    try:
-                        v_data = fetch_json(f"{base_url}{s}{urllib.parse.quote(ver)}.json")
-                        sha = write_json(target_file, v_data)
-                        v["sha256"] = sha
-                    except Exception as ve:
-                        print(f"Skip {uid} {ver}:", ve)
-        idx_sha = write_json(f"{uid}/index.json", idx_data)
-        add_package(uid, idx_data.get("name", display_name), idx_sha)
-        print(f"Synced {uid}: {len(versions)} versions")
-        return idx_data
-    except Exception as e:
-        print(f"Prism component sync error ({uid}):", e)
-        return None
+	base_url = f"{PRISM_META}{s}v1{s}{uid}"
+	try:
+		idx_data = fetch_json(f"{base_url}{s}index.json")
+		versions = idx_data.get("versions", [])
+		if full_sync:
+			for v in versions:
+				ver = v.get("version")
+				if not ver:
+					continue
+				target_file = f"{uid}/{ver}.json"
+				if not os.path.exists(target_file):
+					try:
+						v_data = fetch_json(f"{base_url}{s}{urllib.parse.quote(ver)}.json")
+						sha = write_json(target_file, v_data)
+						v["sha256"] = sha
+					except Exception as ve:
+						print(f"Skip {uid} {ver}:", ve)
+		idx_sha = write_json(f"{uid}/index.json", idx_data)
+		add_package(uid, idx_data.get("name", display_name), idx_sha)
+		print(f"Synced {uid}: {len(versions)} versions")
+		return idx_data
+	except Exception as e:
+		print(f"Prism component sync error ({uid}):", e)
+		return None
 
 def get_rel(repo, ext, tag=None):
-    u = f"{GH_API}{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
-    h = {"User-Agent": "Mozilla/5.0"}
-    t = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    if t:
-        h["Authorization"] = f"Bearer {t}"
-    rel = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=20).read().decode("utf-8"))
-    for a in rel.get("assets", []):
-        n = a["name"].lower()
-        if n.endswith(ext) and "linux" not in n and "mac" not in n and "source" not in n:
-            return rel.get("tag_name", "latest"), a["name"], a["browser_download_url"]
-    return None, None, None
+	u = f"{GH_API}{s}repos{s}{repo}{s}releases{s}" + (f"tags{s}{tag}" if tag else "latest")
+	h = {"User-Agent": "Mozilla/5.0"}
+	t = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+	if t:
+		h["Authorization"] = f"Bearer {t}"
+	rel = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=20).read().decode("utf-8"))
+	for a in rel.get("assets", []):
+		n = a["name"].lower()
+		if n.endswith(ext) and "linux" not in n and "mac" not in n and "source" not in n:
+			return rel.get("tag_name", "latest"), a["name"], a["browser_download_url"]
+	return None, None, None
 
 specs = [
-    ("Tool Screen (1.20-1.21+ / Java 17+)", "jojoe77777/Toolscreen", ".jar", None, 17, ["1.20", "1.21"], True, "EyeZoom & screen mirror"),
-    ("Ninjabrain Bot (1.16-1.21+ / Java 17+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Stronghold calculator"),
-    ("Ninjabrain Bot Legacy (Java 8+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", "1.4.2", 8, ["1.16", "1.17", "1.18", "1.19", "1.20"], False, "Stronghold calc for Java 8"),
-    ("Jingle (1.16-1.21+ / Java 17+)", "DuncanRuns/Jingle", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], False, "Speedrun macros & resizer"),
-    ("MCEdit Unified (1.0 - 1.12.2)", "Podshot/MCEdit-Unified", ".zip", None, 0, ["1.0.", "1.1.", "1.2.", "1.3.", "1.4.", "1.5.", "1.6.", "1.7.", "1.8.", "1.9.", "1.10.", "1.11.", "1.12."], True, "Classic world editor"),
-    ("MCEdit 2 (1.8 - 1.11)", "mcedit/mcedit2", ".exe", "2.0.0-beta14", 0, ["1.8", "1.9", "1.10", "1.11"], False, "MCEdit 2 beta"),
-    ("Amulet Editor (1.12 - 1.21+)", "Amulet-Team/Amulet-Map-Editor", ".zip", "0.10.44", 0, ["1.12", "1.13", "1.14", "1.15", "1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Modern world editor"),
-    ("NBTExplorer (All Versions)", "jaquadro/NBTExplorer", ".zip", None, 0, [], False, "NBT & level.dat editor"),
-    ("RetroWrapper (Alpha / Beta / Java 8)", "NeRdTheNed/RetroWrapper", ".jar", None, 8, ["a1.", "b1.", "c0.", "inf-", "in-"], True, "Alpha/Beta sound & skin fix")
+	("Tool Screen (1.20-1.21+ / Java 17+)", "jojoe77777/Toolscreen", ".jar", None, 17, ["1.20", "1.21"], True, "EyeZoom & screen mirror"),
+	("Ninjabrain Bot (1.16-1.21+ / Java 17+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Stronghold calculator"),
+	("Ninjabrain Bot Legacy (Java 8+)", "Ninjabrain1/Ninjabrain-Bot", ".jar", "1.4.2", 8, ["1.16", "1.17", "1.18", "1.19", "1.20"], False, "Stronghold calc for Java 8"),
+	("Jingle (1.16-1.21+ / Java 17+)", "DuncanRuns/Jingle", ".jar", None, 17, ["1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], False, "Speedrun macros & resizer"),
+	("MCEdit Unified (1.0 - 1.12.2)", "Podshot/MCEdit-Unified", ".zip", None, 0, ["1.0.", "1.1.", "1.2.", "1.3.", "1.4.", "1.5.", "1.6.", "1.7.", "1.8.", "1.9.", "1.10.", "1.11.", "1.12."], True, "Classic world editor"),
+	("MCEdit 2 (1.8 - 1.11)", "mcedit/mcedit2", ".exe", "2.0.0-beta14", 0, ["1.8", "1.9", "1.10", "1.11"], False, "MCEdit 2 beta"),
+	("Amulet Editor (1.12 - 1.21+)", "Amulet-Team/Amulet-Map-Editor", ".zip", "0.10.44", 0, ["1.12", "1.13", "1.14", "1.15", "1.16", "1.17", "1.18", "1.19", "1.20", "1.21"], True, "Modern world editor"),
+	("NBTExplorer (All Versions)", "jaquadro/NBTExplorer", ".zip", None, 0, [], False, "NBT & level.dat editor"),
+	("RetroWrapper (Alpha / Beta / Java 8)", "NeRdTheNed/RetroWrapper", ".jar", None, 8, ["a1.", "b1.", "c0.", "inf-", "in-"], True, "Alpha/Beta sound & skin fix")
 ]
 tools_list = []
 for lbl, repo, ext, tag, mj, mcv, rec, dsc in specs:
-    try:
-        v, fn, dl = get_rel(repo, ext, tag)
-        if dl:
-            tools_list.append({"name": lbl, "version": v, "minJava": mj, "mcVersions": mcv, "recommended": rec, "description": dsc, "filename": fn, "url": dl})
-    except Exception as e:
-        print("Skip tool:", lbl, e)
+	try:
+		v, fn, dl = get_rel(repo, ext, tag)
+		if dl:
+			tools_list.append({"name": lbl, "version": v, "minJava": mj, "mcVersions": mcv, "recommended": rec, "description": dsc, "filename": fn, "url": dl})
+	except Exception as e:
+		print("Skip tool:", lbl, e)
 
 if tools_list:
-    t_sha = write_json("tools/index.json", {"formatVersion": 1, "tools": tools_list})
-    add_package("tools", "Tools", t_sha)
+	t_sha = write_json("tools/index.json", {"formatVersion": 1, "tools": tools_list})
+	add_package("tools", "Tools", t_sha)
 
 d_path = "worlds/discord.json"
 if os.path.exists(d_path):
-    d_data = json.load(open(d_path, "r", encoding="utf-8"))
-    srv = "Minecraft Parkour Central"
-    b_raw = f"{GH_RAW}{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
+	d_data = json.load(open(d_path, "r", encoding="utf-8"))
+	srv = "Minecraft Parkour Central"
+	b_raw = f"{GH_RAW}{s}serafumsc{s}meta{s}main{s}worlds{s}files{s}"
 
-    def verif(t):
-        low = t.lower()
-        if "pandora" in low:
-            return "mundell1"
-        if "unnerfed" in low and "gcxv" in low:
-            return "Hulk1050"
-        if "gallopcraft" in low or "evil" in low:
-            return "Tyresekyle"
-        if "arcade" in low:
-            return "natepk"
-        if "bonus 11" in low:
-            return "Tyresekyle & greypk"
-        return "LinkCraft Staff"
+	def verif(t):
+		low = t.lower()
+		if "pandora" in low:
+			return "mundell1"
+		if "unnerfed" in low and "gcxv" in low:
+			return "Hulk1050"
+		if "gallopcraft" in low or "evil" in low:
+			return "Tyresekyle"
+		if "arcade" in low:
+			return "natepk"
+		if "bonus 11" in low:
+			return "Tyresekyle & greypk"
+		return "LinkCraft Staff"
 
-    for w in d_data.get("worlds", []):
-        if w.get("category") in ("RankUP", "Linkcraft", srv) or w.get("author") == "Fuzzbearplush":
-            ttl = w.get("title", "")
-            cu = b_raw + urllib.parse.quote(ttl + ".zip")
-            w.update({
-                "category": srv,
-                "author": "Fuzzbearplush",
-                "verified_by": verif(ttl),
-                "tags": ["Parkour", "RankUP", "Linkcraft"],
-                "description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({ttl}).",
-                "url": cu,
-                "versions": [{"label": "1.8.9", "url": cu}]
-            })
+	for w in d_data.get("worlds", []):
+		if w.get("category") in ("RankUP", "Linkcraft", srv) or w.get("author") == "Fuzzbearplush":
+			ttl = w.get("title", "")
+			cu = b_raw + urllib.parse.quote(ttl + ".zip")
+			w.update({
+				"category": srv,
+				"author": "Fuzzbearplush",
+				"verified_by": verif(ttl),
+				"tags": ["Parkour", "RankUP", "Linkcraft"],
+				"description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({ttl}).",
+				"url": cu,
+				"versions": [{"label": "1.8.9", "url": cu}]
+			})
 
-    ex_urls = {w.get("url", "") for w in d_data.get("worlds", [])}
-    if os.path.isdir("worlds/files"):
-        for fn in sorted(os.listdir("worlds/files")):
-            if not fn.endswith(".zip") or fn.startswith("discord_"):
-                continue
-            u = b_raw + urllib.parse.quote(fn)
-            if u in ex_urls:
-                continue
-            ttl = fn[:-4]
-            d_data["worlds"].append({
-                "title": ttl,
-                "author": "Fuzzbearplush",
-                "verified_by": verif(ttl),
-                "mc_version": "1.8.9",
-                "category": srv,
-                "tags": ["Parkour", "RankUP", "Linkcraft"],
-                "description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({ttl}).",
-                "url": u,
-                "versions": [{"label": "1.8.9", "url": u}]
-            })
-    write_json(d_path, d_data)
+	ex_urls = {w.get("url", "") for w in d_data.get("worlds", [])}
+	if os.path.isdir("worlds/files"):
+		for fn in sorted(os.listdir("worlds/files")):
+			if not fn.endswith(".zip") or fn.startswith("discord_"):
+				continue
+			u = b_raw + urllib.parse.quote(fn)
+			if u in ex_urls:
+				continue
+			ttl = fn[:-4]
+			d_data["worlds"].append({
+				"title": ttl,
+				"author": "Fuzzbearplush",
+				"verified_by": verif(ttl),
+				"mc_version": "1.8.9",
+				"category": srv,
+				"tags": ["Parkour", "RankUP", "Linkcraft"],
+				"description": f"Origin server: Linkcraft. Ported to singleplayer by @Fuzzbearplush ({ttl}).",
+				"url": u,
+				"versions": [{"label": "1.8.9", "url": u}]
+			})
+	write_json(d_path, d_data)
 
 for comp_uid, comp_name in [
-    ("org.lwjgl3", "LWJGL 3"),
-    ("org.lwjgl", "LWJGL 2"),
-    ("net.minecraft.java", "Java Runtimes"),
-    ("net.minecraftforge", "Forge"),
-    ("net.neoforged", "NeoForge"),
-    ("org.quiltmc.quilt-loader", "Quilt Loader"),
-    ("com.mumfrey.liteloader", "LiteLoader"),
+	("org.lwjgl3", "LWJGL 3"),
+	("org.lwjgl", "LWJGL 2"),
+	("net.minecraft.java", "Java Runtimes"),
+	("net.minecraftforge", "Forge"),
+	("net.neoforged", "NeoForge"),
+	("org.quiltmc.quilt-loader", "Quilt Loader"),
+	("com.mumfrey.liteloader", "LiteLoader"),
 ]:
-    sync_prism_component(comp_uid, comp_name, full_sync=True)
+	sync_prism_component(comp_uid, comp_name, full_sync=True)
 
 mc_idx_path = "net.minecraft/index.json"
 existing_mc = json.load(open(mc_idx_path, "r", encoding="utf-8")).get("versions", []) if os.path.exists(mc_idx_path) else []
@@ -169,40 +169,40 @@ mc_map = {v["version"]: v for v in existing_mc}
 
 prism_mc = sync_prism_component("net.minecraft", "Minecraft", full_sync=True)
 if prism_mc:
-    for v in prism_mc.get("versions", []):
-        mc_map[v["version"]] = v
+	for v in prism_mc.get("versions", []):
+		mc_map[v["version"]] = v
 
 try:
-    manifest = fetch_json(f"{MOJANG_META}{s}mc{s}game{s}version_manifest_v2.json")
-    for v in manifest.get("versions", []):
-        vid = v["id"]
-        if vid not in mc_map or not os.path.exists(f"net.minecraft/{vid}.json"):
-            v_detail = fetch_json(v["url"])
-            v_obj = {
-                "formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "version": vid,
-                "releaseTime": v["releaseTime"], "type": v["type"],
-                "mainClass": v_detail.get("mainClass", "net.minecraft.client.main.Main"),
-                "assetIndex": v_detail.get("assetIndex", {}),
-                "mainJar": {"downloads": {"artifact": v_detail.get("downloads", {}).get("client", {})}, "name": f"com.mojang:minecraft:{vid}:client"},
-                "libraries": v_detail.get("libraries", [])
-            }
-            sha = write_json(f"net.minecraft/{vid}.json", v_obj)
-            mc_map[vid] = {"version": vid, "type": v["type"], "releaseTime": v["releaseTime"], "sha256": sha}
+	manifest = fetch_json(f"{MOJANG_META}{s}mc{s}game{s}version_manifest_v2.json")
+	for v in manifest.get("versions", []):
+		vid = v["id"]
+		if vid not in mc_map or not os.path.exists(f"net.minecraft/{vid}.json"):
+			v_detail = fetch_json(v["url"])
+			v_obj = {
+				"formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "version": vid,
+				"releaseTime": v["releaseTime"], "type": v["type"],
+				"mainClass": v_detail.get("mainClass", "net.minecraft.client.main.Main"),
+				"assetIndex": v_detail.get("assetIndex", {}),
+				"mainJar": {"downloads": {"artifact": v_detail.get("downloads", {}).get("client", {})}, "name": f"com.mojang:minecraft:{vid}:client"},
+				"libraries": v_detail.get("libraries", [])
+			}
+			sha = write_json(f"net.minecraft/{vid}.json", v_obj)
+			mc_map[vid] = {"version": vid, "type": v["type"], "releaseTime": v["releaseTime"], "sha256": sha}
 except Exception as e:
-    print("Mojang manifest sync error:", e)
+	print("Mojang manifest sync error:", e)
 
 try:
-    bc_repo = fetch_json(f"{BC_BASE}{s}versions{s}index.json")
-    for entry in bc_repo if isinstance(bc_repo, list) else bc_repo.get("versions", []):
-        vid = entry.get("id") or entry.get("version")
-        dl_url = entry.get("url") or entry.get("client")
-        if not vid or not dl_url or vid in mc_map:
-            continue
-        r_time = entry.get("releaseTime", "2010-01-01T00:00:00+00:00")
-        v_obj = {
-            "formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "version": vid,
-            "releaseTime": r_time, "type": "betacraft",
-            "mainClass": "net.minecraft.client.Minecraft",
+	bc_repo = fetch_json(f"{BC_BASE}{s}versions{s}index.json")
+	for entry in bc_repo if isinstance(bc_repo, list) else bc_repo.get("versions", []):
+		vid = entry.get("id") or entry.get("version")
+		dl_url = entry.get("url") or entry.get("client")
+		if not vid or not dl_url or vid in mc_map:
+			continue
+		r_time = entry.get("releaseTime", "2010-01-01T00:00:00+00:00")
+		v_obj = {
+			"formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "version": vid,
+			"releaseTime": r_time, "type": "betacraft",
+			"mainClass": "net.minecraft.client.Minecraft",
 			"mainJar": {"downloads": {"artifact": {"url": dl_url}}, "name": f"com.mojang:minecraft:{vid}:client"},
 			"libraries": [{"name": "org.lwjgl:lwjgl:2.9.4-nightly-20150209"}]
 		}
@@ -216,20 +216,6 @@ if all_mc:
 	mc_sha = write_json(mc_idx_path, {"formatVersion": 1, "name": "Minecraft", "uid": "net.minecraft", "versions": all_mc})
 	add_package("net.minecraft", "Minecraft", mc_sha)
 
-try:
-	notes = fetch_json(f"{MOJANG_NOTES}{s}javaPatchNotes.json")
-	upd_map = {}
-	for entry in notes.get("entries", []):
-		ver = entry.get("version", "").strip()
-		title = entry.get("title", "").strip()
-		if ver and title:
-			upd_map[ver] = title
-	write_json("net.minecraft/updates.json", {"formatVersion": 1, "updates": upd_map})
-except Exception as e:
-	print("Patch notes titles sync error:", e)
-
-try:
-	f_loaders = fetch_json(f"{FABRIC_META}{s}v2{s}versions{s}loader")
 	fl_vers = []
 	for i, item in enumerate(f_loaders):
 		ver_str = item.get("version")
@@ -352,5 +338,4 @@ for uid, lname, lver, req_mc in extra_loaders:
 	add_package(uid, lname, idx_sha)
 
 print("All done cleanly!")
-
 
