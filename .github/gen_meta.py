@@ -234,7 +234,6 @@ for uid, bname, reqs in [
             "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
             "libraries": [{"name": mvn or f"babric:fabric-loader:{ver_str}", "url": BABRIC_MAVEN}]
         }
-                sha = write_json(f"{uid}/{ver_str}.json", v_obj)
         b_vers.append({"version": ver_str, "releaseTime": "2024-01-01T00:00:00+00:00", "requires": reqs, "sha256": sha, "recommended": i == 0})
     if b_vers:
         idx_sha = write_json(f"{uid}/index.json", {"formatVersion": 1, "name": bname, "uid": uid, "versions": b_vers})
@@ -256,4 +255,5 @@ for uid, lname, lver, req_mc in [
     add_package(uid, lname, idx_sha)
 
 print("All done cleanly!")
+
 
