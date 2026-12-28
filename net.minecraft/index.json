@@ -8243,13 +8243,13 @@
     },
     {
       "version": "combat8c",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-26T06:24:28+00:00",
       "sha256": "7c3fa7c31fe03f7a26efa08328febab58c042d715708a50057ae1ccb645d676f"
     },
     {
       "version": "combat8c-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-26T06:24:28+00:00",
       "sha256": "201786522e17cbb166ccff9dd1e4659d994ee916623836ca456f135b50ab77df"
     },
@@ -8268,13 +8268,13 @@
     },
     {
       "version": "combat8b-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-21T09:23:13+00:00",
       "sha256": "fbaeff4212b27a801ac466e159fa718257f8910c6149b0e09502f964f32d4370"
     },
     {
       "version": "combat8b",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-21T09:23:13+00:00",
       "sha256": "7cbaefb9ba8f758b014e9fe4b5299205d0155908385dd2cbf23e1f2e8c8f5b1f"
     },
@@ -8293,13 +8293,13 @@
     },
     {
       "version": "combat8",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-19T11:14:58+00:00",
       "sha256": "9510cb278f8089679d6073d2670fd938147b3db82467b2ae71a03c1c88a7df22"
     },
     {
       "version": "combat8-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-19T11:14:58+00:00",
       "sha256": "92aaaeca49eb9081133ff829abc56bed6a7975099093ddc5b009bc73fc3684cb"
     },
@@ -8318,13 +8318,13 @@
     },
     {
       "version": "combat7c-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-14T09:02:15+00:00",
       "sha256": "fe38544801b6e0d12ac597db363900f56d6a6438f7c7940f56d02ba4ef4799ef"
     },
     {
       "version": "combat7c",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-14T09:02:15+00:00",
       "sha256": "09f8898d5355edeea43c440721392db41a9c2f0a6b0d5d9b20b4be6c1267cdf1"
     },
@@ -8343,13 +8343,13 @@
     },
     {
       "version": "combat7b-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-13T11:56:30+00:00",
       "sha256": "55a128b38436a0bda6a09ab9d63fe9c8b687488f49889c41b5b831c0fe701a60"
     },
     {
       "version": "combat7b",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-13T11:56:30+00:00",
       "sha256": "f16c48accffaaa8be90f53896e806a710fa0c16ad2df1100df9fb5e61db5ae7b"
     },
@@ -8368,13 +8368,13 @@
     },
     {
       "version": "combat7-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-12T14:07:25+00:00",
       "sha256": "847d5e733b9d5f1ac3c2e5d2abefd01e9658ef252f4f315c025fa931dfc6ceac"
     },
     {
       "version": "combat7",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-12T14:07:25+00:00",
       "sha256": "c0593c566c9c057176cd1bab19cc9599f4225dbfd7b831f4a916b84bced18b2d"
     },
@@ -8450,13 +8450,13 @@
     },
     {
       "version": "combat6-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-07T10:44:47+00:00",
       "sha256": "38975c21e37794a6947a51dedd8a6101872d1ed6774974784d28e87da7410a76"
     },
     {
       "version": "combat6",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-08-07T10:44:47+00:00",
       "sha256": "f4794703b64b4df4af1840808045317880edbcd119f4d7a2e21ca6b17ede0ae3"
     },
@@ -9253,13 +9253,13 @@
     },
     {
       "version": "combat5-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-01-15T09:46:35+00:00",
       "sha256": "4187f39d682ab5c25bd9d10606fdd00a053ac0c66a52a9f20392f8f071841075"
     },
     {
       "version": "combat5",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2020-01-15T09:46:35+00:00",
       "sha256": "ad5883d8cec94784e67ca580fa86f09309dfc2743ce360934aa3245f3b39bd7d"
     },
@@ -9430,13 +9430,13 @@
     },
     {
       "version": "combat4",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2019-11-29T15:41:39+00:00",
       "sha256": "45666ddb25f4c1d4f511b8d727d9fb9b762115ed1c9911b1eb11efa148608a04"
     },
     {
       "version": "combat4-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2019-11-29T15:41:39+00:00",
       "sha256": "6f15b8e056d7a839fd3f73d9c67111ba04f6906ad85462e0cfb34cae0832d4bb"
     },
@@ -9588,13 +9588,13 @@
     },
     {
       "version": "combat3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2019-10-31T14:31:38+00:00",
       "sha256": "68dc46233b278bf606a547029d90820d0d9ae4793dce470e053139979cebd6ba"
     },
     {
       "version": "combat3-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2019-10-31T14:31:38+00:00",
       "sha256": "735b44ba40571565ac3bb2e33ca747b4c1bfe3474797065ebe18b18b3d27f6fc"
     },
@@ -9822,13 +9822,13 @@
     },
     {
       "version": "combat2",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2019-08-13T07:33:42+00:00",
       "sha256": "0d1bbac616fb059d4e6ec927dd8a3d2dcce542bb89eb176fbcefd76b98a9829d"
     },
     {
       "version": "combat2-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2019-08-13T07:33:42+00:00",
       "sha256": "06ba37653f3180fbe88e2e42cf6760f7fe7e8a67a3afc88d185e7959296f3489"
     },
@@ -10018,13 +10018,13 @@
     },
     {
       "version": "combat1-lwjgl3",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2019-06-20T13:23:44+00:00",
       "sha256": "da9c174934dcf4b95d9ef4a90048eca1d0b1fa3b49459298ec07f73a2c3f7b80"
     },
     {
       "version": "combat1",
-      "type": "release",
+      "type": "experiment",
       "releaseTime": "2019-06-20T13:23:44+00:00",
       "sha256": "a9ed0b7600f03657f986d8b95246d4fb4e929ac0a9c351f71c42ab6e22791d17"
     },
@@ -17165,25 +17165,25 @@
     },
     {
       "version": "c0.0.13a-launcher-lwjgl3",
-      "type": "special",
+      "type": "classic",
       "releaseTime": "2013-08-06T20:28:02+00:00",
       "sha256": "9d7049e5e39f75d99eae1401f2bb442001c4c7e63507949d9f7fad56889ed392"
     },
     {
       "version": "c0.0.13a-launcher",
-      "type": "special",
+      "type": "classic",
       "releaseTime": "2013-08-06T20:28:02+00:00",
       "sha256": "9339d6e51668d29d4aed0e1c6bdb90731ba5a31d6fd80fd9dd4bef5933ab63c9"
     },
     {
       "version": "c0.0.11a-launcher-lwjgl3",
-      "type": "special",
+      "type": "classic",
       "releaseTime": "2013-08-06T20:22:40+00:00",
       "sha256": "3cd260674a982e5f961f1eef60b3fa3af0edc8acfa8d28c3938f86d29cf45faf"
     },
     {
       "version": "c0.0.11a-launcher",
-      "type": "special",
+      "type": "classic",
       "releaseTime": "2013-08-06T20:22:40+00:00",
       "sha256": "d5f9f22a8ce677743b9392caf3503ef20a6249b06d360d88134517c27a104069"
     },
@@ -19960,13 +19960,13 @@
     },
     {
       "version": "c0.30-c-1900-renew-lwjgl3",
-      "type": "special",
+      "type": "classic",
       "releaseTime": "2011-08-01T14:41:06+00:00",
       "sha256": "f85a141ea615c2e77d3c3940f90af2e53cc217d08ddb6b9bd6af368fcda98201"
     },
     {
       "version": "c0.30-c-1900-renew",
-      "type": "special",
+      "type": "classic",
       "releaseTime": "2011-08-01T14:41:06+00:00",
       "sha256": "325d01b7d0108ffd39340c652079de197b80511c4463a4d2cdc62240abcbd7ed"
     },
@@ -21407,127 +21407,127 @@
     },
     {
       "version": "inf-20100630-1835",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-30T18:35:03+00:00",
       "sha256": "63847020112d01704456496dfb4edffe4f833e027dd7671614b72592037ed63a"
     },
     {
       "version": "inf-20100630-1835-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-30T18:35:03+00:00",
       "sha256": "05816699dc2f70ea5aef919e9e035857077b8524579796695211b4787e4757fe"
     },
     {
       "version": "inf-20100630-1340-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-30T13:40:06+00:00",
       "sha256": "aeaefad7e261ba0087b5522d0b911e3b76f12721b1186987f712e2dc444abeed"
     },
     {
       "version": "inf-20100630-1340",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-30T13:40:06+00:00",
       "sha256": "be054f266b8dcd62ac1ee10c2fe388e11971f688c707564b768699188372ce31"
     },
     {
       "version": "inf-20100629-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-29T19:57:55+00:00",
       "sha256": "763dbbc0cd7ca13d3c73d2b4c585329b90348a152957bb8c9a34b89f23016a66"
     },
     {
       "version": "inf-20100629",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-29T19:57:55+00:00",
       "sha256": "283cd4662b2a273a4becb52fc2fdffd30a3a4ec75e54c54c7a406c5d150d442a"
     },
     {
       "version": "inf-20100627-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-27T08:26:48+00:00",
       "sha256": "674c914def44731f977076eecddc1fb6123d868d68096566483d2bb1239f68d9"
     },
     {
       "version": "inf-20100627",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-27T08:26:48+00:00",
       "sha256": "33438567aa3a8bb7b99949da909ae570062951eecb46a57d3a7e4da28e4bf7fe"
     },
     {
       "version": "inf-20100625-1917",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-25T19:17:28+00:00",
       "sha256": "65c54a9e99aab9612b1e89450e5aa5a0621990edea6dcf2e1022155663471698"
     },
     {
       "version": "inf-20100625-1917-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-25T19:17:28+00:00",
       "sha256": "421c350dbfdbd3c6e5f874aacf38f52f9565fda9f295cc3d7d7db2e65680d74f"
     },
     {
       "version": "inf-20100625-0922-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-25T09:22:36+00:00",
       "sha256": "fb8a12526edcfaad8d79410962e8a646044515ffaa17e96e009c9cc3e6de00b6"
     },
     {
       "version": "inf-20100625-0922",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-25T09:22:36+00:00",
       "sha256": "b772fd2c4f9b241d8dae4d0bc6c49a984ddd1abf07fedf79d81f2982f949194c"
     },
     {
       "version": "inf-20100624",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-24T17:39:08+00:00",
       "sha256": "07b456fb5b01940a569962ef906887ca6217567cbe83a84cfdadaed2e20663eb"
     },
     {
       "version": "inf-20100624-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-24T17:39:08+00:00",
       "sha256": "c598ed4e41352465b648a589d16526635f36d9595c82e8f6b27e2b4a8c9eb466"
     },
     {
       "version": "inf-20100618-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-18T21:22:24+00:00",
       "sha256": "3e06b34f3b98677fd21cf5b3930bb16046fa28713d8f83b735eb9ec82a50cb7b"
     },
     {
       "version": "inf-20100617-1531",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-17T15:31:20+00:00",
       "sha256": "11216402cd89b42968d9fdf08b033acbc138d926de45da8b542bb89a7f8169ef"
     },
     {
       "version": "inf-20100617-1531-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-17T15:31:20+00:00",
       "sha256": "eb9f9980379a23e150cdcd83b6a5e8187b96229031b58e7a27935416f2620c4f"
     },
     {
       "version": "inf-20100617-1205",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-17T12:05:46+00:00",
       "sha256": "b6c1dbfe08807a19612a414c1e857a048a7de7a173d1daa9e65f685b69606ace"
     },
     {
       "version": "inf-20100617-1205-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-17T12:05:46+00:00",
       "sha256": "70746537fcbeefb8bdf2309257d0be1ac9082d4122ff48d5882431fba3bfce4b"
     },
     {
       "version": "inf-20100616-1808",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-16T18:08:38+00:00",
       "sha256": "6221f2c6094f6ec27666e515066178157210927d51ed07981c9002bbe09425e7"
     },
     {
       "version": "inf-20100616-1808-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-16T18:08:38+00:00",
       "sha256": "36ed2a592215c90151e14c5bc969779c115b4ca1e402c82f9332970eb3c22e71"
     },
@@ -21541,474 +21541,474 @@
         }
       ],
       "sha256": "42d425e29c07675eca3e9048ff09971ee5ca16d20eff895003940a98f955b113",
-      "type": "old_alpha",
+      "type": "infdev",
       "version": "inf-20100618"
     },
     {
       "version": "inf-20100615",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-15T14:03:54+00:00",
       "sha256": "a635613abb8862964facfc09691ddab0d3c05bc8f095a5cec874c2b0e14ab2c5"
     },
     {
       "version": "inf-20100615-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-15T14:03:54+00:00",
       "sha256": "99b5f999fb1ad0a857be085376c0129034a96c74b0c6328e70c7ab02a56511ee"
     },
     {
       "version": "inf-20100611-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-11T15:04:58+00:00",
       "sha256": "c1763fc79c7cfe3d9ada75d4b774c83542fa95eba2e56bbab15a9fce71defb61"
     },
     {
       "version": "inf-20100611",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-11T15:04:58+00:00",
       "sha256": "3eb708dec3b196f136dd6d8b2c1792ff38498cb431a4401e8f40f8df63b81881"
     },
     {
       "version": "inf-20100608-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-08T16:12:50+00:00",
       "sha256": "a647c1f6cef1b05d485efc659fdf2de44e6093a21e7b83820c81db53a6a761cc"
     },
     {
       "version": "inf-20100608",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-08T16:12:50+00:00",
       "sha256": "f3666a2fe9034038b13d218c7823c3ba9ce3d7bae35cd5160aaad224c1a684dd"
     },
     {
       "version": "inf-20100607",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-07T18:20:10+00:00",
       "sha256": "e66ead10cba39cad53fc6b7b13f2d268d788913a4ca4a25a33eb9e0cf6f7736f"
     },
     {
       "version": "inf-20100607-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-06-07T18:20:10+00:00",
       "sha256": "5294242234b80f0d94a0337470dcf63a7a3671e61045ed5919fea9e021e80559"
     },
     {
       "version": "inf-20100420",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-04-20T16:35:44+00:00",
       "sha256": "961d78a95a79795b118272519282303132f799ddaa58f04700c1e528fb523abb"
     },
     {
       "version": "inf-20100420-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-04-20T16:35:44+00:00",
       "sha256": "3561d09c7b2bb4ffc31390858c9bbfcc0e9cc84b2b47dd34529c7e7fc50bb7ae"
     },
     {
       "version": "inf-20100415-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-04-15T09:32:06+00:00",
       "sha256": "e6e53a267ca1765742231f5b33379150d44f85513e46571338d893011a2d5d0d"
     },
     {
       "version": "inf-20100415",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-04-15T09:32:06+00:00",
       "sha256": "34a43fec904c5a58ee08e883773f72bf06a6d23aabfbc5233abd358855652e53"
     },
     {
       "version": "inf-20100414",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-04-14T19:40:44+00:00",
       "sha256": "c7ccb706012b105ba412f41e71b686a616798a8c74ae6778a7d088030c53b3ea"
     },
     {
       "version": "inf-20100414-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-04-14T19:40:44+00:00",
       "sha256": "00f9fb9dfd09ba8b33505c2a9d96d6881d6895a7863d9b8a3b13aa3b3b756798"
     },
     {
       "version": "inf-20100413-1953-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-04-13T19:53:42+00:00",
       "sha256": "28315cd24e037d0d487659ecfcc11f2d7e03b04c7f4c31d4916ae0f81bf4f6f4"
     },
     {
       "version": "inf-20100413-1953",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-04-13T19:53:42+00:00",
       "sha256": "10b71e3b7b214d7dfb2055e08e1299bc11f74691525fa4f6f4b2ac0ee07c1212"
     },
     {
       "version": "inf-20100330-1511",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-30T15:11:02+00:00",
       "sha256": "0afab5c866c1092267efecd70f37f31bdcdd9343e4cfa2caf3b34ec635e379dc"
     },
     {
       "version": "inf-20100330-1511-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-30T15:11:02+00:00",
       "sha256": "75c7ef53e231c9ef4c0286a90ca5eacf49693093ece6ff1ab06e0108279d8958"
     },
     {
       "version": "inf-20100327-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-27T20:06:32+00:00",
       "sha256": "0c64f9afce6e914a4c5bde26a1908bdd8eb4fe6b2afe282942f0285941cce92c"
     },
     {
       "version": "inf-20100327",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-27T20:06:32+00:00",
       "sha256": "c885daf8231009bf46481c5e60dc7205c68d727b1cd71a86cc95cce61c3fc7ae"
     },
     {
       "version": "inf-20100325-1640-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-25T16:40:08+00:00",
       "sha256": "4c8c9f04171f2827498bf6aec41710c00a84d040bb5d18d035543b83d16823d0"
     },
     {
       "version": "inf-20100325-1640",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-25T16:40:08+00:00",
       "sha256": "be7641406160342c7ce97928ced8310ff469507e99b5ea6a02722ee8a9dbaae7"
     },
     {
       "version": "inf-20100321-1817",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-21T18:17:26+00:00",
       "sha256": "c48900a67afe4e31de46992254d8e622d9320d33950c7b0d6858bddf934cc679"
     },
     {
       "version": "inf-20100321-1817-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-21T18:17:26+00:00",
       "sha256": "7c74705b1629ead16effd678265b91b4a2ce5a82ca6c71ba1f223ff9a930bf93"
     },
     {
       "version": "inf-20100320-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-20T20:50:16+00:00",
       "sha256": "d23a833cc43b6a4fd8deffe1692c51132dcb018967e5bbf29b3e93419ac44120"
     },
     {
       "version": "inf-20100320",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-20T20:50:16+00:00",
       "sha256": "8dddbd964522c1d7a19ed94fc259bfda3726256646dfe3e721f010b994965997"
     },
     {
       "version": "inf-20100316-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-16T16:23:18+00:00",
       "sha256": "f5a2da8b8e49cdf65909f5ba1b7b3f45e3714c5b8a4868c84957373ab975361d"
     },
     {
       "version": "inf-20100316",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-16T16:23:18+00:00",
       "sha256": "eb735632d97a92176f59983c303459158936b928a4713e827d0ad7f88d70ff6a"
     },
     {
       "version": "inf-20100313-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-13T22:26:10+00:00",
       "sha256": "0582a86d5eab25ef39524a2975c5ee1cf1dfb33897efca8d8c7fa8c3316d6260"
     },
     {
       "version": "inf-20100313",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-03-13T22:26:10+00:00",
       "sha256": "86bc7124b0002c87e42b90261e690ab339719cb51e86f1fe1b8ab1a1fc22083d"
     },
     {
       "version": "inf-20100227-1433-lwjgl3",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-02-27T14:33:04+00:00",
       "sha256": "47373eb0eb064b30b26b426a291c2e041991241882f3e16b09bcdfa89b9c43a3"
     },
     {
       "version": "inf-20100227-1433",
-      "type": "release",
+      "type": "infdev",
       "releaseTime": "2010-02-27T14:33:04+00:00",
       "sha256": "17507ac7752d1d6dc40c32e46468288d26394831a559566f6aca901164c95837"
     },
     {
       "version": "in-20100223-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-23T15:42:08+00:00",
       "sha256": "15f254ece77b3cce672ade77acc0e4572096d220e4e41880483d439d87272966"
     },
     {
       "version": "in-20100223",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-23T15:42:08+00:00",
       "sha256": "393e4e41f923291fb073574dd584a2b47c546fc9a55f2335eadd462e7eb721b6"
     },
     {
       "version": "in-20100219-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-19T15:11:34+00:00",
       "sha256": "f4bcbec0ba8449390ea5314a52926e8afcd4d6447c4381ba3e7f46949932e5d3"
     },
     {
       "version": "in-20100219",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-19T15:11:34+00:00",
       "sha256": "8a12f30ab74b9a11dea5415c6c9ceef30df2a2b3419c407f1e30ed11b1fe9203"
     },
     {
       "version": "in-20100218-0016",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-18T00:16:06+00:00",
       "sha256": "31b74526d62be35f3df8b9bfd514778574bb1cbf61ef465fbc88fc8cefe88cb1"
     },
     {
       "version": "in-20100218-0016-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-18T00:16:06+00:00",
       "sha256": "5d9c9dd4d017473698fdc9acfbb9196694a12e999e1bcd6c8f9c9bd274a5d783"
     },
     {
       "version": "in-20100214-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-14T21:43:46+00:00",
       "sha256": "68e7a7509f6e32dabeacd4ac2438086d21e186d438f28b865d840acc1c13a179"
     },
     {
       "version": "in-20100214",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-14T21:43:46+00:00",
       "sha256": "345a181a029eba483633720e86e31a47ad2fdce47de26e42627bebbc38085a68"
     },
     {
       "version": "in-20100213",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-13T22:58:22+00:00",
       "sha256": "ec7f90fd37b4e5d1e180622229e8831f13a00d41ba9ed091ca1e196f57a2c86b"
     },
     {
       "version": "in-20100213-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-13T22:58:22+00:00",
       "sha256": "01381b4df1e03135e2de2573be21be215ce4ea3cd5e601191a24962a19c768b9"
     },
     {
       "version": "in-20100212-1622",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-12T16:22:10+00:00",
       "sha256": "f79c3d6e3ef1378d9f8549653be8d1570c9524e6eac4f0e89ffeb8957c131f58"
     },
     {
       "version": "in-20100212-1622-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-12T16:22:10+00:00",
       "sha256": "79cdd3fa71ddadd5b158dfa83e3d2a1836d2af2eeb216dc6f9eff322a1b6f2ed"
     },
     {
       "version": "in-20100212-1210",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-12T12:10:52+00:00",
       "sha256": "1fd4302245f3d9874b7fbc441c1626cb50f9f3edef21a0ebf51e37cec265766e"
     },
     {
       "version": "in-20100212-1210-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-12T12:10:52+00:00",
       "sha256": "81f317f2da08785142b0fdfbb330d9ff27cc38af260b033c156232458ae5d80a"
     },
     {
       "version": "in-20100207-1703",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-07T17:03:36+00:00",
       "sha256": "ee2730841e4bbabb2751e24b1c1312acf9925d42400950d55161d29f478eb4ae"
     },
     {
       "version": "in-20100207-1703-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-07T17:03:36+00:00",
       "sha256": "3925d1f96a846b8a1d9ddf12a89a82b64dee4ff2f8f0065507e0018c8822fe40"
     },
     {
       "version": "in-20100207-1101",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-07T11:01:02+00:00",
       "sha256": "60d169fd67602a6ea3abdefd6b1fe02eb3cf8fee055782c60b36f5c0a108ad90"
     },
     {
       "version": "in-20100207-1101-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-07T11:01:02+00:00",
       "sha256": "d810435162549af6df7c8f3914e0da4a091fe5ea412e523866a2924615b4f9d6"
     },
     {
       "version": "in-20100206-2103-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-06T21:03:58+00:00",
       "sha256": "2ef3b94316660864070bd249f4fc0884a8acd1d06d5e33031b9e4550cc944069"
     },
     {
       "version": "in-20100206-2103",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-06T21:03:58+00:00",
       "sha256": "bb99a83acbd709f5f6c6dcc0b77a52c07aa21d662de65828dc3b00c5ba349927"
     },
     {
       "version": "in-20100202-2330",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-02T23:30:46+00:00",
       "sha256": "1a43f67581808df93d9452a8699d8973a3e37379a4232949f833c30e1bfadda2"
     },
     {
       "version": "in-20100202-2330-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-02T23:30:46+00:00",
       "sha256": "12ff8fc8c5c93e023a23842ab12f5c0c5c8ec6fc63786757ce1ec6b1d231fc9c"
     },
     {
       "version": "in-20100201-2227-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-01T22:27:26+00:00",
       "sha256": "15e15584d515393543b5a1d00417b5127eb856d2f70bf3d42b1a4ca6f6a3df24"
     },
     {
       "version": "in-20100201-2227",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-01T22:27:26+00:00",
       "sha256": "1501120d5868e3851db5aaeeafd09b7d7a8fba983a6bd5215cb7c0f06f4037d2"
     },
     {
       "version": "in-20100201-0025-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-01T00:25:48+00:00",
       "sha256": "f61d6fb5336a1b5180eb170b5e5edce4baf7bbfa413ed939593fb172c02d7f00"
     },
     {
       "version": "in-20100201-0025",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-02-01T00:25:48+00:00",
       "sha256": "c70b4dc04d03cccc08d0af3097cbc91c7cef8647a4e92521a139c1634695014f"
     },
     {
       "version": "in-20100131-2244-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-31T22:44:48+00:00",
       "sha256": "f05de2aef61b9997c3d02877e5ae8c872e62855df91d48cebf2810a986789b93"
     },
     {
       "version": "in-20100131-2244",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-31T22:44:48+00:00",
       "sha256": "2d381b0aec028bad650fa8fd6d0db79f1b36232a06dca5080c95413c38aa0a99"
     },
     {
       "version": "in-20100130-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-30T01:09:30+00:00",
       "sha256": "df1dec5440e0b9b96351eed524295270627e78c62e1c34a74981dad7da788114"
     },
     {
       "version": "in-20100130",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-30T01:09:30+00:00",
       "sha256": "35eeaf0504465bc8edf2fc182e3d8569fb9ef5f3e7abcfa1cd034a1e6d0e8eb0"
     },
     {
       "version": "in-20100129-1452",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-29T14:52:40+00:00",
       "sha256": "dafc2d3a354291f704eb5a95a84c64e50e1daf9f6d1e63a470443edce1e4c2ff"
     },
     {
       "version": "in-20100129-1452-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-29T14:52:40+00:00",
       "sha256": "07915979d3287f52a0cc1d4057f347efdf75ad97fe4bbc65f0e6d8de21553152"
     },
     {
       "version": "in-20100128-2304",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-28T23:04:18+00:00",
       "sha256": "94e627f5b5ae55c42732210ad088d0924612a1e4808f33d39d59bf351627485c"
     },
     {
       "version": "in-20100128-2304-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-28T23:04:18+00:00",
       "sha256": "65bfec24a437e7ca9fc40f127de5dcc88e479edf027b2e56a4ad8beb0ae37fd8"
     },
     {
       "version": "in-20100125",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-25T21:00:58+00:00",
       "sha256": "151ea477d600f989d0e95087b4b74b98e10c3151e7dc54739a2c897eb4f06aad"
     },
     {
       "version": "in-20100125-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-25T21:00:58+00:00",
       "sha256": "7014ae531b2ac9374e1147164b1cf884c79dad0f82aefbfc614c0e35a2d574fa"
     },
     {
       "version": "in-20100124-2310",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-24T23:10:20+00:00",
       "sha256": "2e8de8d30b808651a250516d6c6efd60ea773a7241c9b0c9d7fe06ee48af88d9"
     },
     {
       "version": "in-20100124-2310-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-24T23:10:20+00:00",
       "sha256": "ecf42b31993bdb8c3be7f1a6d04640ef0399652f704047113a410000df56e0c4"
     },
     {
       "version": "in-20100110",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-10T23:02:28+00:00",
       "sha256": "1c4d5ed5188d8002ab0dece28a2aa5f07ec4c436833b63caaadc57bc20153732"
     },
     {
       "version": "in-20100110-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-10T23:02:28+00:00",
       "sha256": "120ba27cd37cafcb4ecd0af5df76bc2ee43bcc1c58c4c924f05b5d18ec1ebe07"
     },
     {
       "version": "in-20100104-2258",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-04T22:58:12+00:00",
       "sha256": "d7b83d71081f956a137373be7d49b3fdc69cc7afddd4fbff035d2195f03fd8b2"
     },
     {
       "version": "in-20100104-2258-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2010-01-04T22:58:12+00:00",
       "sha256": "6352a6e6c938f7047f61e5d91124da98298d10ffaf5ef300dcc12f745f9816a4"
     },
     {
       "version": "in-20091231-2255-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2009-12-31T22:55:48+00:00",
       "sha256": "5385dab01be6ab257504a31c14e03eebf5f30639ee00d592cd486344813c93be"
     },
     {
       "version": "in-20091231-2255",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2009-12-31T22:55:48+00:00",
       "sha256": "52d149c17a134de72c1451143176e04adc1c5a47223ff75451c111826583a360"
     },
     {
       "version": "in-20091223-1459",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2009-12-23T14:59:06+00:00",
       "sha256": "5af267df500404bb2620b791e9c6cc6430ce8517047bfe05dd4cf841e7038fe3"
     },
     {
       "version": "in-20091223-1459-lwjgl3",
-      "type": "release",
+      "type": "indev",
       "releaseTime": "2009-12-23T14:59:06+00:00",
       "sha256": "d7b8bc1ef9c3d0b00dc096fd0ee578ad68cd430a1dcc58cc5f9ab7cd9ea84395"
     },
@@ -22022,258 +22022,258 @@
         }
       ],
       "sha256": "ba1dbc82a770e3e97f555c3f024d20e1f1381d500fb6bfe96eda17161f705ac4",
-      "type": "old_alpha",
+      "type": "classic",
       "version": "c0.30_01c"
     },
     {
       "version": "c0.30-c-1900-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-11-10T19:00:40+00:00",
       "sha256": "c99abbe5223241fd07eb14cbf34b9271a8513447daa4fe06fb22b348ab012fd1"
     },
     {
       "version": "c0.30-c-1900",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-11-10T19:00:40+00:00",
       "sha256": "e8dc18ae79c48022dd66d3e8a6aad4813de4ffec21aa7721e2fdbdeac9117421"
     },
     {
       "version": "c0.30-s-1858-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-11-10T18:58:50+00:00",
       "sha256": "a7e18212a8ab5b075a6c9cd18876ddc27e57ebce1b000a445fdf51168bd68247"
     },
     {
       "version": "c0.30-s-1858",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-11-10T18:58:50+00:00",
       "sha256": "37feba8e3443168dd0b28db4641e244ea3505885bd60cd7f2c9da3e65ac0b32f"
     },
     {
       "version": "c0.29_02",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-30T18:36:14+00:00",
       "sha256": "93177e8ab7c1990f521b83616087d4fdb8dcec75b25692516182294e9b272a98"
     },
     {
       "version": "c0.29_02-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-30T18:36:14+00:00",
       "sha256": "7801ecb7734dbc93fc649a5b3d8cfa81e016dc51cae033e8574caebdf1e76ce9"
     },
     {
       "version": "c0.29_01",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-29T14:38:06+00:00",
       "sha256": "3a48b90f460d42f6c43bac7e7dc3b761bf7b06afa55f502f161e95b9b094080d"
     },
     {
       "version": "c0.29_01-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-29T14:38:06+00:00",
       "sha256": "fadfda5e58f9df96e3dc33a03c69fb9f9e82bac960884b328304a266d87d9126"
     },
     {
       "version": "c0.29-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-29T11:02:16+00:00",
       "sha256": "25d6eaeebbc04b4cd2af323b8da18382d6468aee5ba0abe5045be94c5c72fe17"
     },
     {
       "version": "c0.29",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-29T11:02:16+00:00",
       "sha256": "8f8a75dddf5bdf51681da24162903dfdfa1135f68dab4aba84ff5a2e4f284599"
     },
     {
       "version": "c0.28_01",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-27T14:22:36+00:00",
       "sha256": "b63f854f2a9f46e5235ffb3b249d428f9c47c79e84cf92ec851ecb9b96f27307"
     },
     {
       "version": "c0.28_01-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-27T14:22:36+00:00",
       "sha256": "18092617bef678093cb8ad7ccc2b2b24b3c6ff0797094904322a95cee99d412d"
     },
     {
       "version": "c0.27_st",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-24T11:20:42+00:00",
       "sha256": "ae952c05552ff367283487a80d1f76510337dbc5173da3956942bdcf6aa61af3"
     },
     {
       "version": "c0.27_st-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-10-24T11:20:42+00:00",
       "sha256": "254977e5d0077b8b21e60c50bf52591938589624cf1a04b02e270b3cbc245054"
     },
     {
       "version": "c0.25_05_st",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-09-03T17:10:04+00:00",
       "sha256": "4347eded872f6c413dae6bb25ced87d2d3af5b0597c0fc51d8fda3e5c0d4d0a0"
     },
     {
       "version": "c0.25_05_st-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-09-03T17:10:04+00:00",
       "sha256": "724e94b56e836f0387fb55b00496c2218a2ac9b3cfc91f52af18b942efae6fb4"
     },
     {
       "version": "c0.24_st_03-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-09-01T17:55:34+00:00",
       "sha256": "1b21ff953339112601ff797eb970a72cfc8817f3d3116bdad5feb98aa63fb0b8"
     },
     {
       "version": "c0.24_st_03",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-09-01T17:55:34+00:00",
       "sha256": "50b79f55c570aa0e8985839b38c12bc8c1d434646282330c6d44b312dfde719c"
     },
     {
       "version": "c0.0.23a_01",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-07-11T14:35:04+00:00",
       "sha256": "f2c018ff53c9a9a9fd819a563845a2e23be98f63d48184852715a8ffae86eb63"
     },
     {
       "version": "c0.0.23a_01-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-07-11T14:35:04+00:00",
       "sha256": "55098b805eb2fafa11f4210cf51eff723517dd71bd1bb01ca224cc6658819ee0"
     },
     {
       "version": "c0.0.22a_05",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-29T23:28:28+00:00",
       "sha256": "364a18aea5282788f8b1a87e1922d1a90e8af2274ae27245178e1568fff95e5b"
     },
     {
       "version": "c0.0.22a_05-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-29T23:28:28+00:00",
       "sha256": "23edd390bd87f37711422cc0ace88953fa791886269324252a16a8955c6ffb43"
     },
     {
       "version": "c0.0.21a_01",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-23T16:16:24+00:00",
       "sha256": "4bfbfc0daafbf5f208fe91f1183d758f42f210ae6c7e4e4d54776c5ab66da23d"
     },
     {
       "version": "c0.0.21a_01-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-23T16:16:24+00:00",
       "sha256": "ddeaec69afb11c671a4552996e27ee2edaff94924d61b0066604ba3e86eb3888"
     },
     {
       "version": "c0.0.21a-2008",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-22T20:08:42+00:00",
       "sha256": "ac44bc5beb4f670b277f44b77608624c0db755f3913b05014b8d1034cd7baf80"
     },
     {
       "version": "c0.0.21a-2008-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-22T20:08:42+00:00",
       "sha256": "a79e3d94de793c31b9af495acf9a2de0a94156fba339a74953bc6afd551abda5"
     },
     {
       "version": "c0.0.20a_02",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-20T21:39:14+00:00",
       "sha256": "81004667d0486a56ff0bd1d9338670da946bfabb701e23481929b11c3b9b3687"
     },
     {
       "version": "c0.0.20a_02-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-20T21:39:14+00:00",
       "sha256": "1a39fb237823966adaca8633d7aa091f1c99d3c07a004a90da97e149d3ed3b61"
     },
     {
       "version": "c0.0.20a_01-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-20T21:11:00+00:00",
       "sha256": "85e29a8912b11a3771342e1b098593783b167d29770940853bd5cd601e789ddb"
     },
     {
       "version": "c0.0.20a_01",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-20T21:11:00+00:00",
       "sha256": "75dbc14f1daa9c115f27fa07804b50689b33b8a2dbd513711809f20f7be038b0"
     },
     {
       "version": "c0.0.19a_06-0137",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-20T01:37:36+00:00",
       "sha256": "a1cf21d4a3a57f2188453a76bceadf82be66ad6236d90aa78f2126e6ccf69e75"
     },
     {
       "version": "c0.0.19a_06-0137-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-20T01:37:36+00:00",
       "sha256": "71b8bfc815fd8f4dba22785261e6c4a48c8a8ca64dd973ec36117337bcb7f3e2"
     },
     {
       "version": "c0.0.19a_04-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-20T00:53:18+00:00",
       "sha256": "47fca050b8c2f42fae2c99196fa95dff6d09e99b2adebd6f1263eda7e53547f0"
     },
     {
       "version": "c0.0.19a_04",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-20T00:53:18+00:00",
       "sha256": "243f175945c82260ac36c18d2421e12dff712b98688450cf6e0b46307a54e126"
     },
     {
       "version": "c0.0.18a_02",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-14T09:53:26+00:00",
       "sha256": "a04efaafbe1cf6c5207e98f1cf256adab3b40852779b01a0309ac9a6332ff11f"
     },
     {
       "version": "c0.0.18a_02-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-14T09:53:26+00:00",
       "sha256": "cc1fc41cdc532d06e348b7c3a11a41086cb2f203fa665bc7350c847e05afedb2"
     },
     {
       "version": "c0.0.17a-2014-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-10T20:14:46+00:00",
       "sha256": "809e2d868058bd61660ed150aa95c739ab30042700dc3241a8c12ac1893ac612"
     },
     {
       "version": "c0.0.17a-2014",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-10T20:14:46+00:00",
       "sha256": "3486fda2d07af970872cbf735bee7a0f1c1cab12f4cf182df7385d6d3ce03c2a"
     },
     {
       "version": "c0.0.16a_02-081047-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-08T10:47:16+00:00",
       "sha256": "f2deb08bcb698046258bc8a2eac98de7b04ab3e0f22d6863f09c87efe41b8ac5"
     },
     {
       "version": "c0.0.16a_02-081047",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-06-08T10:47:16+00:00",
       "sha256": "c4b2b040da8ad5314daba64c7c3ec667201630940319943fb2c15fa98e70b220"
     },
     {
       "version": "c0.0.15a-05311904-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-05-31T19:04:26+00:00",
       "sha256": "d297f4ceab5318cb3d790bd4031981fcd5397709727fe534609b884849b781a1"
     },
     {
       "version": "c0.0.15a-05311904",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-05-31T19:04:26+00:00",
       "sha256": "b6313ba73ea9f0c45933b7938b6c4d3aff28c02c4d9d41dcd9d150659583a05a"
     },
@@ -22287,36 +22287,36 @@
         }
       ],
       "sha256": "8f248ede4e0714b881bd5db9108ac71a8fd08ceaf2beead60b90e38e5336ad0f",
-      "type": "old_alpha",
+      "type": "classic",
       "version": "c0.0.13a"
     },
     {
       "version": "c0.0.14a_08",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-05-28T20:37:40+00:00",
       "sha256": "2810f7adb35931aad1e12f8465f083e74556cf1cfd5f808dc5be85194a0cbb81"
     },
     {
       "version": "c0.0.14a_08-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-05-28T20:37:40+00:00",
       "sha256": "f7d9045b41ca8293c6f52e9653a1285a269f2e588b2ff9c064cd670ef444bac4"
     },
     {
       "version": "c0.0.13a_03-launcher",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-05-22T18:13:14+00:00",
       "sha256": "617f0039901d900671fe6993bb0f7ef883753d23971e3cc1547a6d2e7d16cfc5"
     },
     {
       "version": "c0.0.13a_03-launcher-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-05-22T18:13:14+00:00",
       "sha256": "3953cc2bf69eb2770d4b593521798416dc9b8f4944453dc23dc95eb8703974cd"
     },
     {
       "version": "c0.0.13a_03-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-05-22T18:13:14+00:00",
       "sha256": "819ef1737997fa44358a8d2ae5aecd4218ba63b3bfa9a19825f59f0b73a5237c"
     },
@@ -22330,18 +22330,18 @@
         }
       ],
       "sha256": "af4953972667b70b1f616f8668cf60ebcf6e6c1e788f873fbbbf8ed2452817d5",
-      "type": "old_alpha",
+      "type": "classic",
       "version": "c0.0.13a_03"
     },
     {
       "version": "c0.0.12a_03-200018-lwjgl3",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-05-20T00:18:50+00:00",
       "sha256": "1c0e9b2dbdf6992a039e7e26f1d45355f5a4b976fc2f38621ce87dff788f66a9"
     },
     {
       "version": "c0.0.12a_03-200018",
-      "type": "release",
+      "type": "classic",
       "releaseTime": "2009-05-20T00:18:50+00:00",
       "sha256": "98dd42fffdcb8c3bac0dac6de2a2c3f38bfa281448945b1ccd1f32b64c1d74de"
     },
@@ -22355,7 +22355,7 @@
         }
       ],
       "sha256": "85f3abdb3de1f6bb8437aef341d451bf6bb79f9b847bce45c61f458d6b79c118",
-      "type": "old_alpha",
+      "type": "classic",
       "version": "c0.0.11a"
     },
     {
@@ -22368,7 +22368,7 @@
         }
       ],
       "sha256": "df2907367c536789eb62ec8d35fbd46ead88ecef2cfa3b455200ee1465722821",
-      "type": "old_alpha",
+      "type": "pre-classic",
       "version": "rd-161348"
     },
     {
@@ -22393,7 +22393,7 @@
         }
       ],
       "sha256": "8c2c458edf04eab1ccc08f29b2e86f3ef11b578a80ca44aed75dc4f2ccc68162",
-      "type": "old_alpha",
+      "type": "pre-classic",
       "version": "rd-160052"
     },
     {
@@ -22418,7 +22418,7 @@
         }
       ],
       "sha256": "9a1b02220c2b77d82c7595c093ce65c85ce01103f55051f6c2099b8d55a8924e",
-      "type": "old_alpha",
+      "type": "pre-classic",
       "version": "rd-20090515"
     },
     {
@@ -22431,7 +22431,7 @@
         }
       ],
       "sha256": "dbefe63b924907720b1ad1f587021b2377e7d137ac16ff982b581a50d35fcb5d",
-      "type": "old_alpha",
+      "type": "pre-classic",
       "version": "rd-132328"
     },
     {
@@ -22444,7 +22444,7 @@
         }
       ],
       "sha256": "858e26c73d9fc2e2b70de2e0d5c0c5e6fa953afd8aabb22a37fe8561037a1cab",
-      "type": "old_alpha",
+      "type": "pre-classic",
       "version": "rd-132211"
     },
     {
