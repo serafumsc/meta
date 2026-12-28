@@ -1,42 +1,14 @@
 {
   "formatVersion": 1,
-  "name": "Ornithe",
+  "name": "OrnitheMC",
   "uid": "net.ornithemc.osl",
   "versions": [
     {
       "version": "0.16.10",
-      "type": "release",
-      "recommended": false,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "0aaa61e2586cd1dc52432d04fdad95b7e81d7377bbf8c8fd1d951293cbaf9d75"
-    },
-    {
-      "version": "0.16.5",
-      "type": "release",
-      "recommended": false,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "ca18901adf17618734a5f6bf57e64c6a6fe92a859144c637c7330e4d69562ee4"
-    },
-    {
-      "version": "0.16.0",
-      "type": "release",
-      "recommended": false,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "e6bb3fba76c6f18190e802318757c17592704097adcde30be3fcfe97ca9fd944"
-    },
-    {
-      "version": "0.15.11",
-      "type": "release",
-      "recommended": true,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "a547f0520c14a28f97f7d32ed93d068e6502c7170e2bec2890f0ee33aaba359e"
-    },
-    {
-      "version": "0.15.10",
-      "type": "release",
-      "recommended": false,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "3fe5ca4e6f054df105705dde9540b902c0a11d12a9a6ae738d6f8a03e39c25dc"
+      "releaseTime": "2023-01-01T00:00:00+00:00",
+      "requires": [],
+      "sha256": "62494a44e810bdd87a10a6a1b8b056f893fb8eed447a00fc116be36fc73a1b8c",
+      "recommended": true
     }
   ]
 }

@@ -4,11 +4,18 @@
   "uid": "babric.bta",
   "versions": [
     {
-      "version": "0.15.6-bta.7",
-      "type": "release",
-      "recommended": true,
-      "releaseTime": "2025-06-28T00:00:00+00:00",
-      "sha256": "93751cc6e5f97d3abd4aa5f638cac4450094ad348c42f9020ec82c3d011356bb"
+      "version": "0.16.10",
+      "releaseTime": "2024-01-01T00:00:00+00:00",
+      "requires": [],
+      "sha256": "a041864f5d26ebe650549442b68065c28b922d883c7bacc2d224254abfcc4f12",
+      "recommended": true
+    },
+    {
+      "version": "0.15.11",
+      "releaseTime": "2024-01-01T00:00:00+00:00",
+      "requires": [],
+      "sha256": "5bb9703672cd0169108da92555ffb7a254883e4f236fd1913d16f5fb707f99be",
+      "recommended": false
     }
   ]
 }

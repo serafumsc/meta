@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "name": "Babric",
+  "uid": "babric.fabric-loader",
+  "versions": [
+    {
+      "version": "0.16.10",
+      "releaseTime": "2024-01-01T00:00:00+00:00",
+      "requires": [
+        {
+          "uid": "babric.intermediary"
+        }
+      ],
+      "sha256": "1b1e29b8b2b8e20ce1d0af30484606af312f68e6fddebb37394b9c52ddb1bde2",
+      "recommended": true
+    },
+    {
+      "version": "0.15.11",
+      "releaseTime": "2024-01-01T00:00:00+00:00",
+      "requires": [
+        {
+          "uid": "babric.intermediary"
+        }
+      ],
+      "sha256": "2c3e360e751e3c7ce0eccc1a85554169b731e521f7ccaaf55cf8a2cc43a7bac1",
+      "recommended": false
+    }
+  ]
+}

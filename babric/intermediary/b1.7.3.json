@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "name": "Babric Intermediary",
+  "uid": "babric/intermediary",
+  "version": "b1.7.3",
+  "releaseTime": "2024-01-01T00:00:00+00:00",
+  "requires": [
+    {
+      "equals": "b1.7.3",
+      "uid": "net.minecraft"
+    }
+  ],
+  "libraries": [
+    {
+      "name": "babric:intermediary:b1.7.3",
+      "url": "https://maven.glass-launcher.net/babric/"
+    }
+  ],
+  "+tweakers": [
+    "net.fabricmc.loader.launch.knot.KnotTweaker"
+  ]
+}

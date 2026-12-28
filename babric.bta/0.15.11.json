@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "name": "Babric (BTA)",
+  "uid": "babric.bta",
+  "version": "0.15.11",
+  "releaseTime": "2024-01-01T00:00:00+00:00",
+  "requires": [],
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "libraries": [
+    {
+      "name": "babric:fabric-loader:0.15.11",
+      "url": "https://maven.glass-launcher.net/babric/"
+    }
+  ]
+}

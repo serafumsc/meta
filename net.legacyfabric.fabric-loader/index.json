@@ -5,38 +5,10 @@
   "versions": [
     {
       "version": "0.16.10",
-      "type": "release",
-      "recommended": false,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "d103a83ff41b3e3fcc02734087bf43129e1496ff8eb6841c85c335ca7de09a75"
-    },
-    {
-      "version": "0.16.5",
-      "type": "release",
-      "recommended": false,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "00e52c435ce63e13887db7cb34eb2cc76c14bb5dc6568c2c864cde39e1526a17"
-    },
-    {
-      "version": "0.16.0",
-      "type": "release",
-      "recommended": false,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "1eb97b69a0d01d404ec0d3bfa73c4d25f33cb842755fd2b4c98b9ae44edc26da"
-    },
-    {
-      "version": "0.15.11",
-      "type": "release",
-      "recommended": true,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "ab3a54909fc3f5838a478f57bb01536216f20975c2b5f982f4831a36e672fabf"
-    },
-    {
-      "version": "0.15.10",
-      "type": "release",
-      "recommended": false,
-      "releaseTime": "2024-06-01T00:00:00+00:00",
-      "sha256": "d13d36d3138259ccbcb0dc4b5001da6be6e25ac9dc701734af6d410bb42c727f"
+      "releaseTime": "2023-01-01T00:00:00+00:00",
+      "requires": [],
+      "sha256": "b2827628b1df1be3104732365494cce9b32c403cb7f97d7b173d31fdc133bb1f",
+      "recommended": true
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "name": "Cleanroom",
+  "uid": "com.cleanroommc.cleanroom",
+  "version": "0.2.4-alpha",
+  "releaseTime": "2023-01-01T00:00:00+00:00",
+  "requires": [
+    {
+      "equals": "1.12.2",
+      "uid": "net.minecraft"
+    }
+  ]
+}

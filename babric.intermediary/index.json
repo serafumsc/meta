@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "name": "Babric Intermediary",
+  "uid": "babric.intermediary",
+  "versions": [
+    {
+      "version": "b1.7.3",
+      "releaseTime": "2024-01-01T00:00:00+00:00",
+      "requires": [
+        {
+          "equals": "b1.7.3",
+          "uid": "net.minecraft"
+        }
+      ],
+      "sha256": "43166ef248bdbd03486355f12a8c017220b8c3a8fa56921c2dc53fbcebc01924",
+      "recommended": true
+    }
+  ]
+}

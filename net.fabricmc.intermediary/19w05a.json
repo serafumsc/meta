@@ -1,0 +1,22 @@
+{
+  "formatVersion": 1,
+  "name": "Intermediary Mappings",
+  "uid": "net.fabricmc.intermediary",
+  "version": "19w05a",
+  "releaseTime": "2025-01-01T00:00:00+00:00",
+  "requires": [
+    {
+      "equals": "19w05a",
+      "uid": "net.minecraft"
+    }
+  ],
+  "libraries": [
+    {
+      "name": "net.fabricmc:intermediary:19w05a",
+      "url": "https://maven.fabricmc.net/"
+    }
+  ],
+  "+tweakers": [
+    "net.fabricmc.loader.launch.knot.KnotTweaker"
+  ]
+}

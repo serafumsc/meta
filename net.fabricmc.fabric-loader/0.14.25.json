@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "name": "Fabric Loader",
+  "uid": "net.fabricmc.fabric-loader",
+  "version": "0.14.25",
+  "releaseTime": "2025-01-01T00:00:00+00:00",
+  "requires": [
+    {
+      "uid": "net.fabricmc.intermediary"
+    }
+  ],
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "libraries": [
+    {
+      "name": "net.fabricmc:fabric-loader:0.14.25",
+      "url": "https://maven.fabricmc.net/"
+    }
+  ]
+}
