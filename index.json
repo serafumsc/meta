@@ -49,42 +49,42 @@
     {
       "name": "LWJGL 3",
       "uid": "org.lwjgl3",
-      "sha256": "e693d503bb65211ee52ee565426423a6217f4e4ee702f424a20315b22be67985"
+      "sha256": "dd50d18897bbc3846774885ee17eeb713541dc8ffd9899d9c306d1186d772500"
     },
     {
       "name": "Java Runtimes",
       "uid": "net.minecraft.java",
-      "sha256": "e0168c86c63f3fa2c171a7133c5d01f9a1d598691e39c098b19de88e48614a30"
+      "sha256": "5f7026cdfeb70844f975ead6b77537a8d74541327f2a86e1ccd41c7d6cb278cb"
     },
     {
       "name": "Forge",
       "uid": "net.minecraftforge",
-      "sha256": "f3fb025a1fe72fdd4e1c37c3d6d27a191e48aaa5c16c03c196bf510fbbaf4d83"
+      "sha256": "4685ad29484ebe36df6af0a7a689c2f570c7322b643ae163e94b473f2946b890"
     },
     {
       "name": "NeoForge",
       "uid": "net.neoforged",
-      "sha256": "f8179d0625d62599854c904ecee5bf5fb691ebb196cce334e2f98a11dd3cb5d7"
+      "sha256": "49dff03f2393955d457cd643ea36dbd6d6f4a7fca8b706e8033f53f7c31fb57e"
     },
     {
       "name": "Fabric Loader",
       "uid": "net.fabricmc.fabric-loader",
-      "sha256": "46582a61b8fd11dd3edd018cd076ba46cc469a803f821d305ad50fc8b04365ff"
+      "sha256": "39fc73e8a075b6f8304c7a7ad29b32cd2ee2aac2b5249ebe5c2309da934dd9b5"
     },
     {
       "name": "Intermediary Mappings",
       "uid": "net.fabricmc.intermediary",
-      "sha256": "4d5d9357f9673d6ac2a55c817c16f827e9430cc4306b29d5c543dc05de2cd3bf"
+      "sha256": "9c54fb786477086e09560a58384303de1204cfe2fccefb2fa65d6854e6b35958"
     },
     {
       "name": "Quilt Loader",
       "uid": "org.quiltmc.quilt-loader",
-      "sha256": "b789af95fd5c4b3cb8fd8cb679b62d2f79903a25b587bc2c32527c46e4a00c6e"
+      "sha256": "da030a601893a1e542bc957f14897761413518dd9d3b7cd44b4880a0739601e4"
     },
     {
       "name": "LiteLoader",
       "uid": "com.mumfrey.liteloader",
-      "sha256": "ad818884fef4d575439d657dd534dd3a85fb072556799a33198740196e0c6392"
+      "sha256": "eb46fff004b4d93787bc950fbb8a0b16fdb5561c80eafff602d52695d05bec38"
     },
     {
       "name": "Minecraft",
@@ -94,7 +94,7 @@
     {
       "name": "LWJGL 2",
       "uid": "org.lwjgl",
-      "sha256": "b4ecf91c3623a254ee828a7c3beef2d88e313e0df2d8be037272a1580ab75ac3"
+      "sha256": "a73273f43262fc1080635391f757fbbfddc04503c8a02bd9bddc29ca67ad14da"
     },
     {
       "name": "Babric Intermediary",

@@ -1,22 +1,22 @@
 {
   "formatVersion": 1,
+  "libraries": [
+    {
+      "name": "net.fabricmc:intermediary:26.1-snapshot-8",
+      "url": "https://maven.fabricmc.net"
+    }
+  ],
   "name": "Intermediary Mappings",
-  "uid": "net.fabricmc.intermediary",
-  "version": "26.1-snapshot-8",
-  "releaseTime": "2025-01-01T00:00:00+00:00",
+  "order": 11,
+  "releaseTime": "2026-02-17T12:42:24+00:00",
   "requires": [
     {
       "equals": "26.1-snapshot-8",
       "uid": "net.minecraft"
     }
   ],
-  "libraries": [
-    {
-      "name": "net.fabricmc:intermediary:26.1-snapshot-8",
-      "url": "https://maven.fabricmc.net/"
-    }
-  ],
-  "+tweakers": [
-    "net.fabricmc.loader.launch.knot.KnotTweaker"
-  ]
+  "type": "release",
+  "uid": "net.fabricmc.intermediary",
+  "version": "26.1-snapshot-8",
+  "volatile": true
 }

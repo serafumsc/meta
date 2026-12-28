@@ -1,19 +1,75 @@
 {
+  "conflicts": [
+    {
+      "uid": "net.neoforged"
+    },
+    {
+      "uid": "net.minecraftforge"
+    },
+    {
+      "uid": "org.quiltmc.quilt-loader"
+    },
+    {
+      "uid": "com.mumfrey.liteloader"
+    }
+  ],
   "formatVersion": 1,
+  "libraries": [
+    {
+      "name": "net.fabricmc:tiny-mappings-parser:0.2.0.11",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "net.fabricmc:sponge-mixin:0.8+build.16",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "net.fabricmc:tiny-remapper:0.2.0.52",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "net.fabricmc:fabric-loader-sat4j:2.3.5.4",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "com.google.jimfs:jimfs:1.1",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm:7.2",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm-analysis:7.2",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm-commons:7.2",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm-tree:7.2",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "org.ow2.asm:asm-util:7.2",
+      "url": "https://maven.fabricmc.net/"
+    },
+    {
+      "name": "net.fabricmc:fabric-loader:0.7.0+build.172",
+      "url": "https://maven.fabricmc.net"
+    }
+  ],
+  "mainClass": "net.fabricmc.loader.launch.knot.KnotClient",
   "name": "Fabric Loader",
-  "uid": "net.fabricmc.fabric-loader",
-  "version": "0.7.0+build.172",
-  "releaseTime": "2025-01-01T00:00:00+00:00",
+  "order": 10,
+  "releaseTime": "2019-11-20T22:10:45+00:00",
   "requires": [
     {
       "uid": "net.fabricmc.intermediary"
     }
   ],
-  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
-  "libraries": [
-    {
-      "name": "net.fabricmc:fabric-loader:0.7.0+build.172",
-      "url": "https://maven.fabricmc.net/"
-    }
-  ]
+  "type": "release",
+  "uid": "net.fabricmc.fabric-loader",
+  "version": "0.7.0+build.172"
 }

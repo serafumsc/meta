@@ -6,31 +6,31 @@
     {
       "recommended": false,
       "releaseTime": "2026-10-22T08:58:07+00:00",
-      "sha256": "698b41078760a1ac7484d37b31805a80cecedac8a4ecec793ad8d8131dc35d1a",
+      "sha256": "2c9c59199d36218d823eff2e625a6828ffe3c4647c180924c2f8676ee6176aa6",
       "version": "java25"
     },
     {
       "recommended": false,
       "releaseTime": "2026-10-22T08:58:06+00:00",
-      "sha256": "44604a6ec0701e7d03407d49c03cf365b67961ec06407a3584736558a595ca1b",
+      "sha256": "cc7ed9b42b8fbce0de3c60ca0db07f9bdeb49b7d2ebbca31c513cf998de02399",
       "version": "java21"
     },
     {
       "recommended": false,
       "releaseTime": "2021-11-15T14:19:45+00:00",
-      "sha256": "ed02bfad10e03d9a2781699c671eebe868e919dba08079568680e55395b70f7d",
+      "sha256": "32944c6a4bdffa8614a190d42ae2c3e7627c13284e9ebf6cbc14417068c7bf7e",
       "version": "java17"
     },
     {
       "recommended": false,
       "releaseTime": "2021-05-10T16:43:02+00:00",
-      "sha256": "bbfc67adc6d90a68d383fd324c1b189950c5ea6f8479714552be773a1c79ebc0",
+      "sha256": "a8f16bcff4dea3af1e6fb98fe791d1cb55dee6beb85c91e474c88fb3d134f21a",
       "version": "java16"
     },
     {
       "recommended": false,
       "releaseTime": "2020-11-17T19:26:25+00:00",
-      "sha256": "3da63254c29a5735efc93ff75251c2f56a504ae2b14cda2b94b0ca3b7aac6255",
+      "sha256": "545a8fc294a265fce97a42b223c078f99389abe07a84d6797c95042cfe10957c",
       "version": "java8"
     }
   ]
