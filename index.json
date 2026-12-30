@@ -59,12 +59,12 @@
     {
       "name": "Forge",
       "uid": "net.minecraftforge",
-      "sha256": "4685ad29484ebe36df6af0a7a689c2f570c7322b643ae163e94b473f2946b890"
+      "sha256": "31df856c24d107cbc3b630c3756223c7933568c6f01234de7e1b03ef34c0a783"
     },
     {
       "name": "NeoForge",
       "uid": "net.neoforged",
-      "sha256": "80ad27aa5d6028f4eeef4e5dfa81d354b9336528aac8f36e6d21ef411e070da0"
+      "sha256": "49dff03f2393955d457cd643ea36dbd6d6f4a7fca8b706e8033f53f7c31fb57e"
     },
     {
       "name": "Fabric Loader",
