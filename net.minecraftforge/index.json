@@ -111221,6 +111221,29 @@
         }
       ],
       "recommended": false,
+      "releaseTime": "2012-10-22T01:33:04+00:00",
+      "requires": [
+        {
+          "equals": "1.4",
+          "uid": "net.minecraft"
+        }
+      ],
+      "sha256": "1339e3e87cddb09c21173cff28bfd18d4cf3812d3dff965b532d1967d6f0e35b",
+      "version": "5.0.0.325"
+    },
+    {
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.fabricmc.fabric-loader"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        }
+      ],
+      "recommended": false,
       "releaseTime": "2012-10-22T00:06:58+00:00",
       "requires": [
         {
