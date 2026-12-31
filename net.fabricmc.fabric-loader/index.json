@@ -4621,6 +4621,32 @@
         }
       ],
       "recommended": false,
+      "releaseTime": "2019-04-21T08:56:57+00:00",
+      "requires": [
+        {
+          "uid": "net.fabricmc.intermediary"
+        }
+      ],
+      "sha256": "29023abebfb85c396d4b358b1ff92e2f7049f857b256c23ae1c0f36975a77514",
+      "type": "release",
+      "version": "0.4.2+build.130"
+    },
+    {
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.minecraftforge"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        },
+        {
+          "uid": "com.mumfrey.liteloader"
+        }
+      ],
+      "recommended": false,
       "releaseTime": "2019-04-20T21:16:11+00:00",
       "requires": [
         {
