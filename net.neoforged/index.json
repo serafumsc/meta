@@ -35308,33 +35308,6 @@
         }
       ],
       "recommended": false,
-      "releaseTime": "2024-08-16T22:07:11.222664+00:00",
-      "requires": [
-        {
-          "equals": "1.21.1",
-          "uid": "net.minecraft"
-        }
-      ],
-      "sha256": "46522316f1c7967994216f7a8f08ebe9601fa5bbe2fccbb55bdd93c91471881d",
-      "type": "release",
-      "version": "21.1.15"
-    },
-    {
-      "conflicts": [
-        {
-          "uid": "net.minecraftforge"
-        },
-        {
-          "uid": "net.fabricmc.fabric-loader"
-        },
-        {
-          "uid": "org.quiltmc.quilt-loader"
-        },
-        {
-          "uid": "com.mumfrey.liteloader"
-        }
-      ],
-      "recommended": false,
       "releaseTime": "2024-08-16T05:45:14.797455+00:00",
       "requires": [
         {
