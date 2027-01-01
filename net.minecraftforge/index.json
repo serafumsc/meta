@@ -40335,6 +40335,29 @@
         }
       ],
       "recommended": false,
+      "releaseTime": "2020-11-10T19:42:36+00:00",
+      "requires": [
+        {
+          "equals": "1.16.4",
+          "uid": "net.minecraft"
+        }
+      ],
+      "sha256": "9227e011167b092fa2ba086e5e70e00891ecb88f96c051ce2e46e289fc261a40",
+      "version": "35.0.10"
+    },
+    {
+      "conflicts": [
+        {
+          "uid": "net.neoforged"
+        },
+        {
+          "uid": "net.fabricmc.fabric-loader"
+        },
+        {
+          "uid": "org.quiltmc.quilt-loader"
+        }
+      ],
+      "recommended": false,
       "releaseTime": "2020-11-10T19:27:49+00:00",
       "requires": [
         {
