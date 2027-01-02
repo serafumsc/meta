@@ -96317,29 +96317,6 @@
         }
       ],
       "recommended": false,
-      "releaseTime": "2014-06-19T14:28:41-04:00",
-      "requires": [
-        {
-          "equals": "1.7.2",
-          "uid": "net.minecraft"
-        }
-      ],
-      "sha256": "8a6631b501290380b9dd649f2998e78b78324ff60d79610993f6761368ad34f0",
-      "version": "10.12.2.1127"
-    },
-    {
-      "conflicts": [
-        {
-          "uid": "net.neoforged"
-        },
-        {
-          "uid": "net.fabricmc.fabric-loader"
-        },
-        {
-          "uid": "org.quiltmc.quilt-loader"
-        }
-      ],
-      "recommended": false,
       "releaseTime": "2014-06-16T22:51:07-04:00",
       "requires": [
         {
